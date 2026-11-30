@@ -1,0 +1,55 @@
+using System.Collections.Generic;
+using GeekHubCheat;
+
+internal static class CheatData
+{
+    public const string ToolName = "Nginx配置速查";
+    public static readonly List<Entry> Entries = new List<Entry>{
+        new Entry("server { listen 80; server_name example.com; }", "定义监听 80 端口的虚拟主机", "server {\n    listen 80;\n    server_name example.com;\n    root /var/www/html;\n}"),
+        new Entry("listen 443 ssl;", "监听 HTTPS 端口并启用 SSL", "listen 443 ssl http2;\nserver_name example.com;"),
+        new Entry("server_name <域名>;", "配置虚拟主机匹配的域名，支持多个", "server_name example.com www.example.com;"),
+        new Entry("root <目录>;", "设置请求文件根目录", "root /var/www/example/public;"),
+        new Entry("index <文件>;", "设置目录默认首页文件", "index index.html index.htm index.php;"),
+        new Entry("location / { try_files $uri $uri/ /index.php?$query_string; }", "前端路由回退到入口文件", "location / {\n    try_files $uri $uri/ /index.php?$query_string;\n}"),
+        new Entry("location = /favicon.ico { }", "精确匹配单个 URI", "location = /favicon.ico {\n    access_log off;\n    log_not_found off;\n}"),
+        new Entry("location ^~ /images/ { }", "优先前缀匹配，不再检查正则 location", "location ^~ /images/ {\n    expires 30d;\n}"),
+        new Entry("location ~ \\.php$ { }", "使用正则匹配 PHP 请求", "location ~ \\.php$ {\n    include snippets/fastcgi-php.conf;\n    fastcgi_pass unix:/run/php/php8.2-fpm.sock;\n}"),
+        new Entry("location ~* \\.(jpg|jpeg|png|gif)$ { }", "忽略大小写匹配静态图片", "location ~* \\.(jpg|jpeg|png|gif)$ {\n    expires 7d;\n}"),
+        new Entry("proxy_pass http://127.0.0.1:3000;", "反向代理到本机应用端口", "location /api/ {\n    proxy_pass http://127.0.0.1:3000;\n}"),
+        new Entry("proxy_pass http://backend/;", "反向代理到 upstream 组", "location / {\n    proxy_pass http://backend;\n}"),
+        new Entry("proxy_set_header Host $host;", "将客户端 Host 传给后端", "proxy_set_header Host $host;"),
+        new Entry("proxy_set_header X-Real-IP $remote_addr;", "把真实客户端 IP 传给后端", "proxy_set_header X-Real-IP $remote_addr;"),
+        new Entry("proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;", "向后端追加代理链 IP", "proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;"),
+        new Entry("proxy_set_header X-Forwarded-Proto $scheme;", "向后端传递原始 HTTP/HTTPS 协议", "proxy_set_header X-Forwarded-Proto $scheme;"),
+        new Entry("proxy_http_version 1.1;", "代理使用 HTTP/1.1", "proxy_http_version 1.1;\nproxy_set_header Connection \"\";"),
+        new Entry("proxy_connect_timeout 5s;", "设置与后端建立连接的超时时间", "proxy_connect_timeout 5s;"),
+        new Entry("proxy_read_timeout 60s;", "设置等待后端响应数据的超时", "proxy_read_timeout 60s;"),
+        new Entry("upstream backend { server 127.0.0.1:3000; }", "定义后端服务器组", "upstream backend {\n    server 127.0.0.1:3001;\n    server 127.0.0.1:3002;\n}"),
+        new Entry("upstream backend { ... least_conn; }", "后端组使用最少连接负载均衡", "upstream backend {\n    least_conn;\n    server 127.0.0.1:3001;\n    server 127.0.0.1:3002;\n}"),
+        new Entry("upstream backend { ... ip_hash; }", "按客户端 IP 哈希分配后端", "upstream backend {\n    ip_hash;\n    server 127.0.0.1:3001;\n    server 127.0.0.1:3002;\n}"),
+        new Entry("limit_req_zone $binary_remote_addr zone=api:10m rate=10r/s;", "在 http 块定义按 IP 限流区域", "limit_req_zone $binary_remote_addr zone=api:10m rate=10r/s;"),
+        new Entry("limit_req zone=api burst=20 nodelay;", "在 location 应用请求限流", "limit_req zone=api burst=20 nodelay;\nlimit_req_status 429;"),
+        new Entry("limit_conn_zone $binary_remote_addr zone=addr:10m;", "定义按 IP 的并发连接区域", "limit_conn_zone $binary_remote_addr zone=addr:10m;"),
+        new Entry("limit_conn addr 10;", "限制单 IP 并发连接数", "limit_conn addr 10;\nlimit_conn_status 429;"),
+        new Entry("return 301 https://$host$request_uri;", "将 HTTP 请求 301 跳转到 HTTPS", "server {\n    listen 80;\n    server_name example.com;\n    return 301 https://$host$request_uri;\n}"),
+        new Entry("return 404;", "直接返回指定 HTTP 状态码", "location ~ /\\.git/ {\n    return 404;\n}"),
+        new Entry("return 200 'ok';", "直接返回状态码和响应正文", "location = /health {\n    default_type text/plain;\n    return 200 'ok';\n}"),
+        new Entry("ssl_certificate <证书文件>;", "配置 SSL 证书公钥路径", "ssl_certificate /etc/nginx/ssl/example.com.crt;"),
+        new Entry("ssl_certificate_key <私钥文件>;", "配置 SSL 证书私钥路径", "ssl_certificate_key /etc/nginx/ssl/example.com.key;"),
+        new Entry("ssl_protocols TLSv1.2 TLSv1.3;", "仅允许 TLS 1.2 和 TLS 1.3", "ssl_protocols TLSv1.2 TLSv1.3;"),
+        new Entry("ssl_ciphers HIGH:!aNULL:!MD5;", "配置允许的加密套件", "ssl_ciphers HIGH:!aNULL:!MD5;"),
+        new Entry("ssl_session_cache shared:SSL:10m;", "共享 SSL 会话缓存减少重复握手", "ssl_session_cache shared:SSL:10m;\nssl_session_timeout 1d;"),
+        new Entry("add_header Strict-Transport-Security ... always;", "开启浏览器强制 HTTPS 的 HSTS 头", "add_header Strict-Transport-Security \"max-age=31536000; includeSubDomains\" always;"),
+        new Entry("add_header X-Content-Type-Options nosniff always;", "禁止浏览器猜测响应内容类型", "add_header X-Content-Type-Options nosniff always;"),
+        new Entry("add_header X-Frame-Options SAMEORIGIN always;", "限制页面只能被同源 iframe 嵌入", "add_header X-Frame-Options SAMEORIGIN always;"),
+        new Entry("expires 7d;", "为响应设置浏览器缓存过期时间", "location ~* \\.(css|js|png)$ {\n    expires 7d;\n}"),
+        new Entry("gzip on;", "启用响应 gzip 压缩", "gzip on;\ngzip_types text/plain text/css application/json application/javascript;\ngzip_min_length 1024;"),
+        new Entry("client_max_body_size 20m;", "允许的客户端请求体最大大小", "client_max_body_size 20m;"),
+        new Entry("access_log /var/log/nginx/site.access.log;", "指定虚拟主机的访问日志", "access_log /var/log/nginx/example.access.log;"),
+        new Entry("error_log /var/log/nginx/site.error.log warn;", "指定错误日志文件与日志级别", "error_log /var/log/nginx/example.error.log warn;"),
+        new Entry("rewrite ^/old/(.*)$ /new/$1 permanent;", "正则重写地址并返回 301", "rewrite ^/old/(.*)$ /new/$1 permanent;"),
+        new Entry("include /etc/nginx/conf.d/*.conf;", "在 http 块包含其他配置文件", "include /etc/nginx/conf.d/*.conf;"),
+        new Entry("nginx -t", "检查配置语法与证书引用是否有效", "sudo nginx -t"),
+        new Entry("nginx -s reload", "语法检查通过后平滑重载配置", "sudo nginx -t && sudo nginx -s reload")
+    };
+}
