@@ -60,6 +60,20 @@ out = {'total': total, 'total_tools': total, 'categories': len(catalog), 'catalo
 with open(os.path.join(ROOT, 'catalog.json'), 'w', encoding='utf-8') as f:
     json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
 
+# 同时生成全量文件清单（供在线安装器免 API 下载工具文件）：[[path, sha], ...]
+import subprocess
+ls = subprocess.run(['git', 'ls-tree', '-r', 'HEAD', '--', 'tools/'],
+                    capture_output=True, text=True).stdout.splitlines()
+files = []
+for line in ls:
+    meta, path = line.split('\t', 1)
+    parts = meta.split()
+    if parts[1] == 'blob':
+        files.append([path, parts[2]])
+with open(os.path.join(ROOT, 'tools-files.json'), 'w', encoding='utf-8') as f:
+    json.dump({'count': len(files), 'files': files}, f, ensure_ascii=False, separators=(',', ':'))
+print('tools-files.json: %d 文件' % len(files))
+
 icons = {}
 for c in catalog:
     for t in c['tools']:
