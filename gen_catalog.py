@@ -27,6 +27,8 @@ for cat in sorted(os.listdir(TOOLS)):
     catdir = os.path.join(TOOLS, cat)
     if not os.path.isdir(catdir):
         continue
+    # 分类元数据（category.md）：图标/名称/描述，供工具类页面分类导航使用
+    cm, _ = parse_frontmatter(os.path.join(catdir, 'category.md'))
     tools = []
     for tool in sorted(os.listdir(catdir)):
         tooldir = os.path.join(catdir, tool)
@@ -53,7 +55,11 @@ for cat in sorted(os.listdir(TOOLS)):
             'category': cat,
         })
     if tools:
-        catalog.append({'category': cat, 'tools': tools})
+        catalog.append({'category': cat, 'tools': tools,
+                        'name': cm.get('name', '') or cat,
+                        'icon': cm.get('icon', '') or '📦',
+                        'description': cm.get('description', '') or '',
+                        'order': cm.get('order', '')})
 
 total = sum(len(c['tools']) for c in catalog)
 out = {'total': total, 'total_tools': total, 'categories': len(catalog), 'catalog': catalog}
@@ -61,7 +67,7 @@ with open(os.path.join(ROOT, 'catalog.json'), 'w', encoding='utf-8') as f:
     json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
 
 # 同时生成全量文件清单（供在线安装器免 API 下载工具文件）：[[path, sha], ...]
-import subprocess
+import subprocess, zipfile, glob
 ls = subprocess.run(['git', 'ls-tree', '-r', 'HEAD', '--', 'tools/'],
                     capture_output=True, text=True).stdout.splitlines()
 files = []
@@ -73,6 +79,34 @@ for line in ls:
 with open(os.path.join(ROOT, 'tools-files.json'), 'w', encoding='utf-8') as f:
     json.dump({'count': len(files), 'files': files}, f, ensure_ascii=False, separators=(',', ':'))
 print('tools-files.json: %d 文件' % len(files))
+
+# 分类 zip 包（jsDelivr 屏蔽 exe 单文件分发，zip 不受限）：packages/<分类>.zip
+# 包内路径 = <分类>/<工具>/<文件>（不含 tools/ 前缀，解压即落到 resources/tools/）
+pkg_dir = os.path.join(ROOT, 'packages')
+os.makedirs(pkg_dir, exist_ok=True)
+for c in catalog:
+    cat = c['category']
+    zp = os.path.join(pkg_dir, cat + '.zip')
+    with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
+        # 分类元数据一并打包：新设备安装后分类图标/名称不丢失
+        cm_path = os.path.join(TOOLS, cat, 'category.md')
+        if os.path.isfile(cm_path):
+            z.write(cm_path, os.path.relpath(cm_path, TOOLS))
+        for t in c['tools']:
+            tdir = os.path.join(TOOLS, cat, t['dir'])
+            for dp, _, fs in os.walk(tdir):
+                for fn in fs:
+                    fp = os.path.join(dp, fn)
+                    z.write(fp, os.path.relpath(fp, TOOLS))
+    c['package'] = 'packages/' + cat + '.zip'
+    c['packageMB'] = round(os.path.getsize(zp) / 1048576, 1)
+
+# 重新写 catalog（带 package 信息）
+out = {'total': total, 'total_tools': total, 'categories': len(catalog), 'catalog': catalog}
+with open(os.path.join(ROOT, 'catalog.json'), 'w', encoding='utf-8') as f:
+    json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+pmb = sum(c['packageMB'] for c in catalog)
+print('分类包: %d 个, 共 %.1f MB' % (len(catalog), pmb))
 
 icons = {}
 for c in catalog:
