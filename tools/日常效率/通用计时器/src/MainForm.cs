@@ -12,8 +12,13 @@ namespace TimerTool
     public class MapTimer
     {
         public string Name;
-        public int Minutes;
-        public MapTimer(string n, int m) { Name = n; Minutes = m; }
+        public int Minutes;      // 对局总时长
+        public int EnterEarly;   // 提前几分钟进场（默认10）
+        public MapTimer(string n, int m, int early)
+        {
+            Name = n; Minutes = m; EnterEarly = early > 0 ? early : 10;
+        }
+        public int EnterAtMinutes => Math.Max(0, Minutes - EnterEarly);
     }
 
     public class MainForm : Form
@@ -43,7 +48,6 @@ namespace TimerTool
         private TimeSpan remaining, total;
         private bool running, paused;
         private HashSet<int> fired = new HashSet<int>();
-        private List<int> remindPoints = new List<int> { 10, 5, 3, 1 };
         private int todayCount, flashCount;
         private bool topMost, soundOn = true;
         private string statusText = "就绪 · 双击地图开始倒计时";
@@ -157,7 +161,7 @@ namespace TimerTool
                 else if (hov) { using (var p = new Pen(Color.FromArgb(50, 90, 110), 1)) g.DrawRectangle(p, mr); }
                 using (var br = new SolidBrush(sel ? C_CYAN : C_DIM)) g.FillRectangle(br, mr.X, mr.Y + 6, 3, mr.Height - 12);
                 g.DrawString(maps[i].Name, fLabel, new SolidBrush(sel ? Color.White : C_TEXT), mr.X + 14, mr.Y + 4);
-                g.DrawString(maps[i].Minutes + " MIN", fChip, new SolidBrush(sel ? C_CYAN : C_DIM), mr.X + 14, mr.Y + 25);
+                g.DrawString("对局 " + maps[i].Minutes + " 分 · 提前 " + maps[i].EnterEarly + " 分进场", fChip, new SolidBrush(sel ? C_CYAN : C_DIM), mr.X + 14, mr.Y + 25);
                 if (sel && running) g.DrawString("▶", fChip, new SolidBrush(C_GREEN), mr.Right - 28, mr.Y + 12);
                 y += 50;
             }
@@ -204,16 +208,17 @@ namespace TimerTool
                 g.DrawString((i + 1) + "  " + labels[i], fMono, new SolidBrush(cols[i]), br.X + 12, br.Y + 11);
             }
 
-            // 提醒节点 chips
-            g.DrawString("提前提醒 / ALERT", fSmall, new SolidBrush(C_DIM), px + 20, py + ph - 54);
+            // 提前进场分钟数选择（当前地图）
+            int early = selected >= 0 && selected < maps.Count ? maps[selected].EnterEarly : 10;
+            g.DrawString("提前进场 / ENTER", fSmall, new SolidBrush(C_DIM), px + 20, py + ph - 54);
             chipRects.Clear();
-            int[] presets = { 15, 10, 5, 3, 1 };
+            int[] presets = { 3, 5, 10, 15, 20 };
             int chipX = px + 140;
             foreach (int rp in presets)
             {
                 var cr = new Rectangle(chipX, py + ph - 58, 44, 26);
                 chipRects.Add(cr);
-                bool on = remindPoints.Contains(rp);
+                bool on = early == rp;
                 using (var b = new SolidBrush(on ? Color.FromArgb(0, 80, 100) : C_PANEL2)) g.FillRectangle(b, cr);
                 using (var pen = new Pen(on ? C_CYAN : C_DIM, 1)) g.DrawRectangle(pen, cr);
                 g.DrawString(rp + "m", fChip, new SolidBrush(on ? C_CYAN : C_DIM), cr.X + 10, cr.Y + 6);
@@ -291,13 +296,13 @@ namespace TimerTool
                     else DockToTray();
                     return;
                 }
-            // 提醒 chips
+            // 提前进场 chips：设置当前地图的提前分钟数
             for (int i = 0; i < chipRects.Count; i++)
                 if (chipRects[i].Contains(e.Location))
                 {
-                    int rp = new[] { 15, 10, 5, 3, 1 }[i];
-                    if (remindPoints.Contains(rp)) remindPoints.Remove(rp); else remindPoints.Add(rp);
-                    SaveSettings(); Invalidate(); return;
+                    if (selected < 0 || selected >= maps.Count) { statusText = "请先选择地图"; return; }
+                    maps[selected].EnterEarly = new[] { 3, 5, 10, 15, 20 }[i];
+                    ResetTimer(); SaveSettings(); return;
                 }
             if (rcTop.Contains(e.Location)) { topMost = !topMost; TopMost = topMost; SaveSettings(); return; }
             if (rcSound.Contains(e.Location)) { soundOn = !soundOn; SaveSettings(); return; }
@@ -339,10 +344,10 @@ namespace TimerTool
         private void DefaultMaps()
         {
             maps.Clear();
-            maps.Add(new MapTimer("零号大坝", 30)); maps.Add(new MapTimer("长弓溪谷", 30));
-            maps.Add(new MapTimer("航天基地", 35)); maps.Add(new MapTimer("巴克什", 30));
-            maps.Add(new MapTimer("潮汐监狱", 35)); maps.Add(new MapTimer("攀升", 20));
-            maps.Add(new MapTimer("烬区", 20)); maps.Add(new MapTimer("临界点", 20));
+            maps.Add(new MapTimer("零号大坝", 0, 10)); maps.Add(new MapTimer("长弓溪谷", 0, 10));
+            maps.Add(new MapTimer("航天基地", 0, 10)); maps.Add(new MapTimer("巴克什", 0, 10));
+            maps.Add(new MapTimer("潮汐监狱", 0, 10)); maps.Add(new MapTimer("攀升", 0, 10));
+            maps.Add(new MapTimer("烬区", 0, 10)); maps.Add(new MapTimer("临界点", 0, 10));
         }
 
         private void EditMap(int index)
@@ -357,20 +362,24 @@ namespace TimerTool
                 dlg.Size = new Size(340, 170);
                 dlg.BackColor = C_PANEL; dlg.ForeColor = C_TEXT;
                 dlg.MinimizeBox = false; dlg.MaximizeBox = false;
-                var tb = new TextBox { Text = oldName, Left = 90, Top = 24, Width = 220, BackColor = C_BG, ForeColor = C_TEXT, BorderStyle = BorderStyle.FixedSingle };
-                var num = new NumericUpDown { Minimum = 1, Maximum = 600, Value = oldMin, Left = 90, Top = 60, Width = 100, BackColor = C_BG, ForeColor = C_TEXT };
-                dlg.Controls.Add(new Label { Text = "地图名：", Left = 16, Top = 27, AutoSize = true });
-                dlg.Controls.Add(new Label { Text = "时长(分)：", Left = 16, Top = 63, AutoSize = true });
-                dlg.Controls.Add(tb); dlg.Controls.Add(num);
-                var ok = new Button { Text = "确定", DialogResult = DialogResult.OK, Left = 110, Top = 98, Width = 80 };
-                var cancel = new Button { Text = "取消", DialogResult = DialogResult.Cancel, Left = 200, Top = 98, Width = 80 };
+                int oldEarly = index >= 0 ? maps[index].EnterEarly : 10;
+                var tb = new TextBox { Text = oldName, Left = 100, Top = 18, Width = 220, BackColor = C_BG, ForeColor = C_TEXT, BorderStyle = BorderStyle.FixedSingle };
+                var num = new NumericUpDown { Minimum = 1, Maximum = 600, Value = oldMin > 0 ? oldMin : 30, Left = 100, Top = 48, Width = 100, BackColor = C_BG, ForeColor = C_TEXT };
+                var numEarly = new NumericUpDown { Minimum = 1, Maximum = 60, Value = oldEarly, Left = 100, Top = 78, Width = 100, BackColor = C_BG, ForeColor = C_TEXT };
+                dlg.Size = new Size(340, 200);
+                dlg.Controls.Add(new Label { Text = "地图名：", Left = 16, Top = 21, AutoSize = true });
+                dlg.Controls.Add(new Label { Text = "对局时长(分)：", Left = 16, Top = 51, AutoSize = true });
+                dlg.Controls.Add(new Label { Text = "提前进场(分)：", Left = 16, Top = 81, AutoSize = true });
+                dlg.Controls.Add(tb); dlg.Controls.Add(num); dlg.Controls.Add(numEarly);
+                var ok = new Button { Text = "确定", DialogResult = DialogResult.OK, Left = 100, Top = 132, Width = 80 };
+                var cancel = new Button { Text = "取消", DialogResult = DialogResult.Cancel, Left = 195, Top = 132, Width = 80 };
                 dlg.Controls.Add(ok); dlg.Controls.Add(cancel);
                 dlg.AcceptButton = ok; dlg.CancelButton = cancel;
                 if (dlg.ShowDialog(this) != DialogResult.OK) return;
                 string name = tb.Text.Trim();
                 if (string.IsNullOrEmpty(name)) return;
-                if (index >= 0) { maps[index].Name = name; maps[index].Minutes = (int)num.Value; }
-                else { maps.Add(new MapTimer(name, (int)num.Value)); selected = maps.Count - 1; }
+                if (index >= 0) { maps[index].Name = name; maps[index].Minutes = (int)num.Value; maps[index].EnterEarly = (int)numEarly.Value; }
+                else { maps.Add(new MapTimer(name, (int)num.Value, (int)numEarly.Value)); selected = maps.Count - 1; }
                 SaveSettings();
             }
         }
@@ -387,8 +396,9 @@ namespace TimerTool
         private void StartTimer()
         {
             if (selected < 0 || selected >= maps.Count) { statusText = "请先选择地图"; Invalidate(); return; }
+            if (maps[selected].Minutes <= 0) { statusText = "请先设置该地图的对局时长（点「改」）"; Invalidate(); return; }
             if (running && !paused) return;
-            if (!running) { total = TimeSpan.FromMinutes(maps[selected].Minutes); remaining = total; fired.Clear(); }
+            if (!running) { total = TimeSpan.FromMinutes(maps[selected].EnterAtMinutes); remaining = total; fired.Clear(); }
             running = true; paused = false; tick.Start();
             statusText = "计时中 · F4 大退到托盘，到点提醒";
         }
@@ -404,7 +414,7 @@ namespace TimerTool
         private void ResetTimer()
         {
             tick.Stop(); flashTimer.Stop(); running = false; paused = false; fired.Clear();
-            total = selected >= 0 && selected < maps.Count ? TimeSpan.FromMinutes(maps[selected].Minutes) : TimeSpan.FromMinutes(30);
+            total = selected >= 0 && selected < maps.Count ? TimeSpan.FromMinutes(maps[selected].EnterAtMinutes) : TimeSpan.FromMinutes(20);
             remaining = total; statusText = "就绪 · 双击地图开始倒计时";
         }
 
@@ -413,21 +423,22 @@ namespace TimerTool
             if (paused) return;
             remaining = remaining.Subtract(TimeSpan.FromMilliseconds(tick.Interval));
             if (remaining <= TimeSpan.Zero) { remaining = TimeSpan.Zero; Finish(); return; }
+            // 最后 3/2/1 分钟各提醒一次
             double leftMin = remaining.TotalMinutes;
-            foreach (int rp in remindPoints)
+            foreach (int rp in new[] { 3, 2, 1 })
                 if (leftMin <= rp && leftMin > rp - 0.05 && !fired.Contains(rp))
                 {
                     fired.Add(rp);
-                    Notify("还剩 " + rp + " 分钟", (selected >= 0 && selected < maps.Count ? maps[selected].Name : "地图") + " · 还剩 " + rp + " 分钟，准备进场！");
+                    Notify("还有 " + rp + " 分钟进场", (selected >= 0 && selected < maps.Count ? maps[selected].Name : "地图") + " · 还有 " + rp + " 分钟进场！");
                 }
         }
 
         private void Finish()
         {
             tick.Stop(); running = false; paused = false;
-            statusText = "时间到 · 可以进场了";
+            statusText = "进场时间到 · 快进游戏！";
             todayCount++; SaveStats();
-            Notify("时间到 · 可以进场", (selected >= 0 && selected < maps.Count ? maps[selected].Name : "地图") + " 倒计时结束，进场吧！", true);
+            Notify("进场时间到", (selected >= 0 && selected < maps.Count ? maps[selected].Name : "地图") + " · 现在进场，对局还剩 " + (selected >= 0 && selected < maps.Count ? maps[selected].EnterEarly : 10) + " 分钟！", true);
         }
 
         private void Notify(string title, string text, bool strong = false)
@@ -464,12 +475,7 @@ namespace TimerTool
                 if (File.Exists(SettingsFile))
                     foreach (var line in File.ReadAllLines(SettingsFile))
                     {
-                        if (line.StartsWith("map=")) { var p = line.Substring(4).Split('|'); if (p.Length == 2 && int.TryParse(p[1], out int m)) maps.Add(new MapTimer(p[0], m)); }
-                        else if (line.StartsWith("remind="))
-                        {
-                            remindPoints.Clear();
-                            foreach (var x in line.Substring(7).Split(',')) if (int.TryParse(x.Trim(), out int v)) remindPoints.Add(v);
-                        }
+                        if (line.StartsWith("map=")) { var p = line.Substring(4).Split('|'); if (int.TryParse(p[1], out int m)) { int e = p.Length > 2 && int.TryParse(p[2], out int ev) ? ev : 10; maps.Add(new MapTimer(p[0], m, e)); } }
                         else if (line.StartsWith("top=")) topMost = line.Substring(4) == "1";
                         else if (line.StartsWith("sound=")) soundOn = line.Substring(6) == "1";
                     }
@@ -490,8 +496,7 @@ namespace TimerTool
             {
                 if (!Directory.Exists(DataDir)) Directory.CreateDirectory(DataDir);
                 var lines = new List<string>();
-                foreach (var m in maps) lines.Add("map=" + m.Name + "|" + m.Minutes);
-                lines.Add("remind=" + string.Join(",", remindPoints));
+                foreach (var m in maps) lines.Add("map=" + m.Name + "|" + m.Minutes + "|" + m.EnterEarly);
                 lines.Add("top=" + (topMost ? "1" : "0"));
                 lines.Add("sound=" + (soundOn ? "1" : "0"));
                 File.WriteAllLines(SettingsFile, lines);
