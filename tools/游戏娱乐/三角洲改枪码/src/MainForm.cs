@@ -25,16 +25,16 @@ namespace GunCodeTool
         [DllImport("user32.dll")] private static extern IntPtr SendMessage(IntPtr hWnd, int Msg, IntPtr wParam, IntPtr lParam);
         private const int WM_NCLBUTTONDOWN = 0xA1, HTCAPTION = 0x2;
 
-        private static readonly Color C_BG = Color.FromArgb(245, 247, 250);
+        private static readonly Color C_BG = Color.FromArgb(234, 243, 252);
         private static readonly Color C_PANEL = Color.FromArgb(255, 255, 255);
-        private static readonly Color C_PANEL2 = Color.FromArgb(238, 242, 248);
-        private static readonly Color C_CYAN = Color.FromArgb(48, 120, 190);
+        private static readonly Color C_PANEL2 = Color.FromArgb(223, 236, 248);
+        private static readonly Color C_CYAN = Color.FromArgb(50, 110, 185);
         private static readonly Color C_ORANGE = Color.FromArgb(210, 120, 50);
-        private static readonly Color C_GREEN = Color.FromArgb(30, 140, 90);
+        private static readonly Color C_GREEN = Color.FromArgb(30, 130, 90);
         private static readonly Color C_RED = Color.FromArgb(200, 60, 70);
-        private static readonly Color C_TEXT = Color.FromArgb(40, 50, 65);
-        private static readonly Color C_DIM = Color.FromArgb(130, 142, 158);
-        private static readonly Color C_GRID = Color.FromArgb(232, 236, 242);
+        private static readonly Color C_TEXT = Color.FromArgb(40, 55, 75);
+        private static readonly Color C_DIM = Color.FromArgb(120, 140, 165);
+        private static readonly Color C_GRID = Color.FromArgb(216, 232, 246);
 
         private Font fTitle, fBig, fLabel, fSmall, fMono, fTag;
         private Timer uiTimer;
@@ -50,7 +50,7 @@ namespace GunCodeTool
         private List<Rectangle> catRects = new List<Rectangle>();
         private List<Rectangle> codeRects = new List<Rectangle>();
         private List<Rectangle> btnRects = new List<Rectangle>();
-        private Rectangle rcSearch, rcAdd, rcImport, rcExport;
+        private Rectangle rcSearch, rcAdd, rcManual, rcImport, rcExport;
         private List<int> filtered = new List<int>();
 
         private string DataDir => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "GeekHubTools", "三角洲改枪码");
@@ -107,12 +107,12 @@ namespace GunCodeTool
         {
             g.Clear(C_BG);
             // 极淡的点阵纹理（不抢眼）
-            using (var br = new SolidBrush(Color.FromArgb(228, 232, 238)))
+            using (var br = new SolidBrush(Color.FromArgb(219, 233, 245)))
                 for (int x = 12; x < Width; x += 24)
                     for (int y = 12; y < Height; y += 24)
                         g.FillRectangle(br, x, y, 2, 2);
             // 顶部一条细蓝线
-            using (var p = new Pen(Color.FromArgb(210, 225, 240), 1)) g.DrawLine(p, 0, 56, Width, 56);
+            using (var p = new Pen(Color.FromArgb(204, 222, 240), 1)) g.DrawLine(p, 0, 56, Width, 56);
         }
 
         private void DrawCorner(Graphics g, int x, int y, int dx, int dy)
@@ -126,8 +126,8 @@ namespace GunCodeTool
 
         private void DrawHeader(Graphics g)
         {
-            using (var br = new SolidBrush(Color.FromArgb(252, 253, 255))) g.FillRectangle(br, 0, 0, Width, 56);
-            using (var p = new Pen(Color.FromArgb(220, 228, 238), 1)) g.DrawLine(p, 0, 55, Width, 55);
+            using (var br = new SolidBrush(Color.FromArgb(243, 249, 255))) g.FillRectangle(br, 0, 0, Width, 56);
+            using (var p = new Pen(Color.FromArgb(204, 222, 240), 1)) g.DrawLine(p, 0, 55, Width, 55);
             g.DrawString("改枪码库  /  GUNCODE", fTitle, new SolidBrush(C_TEXT), 22, 16);
             g.DrawString("三角洲行动 · 配装管理", fSmall, new SolidBrush(C_DIM), 300, 21);
             // 右上角关闭
@@ -153,7 +153,7 @@ namespace GunCodeTool
                 if (sel) { using (var b = new SolidBrush(Color.FromArgb(235, 244, 252))) g.FillRectangle(b, r); using (var p = new Pen(C_CYAN, 1)) g.DrawRectangle(p, r); }
                 else if (hov) { using (var b = new SolidBrush(Color.FromArgb(245, 248, 252))) g.FillRectangle(b, r); }
                 using (var b = new SolidBrush(sel ? C_CYAN : C_DIM)) g.FillRectangle(b, r.X, r.Y + 8, 3, 22);
-                g.DrawString(cat, fLabel, new SolidBrush(sel ? Color.White : C_TEXT), r.X + 14, r.Y + 8);
+                g.DrawString(cat, fLabel, new SolidBrush(sel ? C_CYAN : C_TEXT), r.X + 14, r.Y + 8);
                 g.DrawString(cnt.ToString("00"), fTag, new SolidBrush(sel ? C_CYAN : C_DIM), r.Right - 34, r.Y + 11);
                 y += 42;
             }
@@ -178,10 +178,12 @@ namespace GunCodeTool
                 new SolidBrush(string.IsNullOrEmpty(search) ? C_DIM : C_TEXT), rcSearch.X + 10, rcSearch.Y + 8);
 
             // 顶部按钮
-            rcAdd = new Rectangle(px + 14, py + 50, 100, 30);
-            rcImport = new Rectangle(px + 122, py + 50, 84, 30);
-            rcExport = new Rectangle(px + 214, py + 50, 84, 30);
-            DrawSmallBtn(g, rcAdd, "+ 新增", C_CYAN);
+            rcAdd = new Rectangle(px + 14, py + 50, 130, 30);
+            rcManual = new Rectangle(px + 152, py + 50, 84, 30);
+            rcImport = new Rectangle(px + 244, py + 50, 84, 30);
+            rcExport = new Rectangle(px + 336, py + 50, 84, 30);
+            DrawSmallBtn(g, rcAdd, "智能粘贴添加", C_CYAN);
+            DrawSmallBtn(g, rcManual, "手动新增", C_DIM);
             DrawSmallBtn(g, rcImport, "导入", C_DIM);
             DrawSmallBtn(g, rcExport, "导出", C_DIM);
 
@@ -195,11 +197,11 @@ namespace GunCodeTool
                 codeRects.Add(r);
                 bool sel = idx == selCode, hov = idx == hoverCode;
                 if (sel) { using (var b = new SolidBrush(Color.FromArgb(232, 242, 252))) g.FillRectangle(b, r); using (var pen = new Pen(C_CYAN, 1.5f)) g.DrawRectangle(pen, r); }
-                else if (hov) { using (var b = new SolidBrush(Color.FromArgb(22, 32, 46))) g.FillRectangle(b, r); }
+                else if (hov) { using (var b = new SolidBrush(Color.FromArgb(242, 247, 253))) g.FillRectangle(b, r); }
                 else { using (var b = new SolidBrush(Color.FromArgb(250, 252, 254))) g.FillRectangle(b, r); }
                 using (var b = new SolidBrush(sel ? C_CYAN : Color.FromArgb(210, 220, 232))) g.FillRectangle(b, r.X, r.Y, 3, r.Height);
 
-                g.DrawString(c.Name, fLabel, new SolidBrush(sel ? Color.White : C_TEXT), r.X + 16, r.Y + 8);
+                g.DrawString(c.Name, fLabel, new SolidBrush(sel ? C_CYAN : C_TEXT), r.X + 16, r.Y + 8);
                 // 截断显示枪码
                 string shown = c.Code.Length > 46 ? c.Code.Substring(0, 46) + "…" : c.Code;
                 g.DrawString(shown, fMono, new SolidBrush(C_GREEN), r.X + 16, r.Y + 32);
@@ -213,7 +215,7 @@ namespace GunCodeTool
             }
             if (filtered.Count == 0)
             {
-                g.DrawString("// 暂无改枪码，点「+ 新增」开始", fSmall, new SolidBrush(C_DIM), px + 30, py + 110);
+                g.DrawString("// 暂无改枪码 · 点「智能粘贴添加」或按 F1，直接粘贴识别", fSmall, new SolidBrush(C_DIM), px + 30, py + 110);
             }
         }
 
@@ -227,7 +229,7 @@ namespace GunCodeTool
         private void DrawFooter(Graphics g)
         {
             g.DrawString($"TOTAL {codes.Count} CODES  ·  DB: %LOCALAPPDATA%\\GeekHubTools\\三角洲改枪码", fTag, new SolidBrush(C_DIM), 24, Height - 30);
-            g.DrawString("F1 新增   F2 复制选中   Del 删除选中", fTag, new SolidBrush(C_DIM), Width - 350, Height - 30);
+            g.DrawString("F1 粘贴添加   F2 复制选中   Del 删除选中   双击编辑", fTag, new SolidBrush(C_DIM), Width - 400, Height - 30);
         }
 
         private void DrawGlow(Graphics g, string text, Font font, Color color, float x, float y, int spread)
@@ -257,7 +259,8 @@ namespace GunCodeTool
             if (rcSearch.Contains(e.Location)) { typing = true; return; }
             typing = false;
             // 顶部按钮
-            if (rcAdd.Contains(e.Location)) { AddCode(); return; }
+            if (rcAdd.Contains(e.Location)) { SmartPasteAdd(); return; }
+            if (rcManual.Contains(e.Location)) { AddCode(); return; }
             if (rcImport.Contains(e.Location)) { ImportData(); return; }
             if (rcExport.Contains(e.Location)) { ExportData(); return; }
             // 卡片 & 复制
@@ -282,7 +285,7 @@ namespace GunCodeTool
             for (int i = 0; i < catRects.Count; i++) if (catRects[i].Contains(e.Location)) hc = i;
             for (int i = 0; i < codeRects.Count; i++) if (codeRects[i].Contains(e.Location)) ho = filtered[i];
             if (hc != hoverCat || ho != hoverCode) { hoverCat = hc; hoverCode = ho; Invalidate(); }
-            Cursor = (hc >= 0 || ho >= 0 || rcAdd.Contains(e.Location) || rcSearch.Contains(e.Location)) ? Cursors.Hand : Cursors.Default;
+            Cursor = (hc >= 0 || ho >= 0 || rcAdd.Contains(e.Location) || rcManual.Contains(e.Location) || rcSearch.Contains(e.Location)) ? Cursors.Hand : Cursors.Default;
         }
 
         private void MainForm_KeyDown(object sender, KeyEventArgs e)
@@ -295,7 +298,7 @@ namespace GunCodeTool
                 { search += e.KeyData.ToString(); FilterList(); }
                 e.Handled = true; return;
             }
-            if (e.KeyCode == Keys.F1) AddCode();
+            if (e.KeyCode == Keys.F1) SmartPasteAdd();
             else if (e.KeyCode == Keys.F2 && selCode >= 0) CopyCode(codes[selCode]);
             else if (e.KeyCode == Keys.Delete && selCode >= 0) DeleteCode();
             else return;
@@ -315,6 +318,126 @@ namespace GunCodeTool
                     if (!hay.Contains(search.ToLower())) continue;
                 }
                 filtered.Add(i);
+            }
+        }
+
+        // ===== 智能粘贴添加 =====
+        private static readonly Tuple<string, string>[] CatKeywords = {
+            // 顺序敏感：具体的（m700/s12k）先于宽泛的（m7/s）匹配
+            Tuple.Create("狙击枪", "sv-98|sv98|m700|r93|awm|awp|m82|dsr|m24"),
+            Tuple.Create("霰弹枪", "m1014|s12k|mp155|spas|m870|saiga"),
+            Tuple.Create("轻机枪", "m249|pkm|qjy|qjb|rpd|rpk"),
+            Tuple.Create("精确射手", "sr-25|sr25|psg1|ps g1|mk14|mini14|g3|s7"),
+            Tuple.Create("手枪", "g17|g18|m9|357|m45|p226|usp|deagle"),
+            Tuple.Create("冲锋枪", "smg|uzi|mp5|mp7|p90|sr-3m|sr3m|vector|pp-19|pp19|bizon"),
+            Tuple.Create("突击步枪", "m7|carv|k416|akm|ak12|ak-12|aug|m16|as val|asval|scar|aks|famas|hk416"),
+        };
+
+        private string GuessCategory(string weapon)
+        {
+            if (string.IsNullOrEmpty(weapon)) return activeCat;
+            string w = weapon.ToLower();
+            foreach (var kv in CatKeywords)
+                foreach (var kw in kv.Item2.Split('|'))
+                    if (w.Contains(kw)) return kv.Item1;
+            return "其他";
+        }
+
+        private bool LooksLikeCode(string s)
+        {
+            return !string.IsNullOrEmpty(s) && s.Length >= 4 && s.All(char.IsLetterOrDigit);
+        }
+
+        private GunCode ParseLine(string line, string customName, bool single)
+        {
+            var segs = line.Split(new[] { '-', '—', '－', '|', '｜', '/' }, StringSplitOptions.RemoveEmptyEntries)
+                           .Select(x => x.Trim()).Where(x => x.Length > 0).ToList();
+            string weapon = null, mode = null, code = null;
+            if (segs.Count >= 3)
+            {
+                weapon = segs[0];
+                code = segs[segs.Count - 1];
+                mode = string.Join("-", segs.GetRange(1, segs.Count - 2));
+            }
+            else if (segs.Count == 2)
+            {
+                if (LooksLikeCode(segs[1])) { weapon = segs[0]; code = segs[1]; }
+                else if (LooksLikeCode(segs[0])) { weapon = segs[1]; code = segs[0]; }
+                else { weapon = segs[0]; code = segs[1]; }
+            }
+            else if (segs.Count == 1)
+            {
+                if (LooksLikeCode(segs[0])) code = segs[0];
+                else return null;
+            }
+            if (code == null || code.Length < 4) return null;
+
+            string name;
+            if (customName.Length > 0 && single) name = customName;
+            else
+            {
+                name = (weapon ?? "");
+                if (!string.IsNullOrEmpty(mode)) name = name.Length > 0 ? name + "-" + mode : mode;
+                if (string.IsNullOrEmpty(name)) name = "改枪码 " + DateTime.Now.ToString("MMdd-HHmm");
+            }
+            return new GunCode
+            {
+                Category = GuessCategory(weapon),
+                Name = name,
+                Code = code,
+                Note = "",
+                Tags = mode ?? ""
+            };
+        }
+
+        private void SmartPasteAdd()
+        {
+            string clip = "";
+            try { if (Clipboard.ContainsText()) clip = Clipboard.GetText(); } catch (Exception) { }
+            using (var d = new Form())
+            {
+                d.Text = "粘贴添加改枪码";
+                d.FormBorderStyle = FormBorderStyle.FixedDialog;
+                d.StartPosition = FormStartPosition.CenterParent;
+                d.Size = new Size(640, 440);
+                d.BackColor = C_PANEL; d.ForeColor = C_TEXT;
+                d.MinimizeBox = false; d.MaximizeBox = false;
+                var tip = new Label { Text = "粘贴改枪码（支持多行批量）· 格式：武器名-模式-枪码，如 M7战斗步枪-烽火地带-6M5BV7K0378HGEGT48RNB", Left = 16, Top = 14, AutoSize = true, ForeColor = C_DIM };
+                var tb = new TextBox { Left = 16, Top = 38, Width = 590, Height = 200, Multiline = true, ScrollBars = ScrollBars.Vertical, BackColor = C_BG, ForeColor = C_TEXT, Font = new Font("Consolas", 10F), Text = clip };
+                var lbl = new Label { Text = "名称（可留空 · 不填则自动按「武器-模式」生成，单条粘贴时可自定义）：", Left = 16, Top = 250, AutoSize = true, ForeColor = C_DIM };
+                var tbName = new TextBox { Left = 16, Top = 272, Width = 590, BackColor = C_BG, ForeColor = C_TEXT };
+                var ok = new Button { Text = "智能识别并添加", DialogResult = DialogResult.OK, Left = 356, Top = 330, Width = 140, Height = 32 };
+                var cancel = new Button { Text = "取消", DialogResult = DialogResult.Cancel, Left = 506, Top = 330, Width = 80, Height = 32 };
+                d.Controls.AddRange(new Control[] { tip, tb, lbl, tbName, ok, cancel });
+                d.AcceptButton = ok; d.CancelButton = cancel;
+                if (d.ShowDialog(this) != DialogResult.OK) return;
+
+                var lines = tb.Text.Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
+                int added = 0, dup = 0, bad = 0;
+                string firstCat = null;
+                foreach (var raw in lines)
+                {
+                    string line = raw.Trim();
+                    if (line.Length == 0) continue;
+                    GunCode c = ParseLine(line, tbName.Text.Trim(), lines.Length == 1);
+                    if (c == null) { bad++; continue; }
+                    if (codes.Any(x => x.Code.Equals(c.Code, StringComparison.OrdinalIgnoreCase))) { dup++; continue; }
+                    if (!categories.Contains(c.Category)) categories.Add(c.Category);
+                    codes.Add(c); added++;
+                    if (firstCat == null) firstCat = c.Category;
+                }
+                if (added > 0)
+                {
+                    if (firstCat != null) activeCat = firstCat;
+                    selCode = -1;
+                    SaveData(); FilterList(); Invalidate();
+                }
+                MessageBox.Show(this,
+                    added > 0
+                        ? "已添加 " + added + " 条（自动分类）" + (dup > 0 ? " · 跳过重复 " + dup + " 条" : "") + (bad > 0 ? " · 无法识别 " + bad + " 条" : "")
+                        : "没有添加任何条目" + (dup > 0 ? "（全部与已有枪码重复）" : bad > 0 ? "（无法识别，格式应为：武器名-模式-枪码）" : ""),
+                    added > 0 ? "成功" : "提示",
+                    MessageBoxButtons.OK, added > 0 ? MessageBoxIcon.Information : MessageBoxIcon.Warning);
             }
         }
 
