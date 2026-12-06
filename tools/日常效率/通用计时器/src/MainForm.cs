@@ -343,11 +343,22 @@ namespace TimerTool
         // ===== 业务逻辑（保留） =====
         private void DefaultMaps()
         {
+            // 时长由用户实测提供（2026-12-06）
             maps.Clear();
-            maps.Add(new MapTimer("零号大坝", 0, 10)); maps.Add(new MapTimer("长弓溪谷", 0, 10));
-            maps.Add(new MapTimer("航天基地", 0, 10)); maps.Add(new MapTimer("巴克什", 0, 10));
-            maps.Add(new MapTimer("潮汐监狱", 0, 10)); maps.Add(new MapTimer("攀升", 0, 10));
-            maps.Add(new MapTimer("烬区", 0, 10)); maps.Add(new MapTimer("临界点", 0, 10));
+            maps.Add(new MapTimer("零号大坝·常规", 30, 10));
+            maps.Add(new MapTimer("零号大坝·机密", 25, 10));
+            maps.Add(new MapTimer("长弓溪谷·常规", 35, 10));
+            maps.Add(new MapTimer("长弓溪谷·机密", 35, 10));
+            maps.Add(new MapTimer("AZ3·常规", 30, 10));
+            maps.Add(new MapTimer("AZ3·机密", 30, 10));
+            maps.Add(new MapTimer("巴克什·常规", 30, 10));
+            maps.Add(new MapTimer("巴克什·机密", 30, 10));
+            maps.Add(new MapTimer("航天基地·常规", 30, 10));
+            maps.Add(new MapTimer("航天基地·机密", 30, 10));
+            maps.Add(new MapTimer("潮汐监狱", 30, 10));
+            maps.Add(new MapTimer("攀升", 0, 10));
+            maps.Add(new MapTimer("烬区", 0, 10));
+            maps.Add(new MapTimer("临界点", 0, 10));
         }
 
         private void EditMap(int index)
