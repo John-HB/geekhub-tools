@@ -330,7 +330,7 @@ namespace GunCodeTool
             Tuple.Create("精确射手", "sr-25|sr25|psg1|ps g1|mk14|mini14|g3|s7"),
             Tuple.Create("手枪", "g17|g18|m9|357|m45|p226|usp|deagle"),
             Tuple.Create("冲锋枪", "smg|uzi|mp5|mp7|p90|sr-3m|sr3m|vector|pp-19|pp19|bizon"),
-            Tuple.Create("突击步枪", "m7|carv|k416|akm|ak12|ak-12|aug|m16|as val|asval|scar|aks|famas|hk416"),
+            Tuple.Create("突击步枪", "m4a1|m4|m7|carv|k416|akm|ak12|ak-12|aug|m16|as val|asval|scar|aks|famas|hk416"),
         };
 
         private string GuessCategory(string weapon)
@@ -357,7 +357,10 @@ namespace GunCodeTool
             {
                 weapon = segs[0];
                 code = segs[segs.Count - 1];
-                mode = string.Join("-", segs.GetRange(1, segs.Count - 2));
+                // 模式段：优先找含「烽火/全面/战场/夜战」的中间段
+                for (int i = 1; i < segs.Count - 1; i++)
+                    if (segs[i].Contains("烽火") || segs[i].Contains("全面") || segs[i].Contains("战场") || segs[i].Contains("夜战")) { mode = segs[i]; break; }
+                if (mode == null) mode = segs[1];
             }
             else if (segs.Count == 2)
             {
@@ -392,8 +395,6 @@ namespace GunCodeTool
 
         private void SmartPasteAdd()
         {
-            string clip = "";
-            try { if (Clipboard.ContainsText()) clip = Clipboard.GetText(); } catch (Exception) { }
             using (var d = new Form())
             {
                 d.Text = "粘贴添加改枪码";
@@ -402,8 +403,8 @@ namespace GunCodeTool
                 d.Size = new Size(640, 440);
                 d.BackColor = C_PANEL; d.ForeColor = C_TEXT;
                 d.MinimizeBox = false; d.MaximizeBox = false;
-                var tip = new Label { Text = "粘贴改枪码（支持多行批量）· 格式：武器名-模式-枪码，如 M7战斗步枪-烽火地带-6M5BV7K0378HGEGT48RNB", Left = 16, Top = 14, AutoSize = true, ForeColor = C_DIM };
-                var tb = new TextBox { Left = 16, Top = 38, Width = 590, Height = 200, Multiline = true, ScrollBars = ScrollBars.Vertical, BackColor = C_BG, ForeColor = C_TEXT, Font = new Font("Consolas", 10F), Text = clip };
+                var tip = new Label { Text = "按 Ctrl+V 粘贴（支持多行批量）· 格式：武器名-模式-枪码，如 M4A1突击步枪-烽火地带-6M5C66C0378HGEGT48RNB", Left = 16, Top = 14, AutoSize = true, ForeColor = C_DIM };
+                var tb = new TextBox { Left = 16, Top = 38, Width = 590, Height = 200, Multiline = true, ScrollBars = ScrollBars.Vertical, BackColor = C_BG, ForeColor = C_TEXT, Font = new Font("Consolas", 10F) };
                 var lbl = new Label { Text = "名称（可留空 · 不填则自动按「武器-模式」生成，单条粘贴时可自定义）：", Left = 16, Top = 250, AutoSize = true, ForeColor = C_DIM };
                 var tbName = new TextBox { Left = 16, Top = 272, Width = 590, BackColor = C_BG, ForeColor = C_TEXT };
                 var ok = new Button { Text = "智能识别并添加", DialogResult = DialogResult.OK, Left = 356, Top = 330, Width = 140, Height = 32 };
@@ -421,6 +422,8 @@ namespace GunCodeTool
                     if (line.Length == 0) continue;
                     GunCode c = ParseLine(line, tbName.Text.Trim(), lines.Length == 1);
                     if (c == null) { bad++; continue; }
+                    // 关键：Code 保存完整原始串（含武器名/模式/码），复制后可直接进游戏导入
+                    c.Code = line;
                     if (codes.Any(x => x.Code.Equals(c.Code, StringComparison.OrdinalIgnoreCase))) { dup++; continue; }
                     if (!categories.Contains(c.Category)) categories.Add(c.Category);
                     codes.Add(c); added++;
