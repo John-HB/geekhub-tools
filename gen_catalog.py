@@ -53,6 +53,7 @@ for cat in sorted(os.listdir(TOOLS)):
             'exe': exe,
             'icon': meta.get('icon', '') or '🧰',
             'category': cat,
+            'version': meta.get('version', '') or '1.0.0',
         })
     if tools:
         catalog.append({'category': cat, 'tools': tools,
