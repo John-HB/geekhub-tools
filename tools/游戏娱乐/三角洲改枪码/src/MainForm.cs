@@ -17,6 +17,7 @@ namespace GunCodeTool
         public string Note = "";
         public string Tags = "";
         public string Category = "突击步枪";
+        public string Tier = "";
     }
 
     public class MainForm : Form
@@ -51,6 +52,9 @@ namespace GunCodeTool
         private List<Rectangle> codeRects = new List<Rectangle>();
         private List<Rectangle> btnRects = new List<Rectangle>();
         private Rectangle rcSearch, rcAdd, rcManual, rcImport, rcExport;
+        private List<Rectangle> tierRects = new List<Rectangle>();
+        private string tierFilter = "";
+        private static readonly string[] Tiers = { "35W以下", "40W", "45W", "50W", "55W", "60W", "65W", "70W", "70W以上" };
         private List<int> filtered = new List<int>();
 
         private string DataDir => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "GeekHubTools", "三角洲改枪码");
@@ -187,9 +191,27 @@ namespace GunCodeTool
             DrawSmallBtn(g, rcImport, "导入", C_DIM);
             DrawSmallBtn(g, rcExport, "导出", C_DIM);
 
+            // 价值档位筛选行
+            tierRects.Clear();
+            var chipLabels = new List<string> { "全部" };
+            chipLabels.AddRange(Tiers);
+            chipLabels.Add("未标价");
+            int cx = px + 14, cy = py + 88;
+            foreach (var lab in chipLabels)
+            {
+                float tw = g.MeasureString(lab, fSmall).Width + 14;
+                var cr = new Rectangle(cx, cy, (int)tw, 24);
+                tierRects.Add(cr);
+                bool on = tierFilter == (lab == "全部" ? "" : lab);
+                using (var b = new SolidBrush(on ? Color.FromArgb(214, 230, 246) : C_PANEL2)) g.FillRectangle(b, cr);
+                using (var pen = new Pen(on ? C_CYAN : Color.FromArgb(205, 215, 228), 1)) g.DrawRectangle(pen, cr);
+                g.DrawString(lab, fSmall, new SolidBrush(on ? C_CYAN : C_DIM), cr.X + 7, cr.Y + 4);
+                cx += cr.Width + 6;
+            }
+
             // 卡片列表
             codeRects.Clear();
-            int y = py + 92;
+            int y = py + 122;
             foreach (var idx in filtered)
             {
                 var c = codes[idx];
@@ -206,6 +228,9 @@ namespace GunCodeTool
                 string shown = c.Code.Length > 46 ? c.Code.Substring(0, 46) + "…" : c.Code;
                 g.DrawString(shown, fMono, new SolidBrush(C_GREEN), r.X + 16, r.Y + 32);
                 if (!string.IsNullOrEmpty(c.Note)) g.DrawString(c.Note, fSmall, new SolidBrush(C_DIM), r.X + 16, r.Y + 54);
+                // 价值档位
+                if (!string.IsNullOrEmpty(c.Tier))
+                    g.DrawString("[" + c.Tier + "]", fSmall, new SolidBrush(C_ORANGE), r.Right - 140, r.Y + 30);
                 // 复制按钮
                 var copyBtn = new Rectangle(r.Right - 72, r.Y + 26, 58, 26);
                 using (var b = new SolidBrush(Color.FromArgb(232, 242, 252))) g.FillRectangle(b, copyBtn);
@@ -258,6 +283,13 @@ namespace GunCodeTool
             // 搜索
             if (rcSearch.Contains(e.Location)) { typing = true; return; }
             typing = false;
+            // 档位筛选
+            for (int i = 0; i < tierRects.Count; i++)
+                if (tierRects[i].Contains(e.Location))
+                {
+                    tierFilter = i == 0 ? "" : (i <= Tiers.Length ? Tiers[i - 1] : "未标价");
+                    selCode = -1; FilterList(); Invalidate(); return;
+                }
             // 顶部按钮
             if (rcAdd.Contains(e.Location)) { SmartPasteAdd(); return; }
             if (rcManual.Contains(e.Location)) { AddCode(); return; }
@@ -312,6 +344,8 @@ namespace GunCodeTool
             {
                 var c = codes[i];
                 if (c.Category != activeCat) continue;
+                if (tierFilter == "未标价") { if (!string.IsNullOrEmpty(c.Tier)) continue; }
+                else if (tierFilter.Length > 0 && c.Tier != tierFilter) continue;
                 if (!string.IsNullOrEmpty(search))
                 {
                     var hay = (c.Name + c.Code + c.Note + c.Tags).ToLower();
@@ -330,7 +364,7 @@ namespace GunCodeTool
             Tuple.Create("精确射手", "sr-25|sr25|psg1|ps g1|mk14|mini14|g3|s7"),
             Tuple.Create("手枪", "g17|g18|m9|357|m45|p226|usp|deagle"),
             Tuple.Create("冲锋枪", "smg|uzi|mp5|mp7|p90|sr-3m|sr3m|vector|pp-19|pp19|bizon"),
-            Tuple.Create("突击步枪", "m4a1|an94|m4|m7|carv|k416|akm|ak12|ak-12|aug|m16|as val|asval|scar|aks|famas|hk416"),
+            Tuple.Create("突击步枪", "m4a1|an94|ak|m4|m7|carv|k416|akm|ak12|ak-12|aug|m16|as val|asval|scar|aks|famas|hk416"),
         };
 
         private string GuessCategory(string weapon)
@@ -365,12 +399,22 @@ namespace GunCodeTool
             string weapon = null, mode = null, code = null;
             if (segs.Count >= 3)
             {
-                weapon = segs[0];
                 code = segs[segs.Count - 1];
                 // 模式段：优先找含「烽火/全面/战场/夜战」的中间段
+                int modeIdx = -1;
                 for (int i = 1; i < segs.Count - 1; i++)
-                    if (segs[i].Contains("烽火") || segs[i].Contains("全面") || segs[i].Contains("战场") || segs[i].Contains("夜战")) { mode = segs[i]; break; }
-                if (mode == null) mode = segs[1];
+                    if (segs[i].Contains("烽火") || segs[i].Contains("全面") || segs[i].Contains("战场") || segs[i].Contains("夜战")) { modeIdx = i; break; }
+                if (modeIdx > 0)
+                {
+                    // 武器名 = 模式段之前的所有段重新拼回（保留武器名自带横杠，如 AK-12）
+                    weapon = string.Join("-", segs.Take(modeIdx));
+                    mode = segs[modeIdx];
+                }
+                else
+                {
+                    weapon = segs[0];
+                    mode = segs[1];
+                }
             }
             else if (segs.Count == 2)
             {
@@ -414,14 +458,20 @@ namespace GunCodeTool
                 d.BackColor = C_PANEL; d.ForeColor = C_TEXT;
                 d.MinimizeBox = false; d.MaximizeBox = false;
                 var tip = new Label { Text = "按 Ctrl+V 粘贴（支持多行批量）· 格式：武器名-模式-枪码，如 M4A1突击步枪-烽火地带-6M5C66C0378HGEGT48RNB", Left = 16, Top = 14, AutoSize = true, ForeColor = C_DIM };
-                var tb = new TextBox { Left = 16, Top = 38, Width = 590, Height = 200, Multiline = true, ScrollBars = ScrollBars.Vertical, BackColor = C_BG, ForeColor = C_TEXT, Font = new Font("Consolas", 10F) };
-                var lbl = new Label { Text = "名称（可留空 · 不填则自动按「武器-模式」生成，单条粘贴时可自定义）：", Left = 16, Top = 250, AutoSize = true, ForeColor = C_DIM };
-                var tbName = new TextBox { Left = 16, Top = 272, Width = 590, BackColor = C_BG, ForeColor = C_TEXT };
-                var ok = new Button { Text = "智能识别并添加", DialogResult = DialogResult.OK, Left = 356, Top = 330, Width = 140, Height = 32 };
-                var cancel = new Button { Text = "取消", DialogResult = DialogResult.Cancel, Left = 506, Top = 330, Width = 80, Height = 32 };
-                d.Controls.AddRange(new Control[] { tip, tb, lbl, tbName, ok, cancel });
+                var tb = new TextBox { Left = 16, Top = 38, Width = 590, Height = 170, Multiline = true, ScrollBars = ScrollBars.Vertical, BackColor = C_BG, ForeColor = C_TEXT, Font = new Font("Consolas", 10F) };
+                var lblTier = new Label { Text = "价值档位（可选，批量时全部条目使用此档位）：", Left = 16, Top = 214, AutoSize = true, ForeColor = C_DIM };
+                var cbTier = new ComboBox { Left = 16, Top = 236, Width = 200, BackColor = C_BG, ForeColor = C_TEXT, DropDownStyle = ComboBoxStyle.DropDownList };
+                cbTier.Items.Add("未标价");
+                foreach (var t in Tiers) cbTier.Items.Add(t);
+                cbTier.SelectedIndex = 0;
+                var lbl = new Label { Text = "名称（可留空 · 不填则自动按「武器-模式」生成，单条粘贴时可自定义）：", Left = 16, Top = 270, AutoSize = true, ForeColor = C_DIM };
+                var tbName = new TextBox { Left = 16, Top = 292, Width = 590, BackColor = C_BG, ForeColor = C_TEXT };
+                var ok = new Button { Text = "智能识别并添加", DialogResult = DialogResult.OK, Left = 356, Top = 340, Width = 140, Height = 32 };
+                var cancel = new Button { Text = "取消", DialogResult = DialogResult.Cancel, Left = 506, Top = 340, Width = 80, Height = 32 };
+                d.Controls.AddRange(new Control[] { tip, tb, lblTier, cbTier, lbl, tbName, ok, cancel });
                 d.AcceptButton = ok; d.CancelButton = cancel;
                 if (d.ShowDialog(this) != DialogResult.OK) return;
+                string tier = cbTier.SelectedItem != null && cbTier.SelectedItem.ToString() == "未标价" ? "" : (cbTier.SelectedItem != null ? cbTier.SelectedItem.ToString() : "");
 
                 var lines = tb.Text.Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
                 int added = 0, dup = 0, bad = 0;
@@ -434,6 +484,7 @@ namespace GunCodeTool
                     if (c == null) { bad++; continue; }
                     // 关键：Code 保存完整原始串（含武器名/模式/码），复制后可直接进游戏导入
                     c.Code = line;
+                    c.Tier = tier;
                     if (codes.Any(x => x.Code.Equals(c.Code, StringComparison.OrdinalIgnoreCase))) { dup++; continue; }
                     if (!categories.Contains(c.Category)) categories.Add(c.Category);
                     codes.Add(c); added++;
@@ -484,7 +535,7 @@ namespace GunCodeTool
                 d.Text = editing ? "编辑改枪码" : "新增改枪码";
                 d.FormBorderStyle = FormBorderStyle.FixedDialog;
                 d.StartPosition = FormStartPosition.CenterParent;
-                d.Size = new Size(560, 420);
+                d.Size = new Size(560, 460);
                 d.BackColor = C_PANEL; d.ForeColor = C_TEXT;
                 d.MinimizeBox = false; d.MaximizeBox = false;
                 int x = 110;
@@ -495,14 +546,20 @@ namespace GunCodeTool
                 var tbCode = new TextBox { Text = c.Code, Left = x, Top = 86, Width = 410, Height = 110, Multiline = true, ScrollBars = ScrollBars.Vertical, BackColor = C_BG, ForeColor = C_GREEN, Font = new Font("Consolas", 10F) };
                 var tbNote = new TextBox { Text = c.Note, Left = x, Top = 210, Width = 410, Height = 56, Multiline = true, BackColor = C_BG, ForeColor = C_TEXT };
                 var tbTags = new TextBox { Text = c.Tags, Left = x, Top = 280, Width = 410, BackColor = C_BG, ForeColor = C_TEXT };
+                var cbTier = new ComboBox { Left = x, Top = 314, Width = 200, BackColor = C_BG, ForeColor = C_TEXT, DropDownStyle = ComboBoxStyle.DropDownList };
+                cbTier.Items.Add("未标价");
+                foreach (var t in Tiers) cbTier.Items.Add(t);
+                cbTier.SelectedItem = string.IsNullOrEmpty(c.Tier) ? "未标价" : c.Tier;
+                if (cbTier.SelectedItem == null) cbTier.SelectedIndex = 0;
                 d.Controls.Add(new Label { Text = "名称：", Left = 20, Top = 21, AutoSize = true });
                 d.Controls.Add(new Label { Text = "分类：", Left = 20, Top = 55, AutoSize = true });
                 d.Controls.Add(new Label { Text = "改枪码：", Left = 20, Top = 89, AutoSize = true });
                 d.Controls.Add(new Label { Text = "备注：", Left = 20, Top = 213, AutoSize = true });
                 d.Controls.Add(new Label { Text = "标签：", Left = 20, Top = 283, AutoSize = true });
-                d.Controls.Add(tbName); d.Controls.Add(cbCat); d.Controls.Add(tbCode); d.Controls.Add(tbNote); d.Controls.Add(tbTags);
-                var ok = new Button { Text = "确定", DialogResult = DialogResult.OK, Left = 180, Top = 330, Width = 90 };
-                var cancel = new Button { Text = "取消", DialogResult = DialogResult.Cancel, Left = 290, Top = 330, Width = 90 };
+                d.Controls.Add(new Label { Text = "价值档位：", Left = 20, Top = 317, AutoSize = true });
+                d.Controls.Add(tbName); d.Controls.Add(cbCat); d.Controls.Add(tbCode); d.Controls.Add(tbNote); d.Controls.Add(tbTags); d.Controls.Add(cbTier);
+                var ok = new Button { Text = "确定", DialogResult = DialogResult.OK, Left = 180, Top = 356, Width = 90 };
+                var cancel = new Button { Text = "取消", DialogResult = DialogResult.Cancel, Left = 290, Top = 356, Width = 90 };
                 d.Controls.Add(ok); d.Controls.Add(cancel);
                 d.AcceptButton = ok; d.CancelButton = cancel;
                 if (d.ShowDialog(this) != DialogResult.OK) return false;
@@ -511,6 +568,7 @@ namespace GunCodeTool
                 c.Code = tbCode.Text.Trim();
                 c.Note = tbNote.Text.Trim();
                 c.Tags = tbTags.Text.Trim();
+                c.Tier = cbTier.SelectedItem != null && cbTier.SelectedItem.ToString() != "未标价" ? cbTier.SelectedItem.ToString() : "";
                 if (string.IsNullOrEmpty(c.Name)) return false;
                 if (!categories.Contains(c.Category)) { categories.Add(c.Category); activeCat = c.Category; }
                 return true;
@@ -552,7 +610,8 @@ namespace GunCodeTool
                                 Name = item.ContainsKey("name") ? item["name"] : "未命名",
                                 Code = item.ContainsKey("code") ? item["code"] : "",
                                 Note = item.ContainsKey("note") ? item["note"] : "",
-                                Tags = item.ContainsKey("tags") ? item["tags"] : ""
+                                Tags = item.ContainsKey("tags") ? item["tags"] : "",
+                                Tier = item.ContainsKey("tier") ? item["tier"] : ""
                             });
                             n++;
                         }
@@ -577,7 +636,7 @@ namespace GunCodeTool
                         var list = codes.Where(c => c.Category == cat).ToList();
                         if (list.Count == 0) continue;
                         exportObj[cat] = list.Select(c => new Dictionary<string, string> {
-                            { "name", c.Name }, { "code", c.Code }, { "note", c.Note }, { "tags", c.Tags }
+                            { "name", c.Name }, { "code", c.Code }, { "note", c.Note }, { "tags", c.Tags }, { "tier", c.Tier }
                         }).ToList();
                     }
                     var json = new JavaScriptSerializer().Serialize(exportObj);
@@ -633,6 +692,7 @@ namespace GunCodeTool
                 }
                 if (obj.ContainsKey("codes"))
                     codes = ser.Deserialize<List<GunCode>>(ser.Serialize(obj["codes"])) ?? new List<GunCode>();
+                foreach (var c in codes) if (c.Tier == null) c.Tier = "";
                 if (!categories.Contains(activeCat)) activeCat = categories[0];
             }
             catch { }
