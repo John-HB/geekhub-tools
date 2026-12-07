@@ -330,13 +330,23 @@ namespace GunCodeTool
             Tuple.Create("精确射手", "sr-25|sr25|psg1|ps g1|mk14|mini14|g3|s7"),
             Tuple.Create("手枪", "g17|g18|m9|357|m45|p226|usp|deagle"),
             Tuple.Create("冲锋枪", "smg|uzi|mp5|mp7|p90|sr-3m|sr3m|vector|pp-19|pp19|bizon"),
-            Tuple.Create("突击步枪", "m4a1|m4|m7|carv|k416|akm|ak12|ak-12|aug|m16|as val|asval|scar|aks|famas|hk416"),
+            Tuple.Create("突击步枪", "m4a1|an94|m4|m7|carv|k416|akm|ak12|ak-12|aug|m16|as val|asval|scar|aks|famas|hk416"),
         };
 
         private string GuessCategory(string weapon)
         {
             if (string.IsNullOrEmpty(weapon)) return activeCat;
             string w = weapon.ToLower();
+            // 首选：武器名自带类别后缀（如「M4A1突击步枪」「AN94突击步枪」），最可靠
+            if (w.Contains("突击步枪")) return "突击步枪";
+            if (w.Contains("冲锋枪")) return "冲锋枪";
+            if (w.Contains("狙击枪") || w.Contains("狙")) return "狙击枪";
+            if (w.Contains("霰弹枪")) return "霰弹枪";
+            if (w.Contains("轻机枪") || w.Contains("机枪")) return "轻机枪";
+            if (w.Contains("精确射手") || w.Contains("射手步枪") || w.Contains("射手")) return "精确射手";
+            if (w.Contains("步枪")) return "突击步枪";
+            if (w.Contains("手枪")) return "手枪";
+            // 次选：型号关键词表
             foreach (var kv in CatKeywords)
                 foreach (var kw in kv.Item2.Split('|'))
                     if (w.Contains(kw)) return kv.Item1;
