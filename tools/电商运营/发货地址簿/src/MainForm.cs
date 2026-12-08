@@ -47,7 +47,9 @@ class MainForm : Form
         StartPosition = FormStartPosition.CenterScreen;
         BuildUI();
         LoadData();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     static Button Btn(string t, int x, int y, int w, Control p, EventHandler onClick)
     {

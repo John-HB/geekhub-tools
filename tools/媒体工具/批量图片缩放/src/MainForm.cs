@@ -97,7 +97,9 @@ class MainForm : Form
         var inner = new List<Control> { gIn, gMode, gOut, _btnStart, _btnStop, _prog, _lblProg, _lblStats, _lstFail };
         Controls.AddRange(inner.ToArray());
         AcceptButton = _btnStart;
-    }
+    
+        UiSkin.Skin(this);
+}
 
     static void Add(Control c, Control parent) { parent.Controls.Add(c); }
 

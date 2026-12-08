@@ -50,7 +50,9 @@ namespace ClipboardHistory
             _listener.Updated += OnClipboardUpdate;
             // 对隐藏窗口注册系统剪贴板监听
             AddClipboardFormatListener(_listener.Handle);
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void SetupUi()
         {

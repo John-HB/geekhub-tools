@@ -173,7 +173,9 @@ namespace BatchRename
             rbCaseNone.CheckedChanged += (s, e) => SchedulePreview();
             rbCaseLower.CheckedChanged += (s, e) => SchedulePreview();
             rbCaseUpper.CheckedChanged += (s, e) => SchedulePreview();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static Label AddLabel(Control parent, string text, int x, int y)
         {

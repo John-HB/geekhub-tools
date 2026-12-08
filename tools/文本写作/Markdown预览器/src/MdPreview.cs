@@ -243,5 +243,7 @@ namespace MdPreview
             r = System.Text.RegularExpressions.Regex.Replace(r, "`([^`]+)`", "<code>$1</code>");
             return r;
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

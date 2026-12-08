@@ -123,5 +123,7 @@ namespace SciCalc
                 _lblResult.ForeColor = Color.Firebrick;
             }
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

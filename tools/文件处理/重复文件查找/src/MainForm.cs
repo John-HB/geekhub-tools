@@ -117,7 +117,9 @@ namespace DuplicateFinder
             });
 
             FormClosing += (s, e) => { closed = true; try { cts?.Cancel(); } catch (ObjectDisposedException) { } };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static void Collect(string dir, bool recursive, HashSet<string> exts, List<FileEntry> acc, CancellationToken token)
         {

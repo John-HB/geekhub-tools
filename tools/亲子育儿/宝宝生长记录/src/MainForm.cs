@@ -91,7 +91,9 @@ namespace GrowthRec
             Controls.Add(root);
 
             LoadData();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         double Interp(double[] xs, double[] ys, double x)
         {

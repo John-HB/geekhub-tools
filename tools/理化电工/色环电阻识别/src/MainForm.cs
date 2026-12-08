@@ -44,7 +44,9 @@ namespace ResistorColor
 
             BuildForwardTab(tab1);
             BuildReverseTab(tab2);
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // 正向：色环下拉 → 阻值
         void BuildForwardTab(TabPage page)

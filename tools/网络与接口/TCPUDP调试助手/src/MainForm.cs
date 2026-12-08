@@ -58,7 +58,9 @@ namespace TcpUdpDebugger
             BuildLayout();
             _loopTimer = new System.Windows.Forms.Timer();
             _loopTimer.Tick += OnLoopSend;
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildLayout()
         {

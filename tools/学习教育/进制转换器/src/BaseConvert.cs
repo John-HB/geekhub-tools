@@ -259,5 +259,7 @@ namespace BaseConvert
             _txtDec.Text = dec;
             _txtHex.Text = hex;
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

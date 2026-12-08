@@ -112,7 +112,9 @@ namespace TubeWeight
 
             foreach (TextBox t in new[] { txtOD, txtWall, txtLen, txtDensity })
                 t.TextChanged += (s, e) => ClearErr();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void ClearErr()
         {

@@ -37,7 +37,9 @@ namespace StartupManager
 
             BuildUi();
             Reload();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // ---------- 数据模型 ----------
         private class StartupItem

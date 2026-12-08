@@ -88,7 +88,9 @@ namespace PhCalc
             foreach (Control c in new Control[] { rbPh, rbH, rbOh })
                 c.Click += (s, e) => ClearErr();
             txtInput.TextChanged += (s, e) => ClearErr();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void ClearErr()
         {

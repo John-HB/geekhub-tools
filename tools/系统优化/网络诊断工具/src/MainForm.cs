@@ -46,7 +46,9 @@ namespace NetDiagTool
                 try { if (_pingCts != null) _pingCts.Cancel(); } catch { }
                 try { if (_cmdProc != null && !_cmdProc.HasExited) _cmdProc.Kill(); } catch { }
             };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

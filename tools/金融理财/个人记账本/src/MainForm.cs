@@ -187,7 +187,9 @@ namespace LedgerTool
 
             RebuildMonths();
             RefreshList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void RebuildMonths()
         {

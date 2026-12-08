@@ -109,7 +109,9 @@ namespace Dilution
             txtC2.TextChanged += (s, e) => ClearErr();
             txtV2.TextChanged += (s, e) => ClearErr();
             cboTarget.SelectedIndexChanged += (s, e) => ClearErr();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void ClearErr()
         {

@@ -38,7 +38,9 @@ class MainForm : Form
         StartPosition = FormStartPosition.CenterScreen;
         BuildUI();
         LoadTpls();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     static Label L(string t, int x, int y, Control p)
     {

@@ -76,7 +76,9 @@ namespace EncoderTool
             btnCopyOut.Click += delegate { CopyText(txtOut.Text); };
 
             Controls.AddRange(new Control[] { lblIn, txtIn, flow, lblOut, txtOut, lblInfo, btnCopyOut });
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Perform(int idx)
         {

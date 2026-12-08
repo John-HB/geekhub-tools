@@ -48,7 +48,9 @@ namespace TextEncrypter
             txtInput.TextChanged += (s, e) => UpdateStats();
 
             Controls.AddRange(new Control[] { lblIn, txtInput, lblPwd, txtPwd, btnEnc, btnDec, lblOut, txtOutput, btnCopy, btnPaste, btnClear, lblStats });
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void UpdateStats()
         {

@@ -110,7 +110,9 @@ namespace SedentaryReminder
                 }
                 else tray.Visible = false;
             };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         ContextMenuStrip MakeTrayMenu()
         {

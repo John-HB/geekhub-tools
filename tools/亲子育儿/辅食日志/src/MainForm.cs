@@ -87,7 +87,9 @@ namespace FoodLog
             LoadData();
             ShowSuggest();
             RefreshList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // 内置建议食材表（6-24 月）
         string Suggest(int m)

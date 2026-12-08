@@ -97,7 +97,9 @@ namespace FitnessTimer
 
             tmr = new Timer { Interval = 200 };
             tmr.Tick += (s, e) => Tick();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         static void AddCfg(TableLayoutPanel p, int row, string cap, out NumericUpDown box, int def, int min, int max)
         {

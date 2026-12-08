@@ -51,7 +51,9 @@ namespace ExpiryReminder
             _lastCheckDay = DateTime.Today;
             SaveSettings();
             _dailyTimer.Start();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string DataDir
         {

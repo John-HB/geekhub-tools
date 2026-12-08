@@ -75,7 +75,9 @@ namespace FileEncrypter
             Controls.AddRange(new Control[] { grp, RowLabel("源文件："), txtSource, btnBrowseSrc, RowLabel("输出到："), txtOutput, btnBrowseOut,
                 chkSameDir, lblPwd, txtPwd, lblHint, lblPwd2, txtPwd2, btnRun, btnCancel, progress, lblStatus });
             UpdateMode();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Label RowLabel(string t) { return new Label { Text = t, Location = new Point(15, t.Contains("源") ? 66 : 98), AutoSize = true }; }
 

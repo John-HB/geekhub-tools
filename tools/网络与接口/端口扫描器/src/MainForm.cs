@@ -56,7 +56,9 @@ namespace PortScanner
             MinimumSize = new Size(760, 520);
             StartPosition = FormStartPosition.CenterScreen;
             BuildLayout();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildLayout()
         {

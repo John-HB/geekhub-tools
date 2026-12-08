@@ -21,7 +21,9 @@ namespace ScoreStats
         }
     }
 
-    internal class Student { public string Name; public double Score; }
+    internal class Student { public string Name; public double Score; 
+        UiSkin.Skin(this);
+}
 
     internal class MainForm : Form
     {

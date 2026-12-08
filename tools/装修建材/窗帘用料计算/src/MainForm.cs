@@ -85,7 +85,9 @@ namespace CurtainCalc
 
             LoadInputs();
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Label R(int y, float size, Color c)
         {

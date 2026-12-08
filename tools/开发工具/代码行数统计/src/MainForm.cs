@@ -75,7 +75,9 @@ namespace LineCounter
             Controls.AddRange(new Control[] { lblDir, txtDir, btnBrowse, chkRecursive, lblIgnore, txtIgnore, btnRun, btnExport, btnCancel, lblMap, txtMap, list, lblStatus });
             lblStatus.Location = new System.Drawing.Point(12, 600);
             lblMap.Height = 1; // 占位，实际 lblMap 自动大小
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Dictionary<string, string> ParseMap()
         {

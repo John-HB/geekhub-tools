@@ -114,7 +114,9 @@ namespace LuckyDrawTool
             rollTimer.Interval = 80;
             rollTimer.Tick += OnRollTick;
             RebuildPool();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // 从名单文本重建待抽池（扣除已抽中）
         private void RebuildPool()

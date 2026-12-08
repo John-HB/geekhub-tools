@@ -26,7 +26,9 @@ namespace PortTool
 
             BuildUi();
             RefreshAll();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // 一条 netstat 记录
         private class NetRow

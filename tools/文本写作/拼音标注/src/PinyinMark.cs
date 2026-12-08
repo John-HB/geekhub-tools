@@ -147,5 +147,7 @@ namespace PinyinMark
             _rtf.AppendText(sbPy.ToString());
             _lblStat.Text = string.Format("汉字总数 {0}，已标注 {1}，未覆盖 {2}（□ 显示）", total, covered, total - covered);
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

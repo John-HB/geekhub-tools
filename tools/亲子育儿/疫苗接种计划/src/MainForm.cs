@@ -84,7 +84,9 @@ namespace VaccinePlan
             dtpBirth.ValueChanged += (s, e) => { Save(); Rebuild(); };
 
             Rebuild();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Lv_ItemChecked(object sender, ItemCheckedEventArgs e)
         {

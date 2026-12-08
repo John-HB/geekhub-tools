@@ -85,7 +85,9 @@ namespace FlowerGuide
             Controls.Add(root);
 
             RefreshList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void RefreshList()
         {

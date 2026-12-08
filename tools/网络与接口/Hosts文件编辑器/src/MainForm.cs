@@ -34,7 +34,9 @@ namespace HostsEditor
             StartPosition = FormStartPosition.CenterScreen;
             BuildLayout();
             Load += (s, e) => LoadHosts();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildLayout()
         {

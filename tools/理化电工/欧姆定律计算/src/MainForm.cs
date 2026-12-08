@@ -94,7 +94,9 @@ namespace OhmCalc
             txtI.TextChanged += (s, e) => ClearErr();
             txtR.TextChanged += (s, e) => ClearErr();
             txtP.TextChanged += (s, e) => ClearErr();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void ClearErr()
         {

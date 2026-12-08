@@ -63,7 +63,9 @@ namespace WorldClock
             BuildUi();
             LoadTimeZones();
             UpdateClocks();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

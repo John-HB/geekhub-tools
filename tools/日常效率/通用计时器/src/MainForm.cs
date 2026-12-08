@@ -103,7 +103,9 @@ namespace TimerTool
             LoadData();
             if (maps.Count > 0) selected = 0;
             ResetTimer();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // ===== 绘制 =====
         protected override void OnPaint(PaintEventArgs e)

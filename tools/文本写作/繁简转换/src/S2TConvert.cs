@@ -147,5 +147,7 @@ namespace S2TConvert
                 catch (Exception ex) { MessageBox.Show("保存失败：" + ex.Message, "错误"); }
             }
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

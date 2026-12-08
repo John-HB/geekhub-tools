@@ -43,7 +43,9 @@ namespace TravelExpense
             LoadSettings();
             LoadCsv();
             RefreshAll();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string DataDir
         {

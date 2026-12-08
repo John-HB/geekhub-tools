@@ -88,7 +88,9 @@ namespace ThreadSpec
                 Margin = new Padding(0, 8, 0, 0)
             };
             root.Controls.Add(lblNote);
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // 双击行复制文本
         void CopyRow()

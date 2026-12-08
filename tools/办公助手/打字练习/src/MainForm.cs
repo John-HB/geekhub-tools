@@ -132,7 +132,9 @@ namespace TypingPractice
             uiTimer.Interval = 200;
             uiTimer.Tick += OnUiTimer;
             LoadPassage();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private bool IsEnglishMode
         {

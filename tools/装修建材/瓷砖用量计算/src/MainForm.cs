@@ -90,7 +90,9 @@ namespace TileCalc
 
             SyncPreset();
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Label R(int y, float size, Color c)
         {

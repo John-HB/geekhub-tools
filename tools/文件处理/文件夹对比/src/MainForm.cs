@@ -80,7 +80,9 @@ namespace FolderComparer
 
             Controls.AddRange(new Control[] { la, txtA, btnBrowseA, lb, txtB, btnBrowseB, li, txtIgnore, chkRecursive, grp,
                 btnCompare, btnCancel, btnCopy, tabs, progress, lblStatus });
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Pick(TextBox target)
         {

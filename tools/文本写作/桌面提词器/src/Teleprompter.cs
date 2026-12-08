@@ -139,5 +139,7 @@ namespace Teleprompter
             _timer.Stop();
             if (_tele != null && !_tele.IsDisposed) _tele.Close();
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

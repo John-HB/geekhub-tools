@@ -29,7 +29,9 @@ class MainForm : Form
         MinimumSize = new Size(780, 560);
         StartPosition = FormStartPosition.CenterScreen;
         BuildUI();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     void BuildUI()
     {

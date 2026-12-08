@@ -94,7 +94,9 @@ namespace SleepCalc
 
             lblBase = new Label();
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Recalc()
         {

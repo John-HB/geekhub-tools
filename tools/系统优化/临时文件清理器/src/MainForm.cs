@@ -30,7 +30,9 @@ namespace TempCleaner
 
             BuildUi();
             FormClosing += (s, e) => { try { if (_cts != null) _cts.Cancel(); } catch { } };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // ---------- 清理项 ----------
         private class CleanupLocation

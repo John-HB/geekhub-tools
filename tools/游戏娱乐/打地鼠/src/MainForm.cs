@@ -65,7 +65,9 @@ namespace WhackMole
             LoadBest();
             for (int i = 0; i < 9; i++) _moles[i] = new Mole();
             UpdateLabels();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

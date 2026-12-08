@@ -29,7 +29,9 @@ class MainForm : Form
         MinimumSize = new Size(880, 600);
         StartPosition = FormStartPosition.CenterScreen;
         BuildUI();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     static ComboBox Cbo(int x, int y, int w, Control p)
     {

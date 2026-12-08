@@ -112,7 +112,9 @@ namespace TreeExport
             });
 
             FormClosing += (s, e) => { closed = true; try { cts?.Cancel(); } catch (ObjectDisposedException) { } };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string FormatSize(long b)
         {

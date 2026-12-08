@@ -26,7 +26,9 @@ class MainForm : Form
         MinimumSize = new Size(820, 560);
         StartPosition = FormStartPosition.CenterScreen;
         BuildUI();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     static Label L(string t, int x, int y, Control p)
     {

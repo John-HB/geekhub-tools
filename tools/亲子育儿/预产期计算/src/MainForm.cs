@@ -66,7 +66,9 @@ namespace DueDate
             txtCycle.TextChanged += (s, e) => { tmr.Stop(); tmr.Start(); };
 
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Label R(int y, float size, Color c)
         {

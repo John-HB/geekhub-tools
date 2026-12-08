@@ -144,7 +144,9 @@ namespace HashCalculator
             });
 
             FormClosing += (s, e) => { closed = true; try { cts?.Cancel(); } catch (ObjectDisposedException) { } };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void TrackCell()
         {

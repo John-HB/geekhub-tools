@@ -21,7 +21,9 @@ namespace VocabCards
         }
     }
 
-    internal class Card { public string Word; public string Meaning; }
+    internal class Card { public string Word; public string Meaning; 
+        UiSkin.Skin(this);
+}
 
     internal class MainForm : Form
     {

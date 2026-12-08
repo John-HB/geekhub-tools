@@ -67,7 +67,9 @@ namespace CompoundCalc
             cbFreq.SelectedIndexChanged += (s, e) => { tmr.Stop(); tmr.Start(); };
 
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Timer tmr;
 

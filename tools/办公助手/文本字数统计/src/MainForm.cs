@@ -100,7 +100,9 @@ namespace WordCountTool
                 debounceTimer.Stop();
                 ScheduleStats();
             };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void AddStatItem(string name)
         {

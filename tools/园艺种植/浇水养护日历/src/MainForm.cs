@@ -81,7 +81,9 @@ namespace WaterCal
 
             LoadData();
             RefreshList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void AddPlant()
         {

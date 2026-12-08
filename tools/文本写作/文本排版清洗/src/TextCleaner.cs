@@ -225,5 +225,7 @@ namespace TextCleaner
             stats[idx] = s.Length == r.Length ? 0 : (r.Length - s.Length);
             return r;
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

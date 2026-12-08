@@ -56,7 +56,9 @@ namespace SysInfoPanel
             InitCpuCounter();
             Load += MainForm_Load;
             FormClosing += (s, e) => { _timer.Stop(); DisposeCounter(); };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

@@ -112,7 +112,9 @@ namespace ImageConverter
             });
 
             FormClosing += (s, e) => { closed = true; try { cts?.Cancel(); } catch (ObjectDisposedException) { } };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static HashSet<string> ParseExts(string text)
         {

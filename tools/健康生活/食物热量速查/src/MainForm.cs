@@ -117,7 +117,9 @@ namespace FoodCalorie
             LoadBuiltIn();
             LoadCustom();
             RefreshList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void LoadBuiltIn()
         {

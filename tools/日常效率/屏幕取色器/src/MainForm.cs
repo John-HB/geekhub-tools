@@ -78,7 +78,9 @@ namespace ColorPicker
             _pollTimer.Interval = 50;
             _pollTimer.Tick += PollTick;
             _pollTimer.Start();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void SetupUi()
         {

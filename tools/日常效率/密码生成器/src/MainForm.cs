@@ -33,7 +33,9 @@ namespace PasswordGenerator
         {
             SetupUi();
             UpdateStrength();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void SetupUi()
         {

@@ -100,7 +100,9 @@ namespace FurnCheck
             txtRW.TextChanged += (s, e) => { tmr.Stop(); tmr.Start(); };
 
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Recalc()
         {

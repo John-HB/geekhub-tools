@@ -104,7 +104,9 @@ class MainForm : Form
         _preview.DragEnter += Form_DragEnter;
         _preview.DragDrop += Form_DragDrop;
         FormClosing += (s, e) => { if (_result != null) _result.Dispose(); };
-    }
+    
+        UiSkin.Skin(this);
+}
 
     Button MakeBtn(string text, EventHandler onClick)
     {

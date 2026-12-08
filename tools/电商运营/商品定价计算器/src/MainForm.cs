@@ -32,7 +32,9 @@ class MainForm : Form
         tabs.TabPages.Add(BuildReverseTab());
         tabs.TabPages.Add(BuildBatchTab());
         Controls.Add(tabs);
-    }
+    
+        UiSkin.Skin(this);
+}
 
     static Label MkLabel(string t, int x, int y, Control parent)
     {

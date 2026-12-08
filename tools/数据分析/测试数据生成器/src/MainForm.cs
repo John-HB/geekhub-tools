@@ -32,7 +32,9 @@ class MainForm : Form
         BuildUI();
         cboType.SelectedIndex = 0;
         ApplyTypeUI();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     void BuildUI()
     {

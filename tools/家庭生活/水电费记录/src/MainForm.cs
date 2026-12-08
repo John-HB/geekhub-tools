@@ -47,7 +47,9 @@ namespace UtilityBill
             BuildUi();
             LoadCsv();
             RefreshAll();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string CsvPath
         {

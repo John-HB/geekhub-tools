@@ -84,7 +84,9 @@ namespace LoanCalc
             txtMonths.TextChanged += (s, e) => { tmr.Stop(); tmr.Start(); };
 
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Control MakeRow(string cap, out TextBox box, string def)
         {

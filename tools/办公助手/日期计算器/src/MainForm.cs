@@ -43,7 +43,9 @@ namespace DateCalcTool
             UpdateGap();
             UpdateAdd();
             UpdateCountdown();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static DateTimePicker MakePicker(bool withTime)
         {

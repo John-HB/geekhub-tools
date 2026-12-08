@@ -48,7 +48,9 @@ namespace WheelLottery
             LoadOptions();
             LoadHistory();
             _wheel.Invalidate();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string DataDir
         {

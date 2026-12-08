@@ -135,5 +135,7 @@ namespace LunarQuery
                 cell++;
             }
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

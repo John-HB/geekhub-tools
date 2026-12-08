@@ -114,7 +114,9 @@ namespace PetCareCal
             LoadData();
             RefreshPets();
             RefreshList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void AddPet()
         {

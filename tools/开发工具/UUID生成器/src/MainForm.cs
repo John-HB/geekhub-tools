@@ -96,7 +96,9 @@ namespace UuidTool
             });
 
             Load += delegate { UpdatePreview(); Generate(); };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // 按当前格式选项实时预览一个示例 UUID
         void UpdatePreview()

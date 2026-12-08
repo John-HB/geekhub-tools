@@ -21,7 +21,9 @@ namespace SubnetCalculator
             MinimumSize = new Size(620, 520);
             StartPosition = FormStartPosition.CenterScreen;
             BuildLayout();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildLayout()
         {

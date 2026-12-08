@@ -78,7 +78,9 @@ namespace BudgetSheet
             };
             foreach (var r in init) dgv.Rows.Add(r[0], r[1].ToString());
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void DelRow()
         {

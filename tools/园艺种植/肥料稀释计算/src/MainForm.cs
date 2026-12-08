@@ -111,7 +111,9 @@ namespace FertCalc
 
             RecalcA();
             RecalcB();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void RecalcA()
         {

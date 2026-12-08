@@ -35,7 +35,9 @@ class MainForm : Form
         StartPosition = FormStartPosition.CenterScreen;
         BuildUI();
         LoadHistory();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     void BuildUI()
     {

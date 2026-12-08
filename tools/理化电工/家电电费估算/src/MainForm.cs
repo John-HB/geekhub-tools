@@ -196,7 +196,9 @@ namespace ElecBill
             root.SetColumnSpan(lblNote, 2);
 
             LoadData();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // 常用电器列表项
         void AddCommon(string name, double power, double hours, string note)

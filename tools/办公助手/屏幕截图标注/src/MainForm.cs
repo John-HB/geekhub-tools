@@ -137,7 +137,9 @@ namespace SnapAnnotate
 
             captureDelayTimer = new Timer { Interval = 200 };
             captureDelayTimer.Tick += OnCaptureDelayTick;
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // ---------- 截图 ----------
         private void OnFullCapture(object sender, EventArgs e)

@@ -96,7 +96,9 @@ class MainForm : Form
         KeyDown += Form_KeyDown;
         FormClosing += (s, e) => Cleanup();
         Shown += (s, e) => _canvas.Focus();
-    }
+    
+        UiSkin.Skin(this);
+}
 
     ToolStripButton Btn(string text, EventHandler onClick)
     {

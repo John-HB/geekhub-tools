@@ -67,7 +67,9 @@ namespace SensitiveCheck
             }
             return results;
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 
     internal class MainForm : Form
     {

@@ -21,7 +21,9 @@ namespace ExamCountdown
         }
     }
 
-    internal class Exam { public string Name; public DateTime Target; }
+    internal class Exam { public string Name; public DateTime Target; 
+        UiSkin.Skin(this);
+}
 
     internal class MainForm : Form
     {

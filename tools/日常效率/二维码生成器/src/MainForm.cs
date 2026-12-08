@@ -28,7 +28,9 @@ namespace QrGenerator
         {
             SetupUi();
             Regenerate();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void SetupUi()
         {

@@ -116,7 +116,9 @@ namespace MolWeight
                 Margin = new Padding(0, 6, 0, 0)
             };
             root.Controls.Add(lblNote);
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Calc()
         {

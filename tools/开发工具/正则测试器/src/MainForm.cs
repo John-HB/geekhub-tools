@@ -124,7 +124,9 @@ namespace RegexTesterTool
 
             // RichTextBox 高亮需要句柄，放到 Load 之后执行
             Load += delegate { Analyze(); };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Schedule(object sender, EventArgs e)
         {

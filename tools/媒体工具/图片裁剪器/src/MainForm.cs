@@ -50,7 +50,9 @@ class MainForm : Form
         _canvas.DragEnter += Form_DragEnter;
         _canvas.DragDrop += Form_DragDrop;
         FormClosing += (s, e) => { if (_cts != null) _cts.Cancel(); DisposeCurrent(); };
-    }
+    
+        UiSkin.Skin(this);
+}
 
     void BuildRightPanel(Panel root)
     {

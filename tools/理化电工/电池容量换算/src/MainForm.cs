@@ -99,7 +99,9 @@ namespace BatteryCalc
             txtMah.TextChanged += (s, e) => ClearErr();
             txtWh.TextChanged += (s, e) => ClearErr();
             txtVolt.TextChanged += (s, e) => ClearErr();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void ClearErr()
         {

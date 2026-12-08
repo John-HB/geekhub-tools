@@ -181,7 +181,9 @@ namespace HttpTester
 
             _cmbMethod.SelectedIndexChanged += (s, e) => UpdateBodyEnabled();
             UpdateBodyEnabled();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void UpdateBodyEnabled()
         {

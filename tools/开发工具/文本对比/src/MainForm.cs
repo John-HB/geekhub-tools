@@ -95,7 +95,9 @@ namespace DiffTool
 
             txtLeft.Text = "GeekHub 开发工具箱\n版本 1.0.0\n支持 JSON 处理\n作者：GeekHub";
             txtRight.Text = "GeekHub 开发工具箱\n版本 1.1.0\n支持 JSON 处理\n新增正则测试器\n作者：GeekHub";
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void InitEditor(TextBox txt)
         {

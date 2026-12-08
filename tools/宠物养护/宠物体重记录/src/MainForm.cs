@@ -69,7 +69,9 @@ namespace PetWeight
 
             LoadData();
             RefreshAll();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void AddRec()
         {

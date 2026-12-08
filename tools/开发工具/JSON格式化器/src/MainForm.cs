@@ -58,7 +58,9 @@ namespace JsonFormatterTool
 
             Controls.Add(txtInput);
             Controls.Add(top);
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void Run(bool produceOutput, bool compact)
         {

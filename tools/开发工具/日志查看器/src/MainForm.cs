@@ -89,7 +89,9 @@ namespace LogViewer
 
             Controls.AddRange(new Control[] { txtPath, btnBrowse, btnOpen, lblTail, txtTail, chkFromStart, chkFollow, lblEncoding,
                 lblFilter, txtFilter, chkRegex, chkErr, chkWarn, chkInfo, chkDebug, rtb, txtSearch, btnNext, btnPrev, lblStatus });
-        }
+        
+        UiSkin.Skin(this);
+}
 
         async void OpenFile()
         {

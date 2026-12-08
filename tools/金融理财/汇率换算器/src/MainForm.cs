@@ -175,7 +175,9 @@ namespace ExchangeCalc
             Controls.Add(root);
             RefreshStamp();
             Recalc();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void RefreshCombo()
         {

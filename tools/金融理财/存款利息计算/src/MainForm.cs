@@ -79,7 +79,9 @@ namespace DepositCalc
             chkRollover.CheckedChanged += (s, e) => { tmr.Stop(); tmr.Start(); };
 
             OnTermChanged();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         Timer tmr;
 

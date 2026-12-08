@@ -49,7 +49,9 @@ namespace DiskAnalyzer
             _uiTimer.Tick += UiTimer_Tick;
 
             FormClosing += (s, e) => { try { if (_cts != null) _cts.Cancel(); _uiTimer.Stop(); } catch { } };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

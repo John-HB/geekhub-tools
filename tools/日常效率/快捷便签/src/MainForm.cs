@@ -26,7 +26,9 @@ namespace QuickNotes
             try { Directory.CreateDirectory(_dataDir); } catch { }
 
             SetupUi();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void SetupUi()
         {

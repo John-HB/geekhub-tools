@@ -69,7 +69,9 @@ namespace WoodenFish
             BuildUi();
             LoadStats();
             UpdateLabels();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

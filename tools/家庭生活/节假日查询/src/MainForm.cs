@@ -43,7 +43,9 @@ namespace HolidayCal
             _selected = DateTime.Today;
             UpdateHeader();
             UpdateDetail();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string DataDir
         {

@@ -75,7 +75,9 @@ namespace LineEndingConverter
             lblStatus = new Label { Text = "就绪。请先「扫描预览」再「执行转换」", Location = new Point(12, 576), AutoSize = true, Anchor = AnchorStyles.Bottom | AnchorStyles.Left, ForeColor = Color.DimGray };
 
             Controls.AddRange(new Control[] { lblDir, txtDir, btnBrowse, chkRecursive, lblExts, txtExts, chkBackup, grp, btnScan, btnRun, btnCancel, list, progress, lblStatus });
-        }
+        
+        UiSkin.Skin(this);
+}
 
         string TargetStyle()
         {

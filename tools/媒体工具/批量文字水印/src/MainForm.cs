@@ -125,7 +125,9 @@ class MainForm : Form
 
         Controls.AddRange(new Control[] { gIn, gWm, gOut, _btnStart, _btnStop, _prog, _lblProg, _lblStats, _lstFail });
         AcceptButton = _btnStart;
-    }
+    
+        UiSkin.Skin(this);
+}
 
     void BrowseDir()
     {

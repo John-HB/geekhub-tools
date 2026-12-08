@@ -93,7 +93,9 @@ namespace GunCodeTool
 
             LoadData();
             FilterList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         protected override void OnPaint(PaintEventArgs e)
         {

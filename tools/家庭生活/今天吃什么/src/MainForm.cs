@@ -73,7 +73,9 @@ namespace WhatToEat
             LoadDishes();
             LoadHistory();
             RefreshList();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string DataDir
         {

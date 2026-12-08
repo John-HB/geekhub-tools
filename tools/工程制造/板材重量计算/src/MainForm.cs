@@ -123,7 +123,9 @@ namespace PlateWeight
             foreach (TextBox t in new[] { txtLength, txtWidth, txtThick, txtQty })
                 t.TextChanged += (s, e) => ClearErr();
             txtDensity.TextChanged += (s, e) => ClearErr();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void ClearErr()
         {

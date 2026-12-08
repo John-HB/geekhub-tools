@@ -104,7 +104,9 @@ class MainForm : Form
         _grid.Columns[2].FillWeight = 20;
 
         Controls.AddRange(new Control[] { gIn, gRule, _btnScan, _btnRun, _btnStop, _prog, _lblStats, _grid });
-    }
+    
+        UiSkin.Skin(this);
+}
 
     // ---------- 扫描预览 ----------
 

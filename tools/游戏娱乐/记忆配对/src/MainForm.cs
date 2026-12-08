@@ -57,7 +57,9 @@ namespace MemoryMatch
             StartPosition = FormStartPosition.CenterScreen;
             BuildUi();
             NewGame();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

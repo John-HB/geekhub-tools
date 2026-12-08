@@ -39,7 +39,9 @@ namespace FuelCalc
             BuildUi();
             LoadCsv();
             RecalcAll();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private static string CsvPath
         {

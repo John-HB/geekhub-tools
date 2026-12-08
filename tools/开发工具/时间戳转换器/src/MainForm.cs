@@ -128,7 +128,9 @@ namespace TimestampTool
             btnNow.Click += delegate { FillNow(); };
 
             Load += delegate { FillNow(); };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void InitValueLabel(Label lbl, int x, int y)
         {

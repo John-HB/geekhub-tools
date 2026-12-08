@@ -84,7 +84,9 @@ namespace WeightChart
             LoadEntries();
             LoadTarget();
             RefreshAll();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         double? GetTarget()
         {

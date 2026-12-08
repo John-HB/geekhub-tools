@@ -113,7 +113,9 @@ namespace WaterReminder
                     tray.Visible = false;
                 }
             };
-        }
+        
+        UiSkin.Skin(this);
+}
 
         ContextMenuStrip MakeTrayMenu()
         {

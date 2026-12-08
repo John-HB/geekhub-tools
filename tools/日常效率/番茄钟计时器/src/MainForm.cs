@@ -48,7 +48,9 @@ namespace Pomodoro
             UpdateTodayLabel();
             UpdateTimeLabel();
             UpdateModeLabel();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void SetupUi()
         {

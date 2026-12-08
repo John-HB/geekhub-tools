@@ -126,5 +126,7 @@ namespace GroupRandom
                 var t = list[i]; list[i] = list[j]; list[j] = t;
             }
         }
-    }
+    
+        UiSkin.Skin(this);
+}
 }

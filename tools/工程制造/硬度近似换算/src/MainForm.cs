@@ -98,7 +98,9 @@ namespace HardnessConv
             foreach (Control c in new Control[] { rbHrc, rbHb, rbHv })
                 c.Click += (s, e) => ClearErr();
             txtValue.TextChanged += (s, e) => ClearErr();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         void ClearErr()
         {

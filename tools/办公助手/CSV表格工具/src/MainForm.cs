@@ -102,7 +102,9 @@ namespace CsvTool
             Controls.Add(grid);
             Controls.Add(top);
             Controls.Add(status);
-        }
+        
+        UiSkin.Skin(this);
+}
 
         // ---------- 打开 ----------
         private void OnOpen(object sender, EventArgs e)

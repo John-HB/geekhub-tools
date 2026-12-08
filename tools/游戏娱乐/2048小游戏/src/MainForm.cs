@@ -64,7 +64,9 @@ namespace Game2048
             BuildUi();
             LoadBest();
             NewGame();
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildUi()
         {

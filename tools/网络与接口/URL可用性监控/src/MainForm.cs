@@ -43,7 +43,9 @@ namespace UrlMonitor
             BuildTray();
             _timer = new System.Windows.Forms.Timer();
             _timer.Tick += OnTick;
-        }
+        
+        UiSkin.Skin(this);
+}
 
         private void BuildLayout()
         {
