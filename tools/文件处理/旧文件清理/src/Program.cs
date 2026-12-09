@@ -59,6 +59,8 @@ namespace OldFileCleaner
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "旧文件清理";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(860, 620);

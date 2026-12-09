@@ -55,6 +55,8 @@ namespace PasswordHealthCheck
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "密码体检";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(620, 560);

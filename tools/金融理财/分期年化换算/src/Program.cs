@@ -34,6 +34,8 @@ namespace InstallmentIrr
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "分期年化换算（IRR 真实利率）";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(640, 560);

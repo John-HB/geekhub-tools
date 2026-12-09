@@ -33,6 +33,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "AA 分摊计算";
         Font = new Font("Microsoft YaHei UI", 9F);
         StartPosition = FormStartPosition.CenterScreen;

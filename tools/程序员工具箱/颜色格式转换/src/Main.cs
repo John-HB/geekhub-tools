@@ -26,6 +26,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "颜色格式转换";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(640, 480);

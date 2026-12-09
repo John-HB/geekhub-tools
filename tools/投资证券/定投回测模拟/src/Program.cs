@@ -33,6 +33,8 @@ namespace GeekHub.DcaSimulator
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "定投回测模拟";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(640, 540);

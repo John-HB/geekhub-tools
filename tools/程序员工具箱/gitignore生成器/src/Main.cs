@@ -161,6 +161,8 @@ $RECYCLE.BIN/
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "gitignore生成器";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(760, 600);

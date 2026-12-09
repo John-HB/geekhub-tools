@@ -36,6 +36,8 @@ namespace GeekHub.DepthOfField
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "景深计算器";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(560, 430);

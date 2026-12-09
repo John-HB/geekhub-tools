@@ -32,6 +32,7 @@ namespace PinyinMark
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "拼音标注";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -148,6 +149,5 @@ namespace PinyinMark
             _lblStat.Text = string.Format("汉字总数 {0}，已标注 {1}，未覆盖 {2}（□ 显示）", total, covered, total - covered);
         }
     
-        UiSkin.Skin(this);
 }
 }

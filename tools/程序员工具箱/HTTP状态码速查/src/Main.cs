@@ -84,6 +84,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "HTTP状态码速查";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(760, 560);

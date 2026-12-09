@@ -68,6 +68,7 @@ namespace S2TConvert
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "繁简转换";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -148,6 +149,5 @@ namespace S2TConvert
             }
         }
     
-        UiSkin.Skin(this);
 }
 }

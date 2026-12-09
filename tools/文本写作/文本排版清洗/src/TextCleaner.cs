@@ -41,6 +41,7 @@ namespace TextCleaner
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "文本排版清洗";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -226,6 +227,5 @@ namespace TextCleaner
             return r;
         }
     
-        UiSkin.Skin(this);
 }
 }

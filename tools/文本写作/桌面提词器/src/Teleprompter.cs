@@ -31,6 +31,7 @@ namespace Teleprompter
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "桌面提词器";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -140,6 +141,5 @@ namespace Teleprompter
             if (_tele != null && !_tele.IsDisposed) _tele.Close();
         }
     
-        UiSkin.Skin(this);
 }
 }

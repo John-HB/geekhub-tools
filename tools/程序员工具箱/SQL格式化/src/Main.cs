@@ -36,6 +36,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "SQL格式化";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(780, 620);

@@ -30,6 +30,7 @@ namespace GroupRandom
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "班级随机分组";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -127,6 +128,5 @@ namespace GroupRandom
             }
         }
     
-        UiSkin.Skin(this);
 }
 }

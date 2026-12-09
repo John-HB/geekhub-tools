@@ -42,6 +42,8 @@ namespace RentSharingCalc
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "合租租金分摊";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(760, 620);

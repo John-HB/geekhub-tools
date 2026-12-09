@@ -29,6 +29,7 @@ namespace BaseConvert
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "进制转换器";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -260,6 +261,5 @@ namespace BaseConvert
             _txtHex.Text = hex;
         }
     
-        UiSkin.Skin(this);
 }
 }

@@ -33,6 +33,8 @@ namespace GeekHub.PositionSize
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "仓位管理计算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(580, 450);

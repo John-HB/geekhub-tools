@@ -28,6 +28,7 @@ namespace SciCalc
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "科学计算器";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -124,6 +125,5 @@ namespace SciCalc
             }
         }
     
-        UiSkin.Skin(this);
 }
 }

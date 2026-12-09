@@ -81,5 +81,7 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("操作系统概念", "操作系统概念", "进程线程 / 内存管理 / 文件系统 / 调度 / I/O", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("操作系统概念", "操作系统概念", "按分类检索操作系统概念，理解定义、作用与直观例子", Data.Load())
+    {
+    }
 }

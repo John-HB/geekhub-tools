@@ -38,6 +38,8 @@ namespace GeekHub.MonthlyData
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "月流量估算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(560, 500);

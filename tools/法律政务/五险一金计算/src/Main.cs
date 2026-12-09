@@ -32,6 +32,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "五险一金计算";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(700, 600);

@@ -35,6 +35,8 @@ namespace GeekHub.StockProfit
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "股票盈亏计算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(580, 470);

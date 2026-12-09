@@ -47,6 +47,8 @@ namespace ExcelFormulaCheat
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "Excel公式速查";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(880, 620);

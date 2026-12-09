@@ -42,6 +42,8 @@ namespace GeekHub.ExposureTriangle
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "曝光三角计算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(660, 540);

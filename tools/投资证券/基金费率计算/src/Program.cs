@@ -40,6 +40,8 @@ namespace GeekHub.FundFee
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "基金费率计算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(590, 480);

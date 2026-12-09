@@ -59,6 +59,8 @@ namespace HabitTracker
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "习惯打卡";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(760, 560);

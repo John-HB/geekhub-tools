@@ -22,7 +22,6 @@ namespace ScoreStats
     }
 
     internal class Student { public string Name; public double Score; 
-        UiSkin.Skin(this);
 }
 
     internal class MainForm : Form
@@ -35,6 +34,7 @@ namespace ScoreStats
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "成绩统计器";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;

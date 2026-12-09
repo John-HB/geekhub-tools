@@ -121,5 +121,7 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("考研数学公式", "考研数学公式", "高等数学 / 线性代数 / 概率论公式与易错提醒", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("考研数学公式", "考研数学公式", "按分类检索高数、线代与概率论常用公式，附带适用条件和易错提醒", Data.Load())
+    {
+    }
 }

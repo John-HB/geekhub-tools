@@ -22,7 +22,6 @@ namespace VocabCards
     }
 
     internal class Card { public string Word; public string Meaning; 
-        UiSkin.Skin(this);
 }
 
     internal class MainForm : Form
@@ -38,6 +37,7 @@ namespace VocabCards
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "背单词卡片";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;

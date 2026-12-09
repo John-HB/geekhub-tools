@@ -32,6 +32,8 @@ namespace GeekHub.Timecode
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "时间码换算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(600, 300);

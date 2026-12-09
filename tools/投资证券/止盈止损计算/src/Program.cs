@@ -34,6 +34,8 @@ namespace GeekHub.TakeProfitStopLoss
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "止盈止损计算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(560, 440);

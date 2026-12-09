@@ -80,6 +80,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "MIME类型查询";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(760, 560);

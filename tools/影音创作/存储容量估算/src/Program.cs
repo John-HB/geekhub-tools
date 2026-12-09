@@ -39,6 +39,8 @@ namespace GeekHub.StorageEstimate
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "存储容量估算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(620, 470);

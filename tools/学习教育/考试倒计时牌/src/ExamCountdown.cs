@@ -22,7 +22,6 @@ namespace ExamCountdown
     }
 
     internal class Exam { public string Name; public DateTime Target; 
-        UiSkin.Skin(this);
 }
 
     internal class MainForm : Form
@@ -38,6 +37,7 @@ namespace ExamCountdown
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "考试倒计时牌";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;

@@ -101,5 +101,7 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("物理公式速查", "物理公式速查", "力学 / 电磁 / 热学 / 光学 / 近代物理", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("物理公式速查", "物理公式速查", "按知识分类检索物理公式，同时查看符号说明和适用条件", Data.Load())
+    {
+    }
 }

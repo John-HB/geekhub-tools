@@ -162,7 +162,9 @@ namespace GeekHubTools
             category = new ComboBox(); category.Location = new Point(347, 7); category.Width = 160; category.DropDownStyle = ComboBoxStyle.DropDownList;
             List<string> cats = new List<string>(); cats.Add("全部分类");
             foreach (RefItem item in items) if (!cats.Contains(item.Category)) cats.Add(item.Category);
-            category.DataSource = cats; category.SelectedIndexChanged += delegate { RefreshList(); };
+            category.Items.AddRange(cats.ToArray());
+            if (category.Items.Count > 0) category.SelectedIndex = 0;
+            category.SelectedIndexChanged += delegate { RefreshList(); };
             top.Controls.Add(category);
             status = Theme.Label(""); status.Location = new Point(520, 9); status.Width = 480; status.ForeColor = Theme.ErrorColor;
             top.Controls.Add(status);
@@ -200,7 +202,7 @@ namespace GeekHubTools
             list.BeginUpdate(); list.Items.Clear();
             foreach (RefItem item in items)
             {
-                if (cat != "全部分类" && item.Category != cat) continue;
+                if (cat != null && cat != "全部分类" && item.Category != cat) continue;
                 if (key.Length > 0 && item.SearchText.ToLowerInvariant().IndexOf(key) < 0) continue;
                 ListViewItem row = new ListViewItem(new string[] { item.Category, item.Title, item.Summary }); row.Tag = item;
                 list.Items.Add(row);

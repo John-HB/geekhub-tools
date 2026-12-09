@@ -27,6 +27,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "违约金计算器";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(560, 440);

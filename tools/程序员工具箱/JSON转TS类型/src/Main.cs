@@ -27,6 +27,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "JSON转TS类型";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(820, 660);

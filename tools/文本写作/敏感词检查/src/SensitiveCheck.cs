@@ -68,7 +68,6 @@ namespace SensitiveCheck
             return results;
         }
     
-        UiSkin.Skin(this);
 }
 
     internal class MainForm : Form
@@ -84,6 +83,7 @@ namespace SensitiveCheck
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "敏感词检查";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;

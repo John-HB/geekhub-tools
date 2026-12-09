@@ -32,6 +32,8 @@ namespace MortgagePrepayCalc
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "房贷提前还款计算（等额本息）";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(870, 610);

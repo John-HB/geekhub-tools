@@ -27,6 +27,7 @@ namespace LunarQuery
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "农历查询";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -136,6 +137,5 @@ namespace LunarQuery
             }
         }
     
-        UiSkin.Skin(this);
 }
 }

@@ -34,6 +34,8 @@ namespace GeekHub.VatCalc
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "增值税计算器";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(540, 380);

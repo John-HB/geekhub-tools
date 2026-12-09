@@ -33,6 +33,8 @@ namespace GeekHub.ChargeTime
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "充电时间估算";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(560, 400);

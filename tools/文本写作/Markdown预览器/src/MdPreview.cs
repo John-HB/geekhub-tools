@@ -28,6 +28,7 @@ namespace MdPreview
 
         public MainForm()
         {
+            UiSkin.Skin(this);
             Text = "Markdown 预览器";
             Font = new Font("Microsoft YaHei UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
@@ -244,6 +245,5 @@ namespace MdPreview
             return r;
         }
     
-        UiSkin.Skin(this);
 }
 }

@@ -27,6 +27,8 @@ public class MainForm : Form
 
     public MainForm()
     {
+
+            UiSkin.Skin(this);
         Text = "民间借贷利率上限";
         Font = new Font("Microsoft YaHei UI", 9F);
         Size = new Size(620, 500);

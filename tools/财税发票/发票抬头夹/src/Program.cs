@@ -44,6 +44,8 @@ namespace GeekHub.InvoiceTitle
 
         public MainForm()
         {
+
+                UiSkin.Skin(this);
             Text = "发票抬头夹";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(760, 520);

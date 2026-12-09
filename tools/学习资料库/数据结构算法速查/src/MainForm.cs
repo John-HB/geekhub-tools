@@ -71,5 +71,7 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("数据结构算法速查", "数据结构算法速查", "数组 / 链表 / 栈队列 / 树图 / 排序查找", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("数据结构算法速查", "数据结构算法速查", "按数据结构或算法检索时间复杂度、适用场景和伪代码", Data.Load())
+    {
+    }
 }

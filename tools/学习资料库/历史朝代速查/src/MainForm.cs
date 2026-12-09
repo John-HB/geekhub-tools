@@ -81,5 +81,7 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("历史朝代速查", "历史朝代速查", "中国朝代时间轴与世界史重要事件", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("历史朝代速查", "历史朝代速查", "对照中国朝代起止、开国君主、都城及要点，并检索世界史重要事件", Data.Load())
+    {
+    }
 }
