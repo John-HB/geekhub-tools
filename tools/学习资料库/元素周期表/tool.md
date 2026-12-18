@@ -1,7 +1,7 @@
 ---
 name: 元素周期表
 description: 以网格周期表浏览 118 种元素，点击查看原子量、类别和位置
-version: 1.0.0
+version: 1.0.1
 icon: 🧪
 author: GeekHub
 tags: [化学, 元素, 周期表]

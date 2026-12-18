@@ -22,6 +22,8 @@ internal sealed class MainForm : Form
     private readonly TextBox search; private readonly ComboBox category; private readonly TextBox detail; private readonly Label status;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = "元素周期表"; Width = 1240; Height = 760; StartPosition = FormStartPosition.CenterScreen;
         Font = Theme.UiFont; MinimumSize = new Size(1080, 650);

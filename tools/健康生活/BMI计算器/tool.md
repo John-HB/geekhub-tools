@@ -1,7 +1,7 @@
 ---
 name: BMI计算器
 description: BMI 与中国标准分类、理想体重范围，附 BMR 与每日建议热量三档
-version: 1.0.0
+version: 1.0.1
 icon: ⚖️
 author: GeekHub
 tags: [BMI, 基础代谢, 健康]

@@ -1,7 +1,7 @@
 ---
 name: Git命令速查
 description: 搜索 Git 分支、提交、合并、变基、远程和撤销等常用命令
-version: 1.0.0
+version: 1.0.1
 icon: 🌿
 author: GeekHub
 tags: [git, 分支, rebase, 版本控制]
