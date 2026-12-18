@@ -1,7 +1,7 @@
 ---
 name: 2048小游戏
 description: 经典 2048 数字合并小游戏，方向键/WASD 操作，本地保存最高分
-version: 1.0.0
+version: 1.0.1
 icon: 🔢
 author: GeekHub
 tags: [2048, 小游戏, 休闲]

@@ -1,7 +1,7 @@
 ---
 name: 图片批量转换
 description: 批量把图片转换为 JPG / PNG / BMP，可调 JPG 质量，透明背景转 JPG 自动填白底
-version: 1.0.0
+version: 1.0.1
 icon: 🖼
 author: GeekHub
 tags: [图片, 格式转换, 批量]

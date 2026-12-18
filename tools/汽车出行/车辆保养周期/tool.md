@@ -1,7 +1,7 @@
 ---
 name: 车辆保养周期
 description: 根据里程和上次保养日期计算常见保养项目周期，提示已到期和即将到期项目。
-version: 1.0.0
+version: 1.0.1
 icon: 🔧
 author: GeekHub
 tags: [汽车, 保养, 周期]

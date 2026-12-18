@@ -1,7 +1,7 @@
 ---
 name: 德语名词性与格速查
 description: 常用德语名词的冠词、复数与四格变化表，附词尾性别倾向规律
-version: 1.0.0
+version: 1.0.1
 icon: 🇩🇪
 author: GeekHub
 tags: [德语,名词,词性,变格]

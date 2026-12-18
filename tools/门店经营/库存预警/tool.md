@@ -1,7 +1,7 @@
 ---
 name: 库存预警
 description: 录入或导入库存与安全库存，红标预警并计算建议补货量
-version: 1.0.0
+version: 1.0.1
 icon: 🚨
 author: GeekHub
 tags: [库存, 安全库存, 补货, 预警]

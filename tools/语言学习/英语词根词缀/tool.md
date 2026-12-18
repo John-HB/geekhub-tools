@@ -1,7 +1,7 @@
 ---
 name: 英语词根词缀
 description: 查询常见英语词根、前缀和后缀的含义、示例词与记忆提示。
-version: 1.0.0
+version: 1.0.1
 icon: 🌱
 author: GeekHub
 tags: [英语, 词根, 词缀, 背单词]

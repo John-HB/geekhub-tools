@@ -1,7 +1,7 @@
 ---
 name: 食物热量速查
 description: 110+ 常见食物热量表即时搜索，份量克数换算总热量，支持自定义食物
-version: 1.0.0
+version: 1.0.1
 icon: 🍚
 author: GeekHub
 tags: [热量, 食物, 减脂]

@@ -1,7 +1,7 @@
 ---
 name: 久坐提醒
 description: 按设定间隔提醒起身活动，支持气泡/置顶小窗/声音三种方式，托盘常驻
-version: 1.0.0
+version: 1.0.1
 icon: 🪑
 author: GeekHub
 tags: [久坐, 提醒, 托盘]

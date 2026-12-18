@@ -1,7 +1,7 @@
 ---
 name: 图片查看器
 description: 轻量看图工具：滚轮缩放、拖动平移、旋转、GIF 动画与全屏浏览
-version: 1.0.0
+version: 1.0.1
 icon: 👁
 author: GeekHub
 tags: [图片, 查看器, GIF]

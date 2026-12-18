@@ -1,7 +1,7 @@
 ---
 name: 油耗与油费记录
 description: 记录每次加油的里程与油量，自动算区间油耗与每公里油费
-version: 1.0.0
+version: 1.0.1
 icon: ⛽
 author: GeekHub
 tags: [油耗,加油,油费,记录]

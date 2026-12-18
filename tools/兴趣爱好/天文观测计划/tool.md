@@ -1,7 +1,7 @@
 ---
 name: 天文观测计划
 description: 按纬度与日期计算日出日落、天文暗夜窗口与月相干扰
-version: 1.0.0
+version: 1.0.1
 icon: 🔭
 author: GeekHub
 tags: [天文,观测,日出日落,月相]

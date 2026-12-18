@@ -1,7 +1,7 @@
 ---
 name: 数据脱敏工具
 description: 粘贴 CSV 或制表符表格，自动识别敏感列并打码，支持自定义规则和导出。
-version: 1.0.0
+version: 1.0.1
 icon: 🛡️
 author: GeekHub
 tags: [脱敏, 隐私, 表格]

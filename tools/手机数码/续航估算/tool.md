@@ -1,7 +1,7 @@
 ---
 name: 续航估算
 description: 按电池能量与各场景功耗预设估算视频、游戏、待机等续航时间
-version: 1.0.0
+version: 1.0.1
 icon: 🔋
 author: GeekHub
 tags: [手机, 续航, 电池]

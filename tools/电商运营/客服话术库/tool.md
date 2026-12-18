@@ -1,7 +1,7 @@
 ---
 name: 客服话术库
 description: 按分类管理客服快捷话术，搜索过滤、一键复制到剪贴板，支持导入导出
-version: 1.0.0
+version: 1.0.1
 icon: 💬
 author: GeekHub
 tags: [电商, 客服, 话术]

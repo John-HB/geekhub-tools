@@ -1,7 +1,7 @@
 ---
 name: 洗衣液配比与用量计算
 description: 按衣物重量、水质硬度、污渍程度与剂型计算洗衣液与柔顺剂用量
-version: 1.0.0
+version: 1.0.1
 icon: 🧺
 author: GeekHub
 tags: [洗衣,洗涤剂,用量,配比]

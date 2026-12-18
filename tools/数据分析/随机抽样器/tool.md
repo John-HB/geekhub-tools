@@ -1,7 +1,7 @@
 ---
 name: 随机抽样器
 description: 从名单中随机抽样：不放回抽 N 个或按比例抽，Fisher-Yates 洗牌，支持放回抽样
-version: 1.0.0
+version: 1.0.1
 icon: 🎯
 author: GeekHub
 tags: [数据, 抽样, 随机]

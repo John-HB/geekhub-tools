@@ -1,7 +1,7 @@
 ---
 name: 硬度近似换算
 description: HRC/HB/HV 硬度经验对照表换算，最近邻查表给出近似值
-version: 1.0.0
+version: 1.0.1
 icon: 💎
 author: GeekHub
 tags: [硬度, 换算, 材料]

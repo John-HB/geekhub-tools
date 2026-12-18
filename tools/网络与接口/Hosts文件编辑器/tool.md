@@ -1,7 +1,7 @@
 ---
 name: Hosts 文件编辑器
 description: 安全编辑系统 hosts 文件，自动备份、快捷添加映射与刷新 DNS 缓存
-version: 1.0.0
+version: 1.0.1
 icon: 📄
 author: GeekHub
 tags: [hosts, DNS, 域名解析]

@@ -1,7 +1,7 @@
 ---
 name: SQL格式化
 description: 主关键字大写、SELECT列与子句换行缩进的手写SQL格式化
-version: 1.0.0
+version: 1.0.1
 icon: 🗃
 author: GeekHub
 tags: [SQL, 格式化, 缩进, 开发]

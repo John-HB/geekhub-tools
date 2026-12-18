@@ -1,7 +1,7 @@
 ---
 name: 考研政治要点
 description: 检索考研政治核心知识点与一句话解释
-version: 1.0.0
+version: 1.0.1
 icon: 📜
 author: GeekHub
 tags: [考研, 政治, 知识点]

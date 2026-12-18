@@ -1,7 +1,7 @@
 ---
 name: 历史朝代速查
 description: 对照中国朝代起止、开国君主、都城及要点，并检索世界史重要事件
-version: 1.0.0
+version: 1.0.1
 icon: 🏛
 author: GeekHub
 tags: [历史, 朝代, 世界史]

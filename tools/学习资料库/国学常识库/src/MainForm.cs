@@ -101,5 +101,5 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("国学常识库", "国学常识库", "四书五经 / 诸子百家 / 典故 / 称谓 / 礼俗", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("国学常识库", "国学常识库", "四书五经 / 诸子百家 / 典故 / 称谓 / 礼俗", Data.Load()) { try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { } UiSkin.Skin(this); }
 }

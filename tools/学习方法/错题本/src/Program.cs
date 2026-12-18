@@ -60,6 +60,8 @@ namespace MistakeNotebook
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Text = Program.ToolName; Width = 1120; Height = 740; MinimumSize = new Size(940, 610); StartPosition = FormStartPosition.CenterScreen;
             BackColor = Color.FromArgb(250, 248, 247); Program.Style(this);

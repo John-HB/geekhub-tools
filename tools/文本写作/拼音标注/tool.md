@@ -1,7 +1,7 @@
 ---
 name: 拼音标注
 description: 中文文本逐字标注拼音，上下对照显示，支持带声调输出，覆盖常用字
-version: 1.0.0
+version: 1.0.1
 icon: 🇨
 author: GeekHub
 tags: [拼音, 标注, 汉字, 教学, 朗读]

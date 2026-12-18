@@ -8,6 +8,8 @@ internal sealed class MainForm : Form
     private readonly TextBox salaryInput, result; private readonly ComboBox type; private readonly NumericUpDown hours; private readonly Label error, hourlyLabel;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = "加班费计算"; Width = 850; Height = 580; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("按月工资 ÷（21.75 天 × 8 小时）折算时薪，再按加班类型计算。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

@@ -1,7 +1,7 @@
 ---
 name: 图片拼接器
 description: 多张图片横向或纵向拼接为一张长图，支持统一尺寸与自定义间隙
-version: 1.0.0
+version: 1.0.1
 icon: 🧩
 author: GeekHub
 tags: [图片, 拼接, 长图]

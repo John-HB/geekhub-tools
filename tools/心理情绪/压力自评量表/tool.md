@@ -1,7 +1,7 @@
 ---
 name: 压力自评量表
 description: PSS-10 简化版压力自评，10 题计分并给出等级与建议
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [压力,自评,量表,心理健康]

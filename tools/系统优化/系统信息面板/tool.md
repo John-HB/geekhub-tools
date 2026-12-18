@@ -1,7 +1,7 @@
 ---
 name: 系统信息面板
 description: 一屏查看系统版本、CPU、内存、磁盘与实时占用率
-version: 1.0.0
+version: 1.0.1
 icon: 🖥️
 author: GeekHub
 tags: [系统信息, 硬件, 性能监控]

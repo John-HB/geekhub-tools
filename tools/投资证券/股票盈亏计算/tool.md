@@ -1,7 +1,7 @@
 ---
 name: 股票盈亏计算
 description: 计算 A 股买卖佣金、印花税后的盈亏额、收益率与保本卖出价
-version: 1.0.0
+version: 1.0.1
 icon: 💹
 author: GeekHub
 tags: [股票, 盈亏, A股]

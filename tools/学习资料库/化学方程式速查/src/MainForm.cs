@@ -105,5 +105,5 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("化学方程式速查", "化学方程式速查", "常见无机反应与有机反应方程式", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("化学方程式速查", "化学方程式速查", "常见无机反应与有机反应方程式", Data.Load()) { try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { } UiSkin.Skin(this); }
 }

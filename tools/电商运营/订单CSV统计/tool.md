@@ -1,7 +1,7 @@
 ---
 name: 订单CSV统计
 description: 导入订单 CSV，自动识别时间/商品/金额列，按日统计出图、商品TOP10、导出汇总
-version: 1.0.0
+version: 1.0.1
 icon: 📦
 author: GeekHub
 tags: [电商, 订单, 统计]

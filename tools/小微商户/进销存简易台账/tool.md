@@ -1,7 +1,7 @@
 ---
 name: 进销存简易台账
 description: 按商品编码记录出入库流水，自动汇总结存与库存金额
-version: 1.0.0
+version: 1.0.1
 icon: 📦
 author: GeekHub
 tags: [进销存,库存,小微,台账]

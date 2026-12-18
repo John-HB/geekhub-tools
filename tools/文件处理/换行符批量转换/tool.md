@@ -1,7 +1,7 @@
 ---
 name: 换行符批量转换
 description: 批量统一目录下文本文件的换行符为 CRLF/LF/CR，带备份与二进制检测
-version: 1.0.0
+version: 1.0.1
 icon: 🔁
 author: GeekHub
 tags: [换行符, CRLF, 批量处理]

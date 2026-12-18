@@ -1,7 +1,7 @@
 ---
 name: 宝宝生长记录
 description: 记录宝宝身高体重并自动算月龄，双曲线图表展示趋势，按 0-36 月 P50 简化参考给出评价
-version: 1.0.0
+version: 1.0.1
 icon: 📏
 author: GeekHub
 tags: [生长曲线, 身高体重, 婴幼儿]

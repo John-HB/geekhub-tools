@@ -1,7 +1,7 @@
 ---
 name: 密码生成器
 description: 密码学安全随机批量生成强密码，支持排除易混淆字符
-version: 1.0.0
+version: 1.0.1
 icon: 🔑
 author: GeekHub
 tags: [密码, 安全, 生成器]

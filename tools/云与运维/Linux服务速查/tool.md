@@ -1,7 +1,7 @@
 ---
 name: Linux服务速查
 description: 内置 systemd、日志、计划任务、端口与进程管理命令速查
-version: 1.0.0
+version: 1.1.0
 icon: 🐧
 author: GeekHub
 tags: [linux, systemctl, journalctl, 运维]

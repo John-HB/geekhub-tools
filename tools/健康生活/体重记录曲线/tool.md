@@ -1,7 +1,7 @@
 ---
 name: 体重记录曲线
 description: 记录每日体重并自绘趋势折线图，支持目标线与 30/90/全部范围切换
-version: 1.0.0
+version: 1.0.1
 icon: 📊
 author: GeekHub
 tags: [体重, 曲线, 趋势]

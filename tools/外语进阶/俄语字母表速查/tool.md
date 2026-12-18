@@ -1,7 +1,7 @@
 ---
 name: 俄语字母表速查
 description: 33 个俄语字母的大小写、字母名、近似读音与发音说明
-version: 1.0.0
+version: 1.0.1
 icon: 🇷🇺
 author: GeekHub
 tags: [俄语,字母,发音,入门]

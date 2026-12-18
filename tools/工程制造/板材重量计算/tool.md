@@ -1,7 +1,7 @@
 ---
 name: 板材重量计算
 description: 按材质密度计算钢板/铝板/铜板等板材的单块与合计重量
-version: 1.0.0
+version: 1.0.1
 icon: 🪙
 author: GeekHub
 tags: [工程, 重量, 材料]

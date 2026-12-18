@@ -1,7 +1,7 @@
 ---
 name: 垃圾分类速查
 description: 内置 60 项常见生活垃圾分类查询，含投放要点
-version: 1.0.0
+version: 1.0.1
 icon: ♻️
 author: GeekHub
 tags: [垃圾分类,环保,回收,查询]

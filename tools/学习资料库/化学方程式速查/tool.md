@@ -1,7 +1,7 @@
 ---
 name: 化学方程式速查
 description: 检索常见化学反应，查看反应物、生成物、条件和实验现象
-version: 1.0.0
+version: 1.0.1
 icon: 🧪
 author: GeekHub
 tags: [化学, 方程式, 反应]

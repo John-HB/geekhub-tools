@@ -1,7 +1,7 @@
 ---
 name: 电池容量换算
 description: mAh 与 Wh 按电压互算，附串并联组合说明
-version: 1.0.0
+version: 1.0.1
 icon: 🔋
 author: GeekHub
 tags: [电池, 容量, 换算]

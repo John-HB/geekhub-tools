@@ -1,7 +1,7 @@
 ---
 name: Cron表达式解析
 description: 解析5段cron表达式为中文描述并计算未来5次触发时间
-version: 1.0.0
+version: 1.0.1
 icon: ⏱
 author: GeekHub
 tags: [cron, 定时任务, 表达式, 解析]

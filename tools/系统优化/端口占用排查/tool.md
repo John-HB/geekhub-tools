@@ -1,7 +1,7 @@
 ---
 name: 端口占用排查
 description: 用 netstat 查端口占用并定位、结束占用进程
-version: 1.0.0
+version: 1.0.1
 icon: 🔌
 author: GeekHub
 tags: [端口, netstat, 进程]

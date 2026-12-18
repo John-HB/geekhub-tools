@@ -1,7 +1,7 @@
 ---
 name: 血糖记录
 description: 记录空腹或餐后血糖，查看变化曲线、餐前餐后平均值并导出
-version: 1.0.0
+version: 1.0.1
 icon: 🍬
 author: GeekHub
 tags: [血糖, 健康, 曲线]

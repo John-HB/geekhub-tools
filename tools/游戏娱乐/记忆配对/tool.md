@@ -1,7 +1,7 @@
 ---
 name: 记忆配对
 description: 翻牌配对小游戏，水果/动物 emoji 牌面，计步数用时并保存最佳纪录
-version: 1.0.0
+version: 1.0.1
 icon: 🃏
 author: GeekHub
 tags: [记忆, 小游戏, 翻牌]

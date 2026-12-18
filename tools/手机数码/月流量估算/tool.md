@@ -1,7 +1,7 @@
 ---
 name: 月流量估算
 description: 按每天各类应用使用分钟数估算月流量消耗并推荐套餐档位
-version: 1.0.0
+version: 1.0.1
 icon: 📶
 author: GeekHub
 tags: [手机, 流量, 套餐]

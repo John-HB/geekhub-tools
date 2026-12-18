@@ -1,7 +1,7 @@
 ---
 name: 咖啡冲煮计算
 description: 粉量水量按粉水比双向联动，附水温研磨建议与咖啡因粗估
-version: 1.0.0
+version: 1.0.1
 icon: ☕
 author: GeekHub
 tags: [咖啡, 冲煮, 手冲]

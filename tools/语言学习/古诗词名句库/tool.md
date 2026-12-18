@@ -1,7 +1,7 @@
 ---
 name: 古诗词名句库
 description: 按朝代和作者筛选古诗词名句，查看篇名出处并搜索复制。
-version: 1.0.0
+version: 1.0.1
 icon: 🏮
 author: GeekHub
 tags: [古诗, 名句, 作者, 朝代, 语文]

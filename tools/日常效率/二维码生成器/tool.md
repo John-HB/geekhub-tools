@@ -1,7 +1,7 @@
 ---
 name: 二维码生成器
 description: 输入文本或网址快速生成二维码，可自定义颜色与纠错级别
-version: 1.0.0
+version: 1.0.1
 icon: 🔳
 author: GeekHub
 tags: [二维码, 生成器, 工具]

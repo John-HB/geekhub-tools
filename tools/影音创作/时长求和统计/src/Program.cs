@@ -32,6 +32,8 @@ namespace GeekHub.DurationSum
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             Text = "时长求和统计";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(720, 470);

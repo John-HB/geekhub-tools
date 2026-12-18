@@ -1,7 +1,7 @@
 ---
 name: 成绩统计器
 description: 粘贴名单即出成绩统计：均分、及格率、优秀率、分数段柱状图，可导出 CSV
-version: 1.0.0
+version: 1.0.1
 icon: 📈
 author: GeekHub
 tags: [成绩, 统计, 教师, 班级]

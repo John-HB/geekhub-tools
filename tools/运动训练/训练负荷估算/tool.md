@@ -1,7 +1,7 @@
 ---
 name: 训练负荷估算
 description: 按心率储备估算 TRIMP 单次负荷并给出周负荷建议
-version: 1.0.0
+version: 1.0.1
 icon: ⚡
 author: GeekHub
 tags: [训练,负荷,TRIMP,恢复]

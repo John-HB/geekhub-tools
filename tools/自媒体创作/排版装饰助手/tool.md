@@ -1,7 +1,7 @@
 ---
 name: 排版装饰助手
 description: 60+ 装饰符号与分隔线模板一键插入，实时预览排版效果并复制
-version: 1.0.0
+version: 1.0.1
 icon: 🎀
 author: GeekHub
 tags: [排版, emoji, 装饰]

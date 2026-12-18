@@ -1,7 +1,7 @@
 ---
 name: 今天吃什么
 description: 1荤1素1汤随机推荐 + 转盘抽菜，内置 50 道常见菜
-version: 1.0.0
+version: 1.0.1
 icon: 🍚
 author: GeekHub
 tags: [吃饭, 随机, 转盘]

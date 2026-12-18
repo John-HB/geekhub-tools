@@ -1,7 +1,7 @@
 ---
 name: 存款利息计算
 description: 活期/定期存款利息估算，支持单利与到期自动转存复利两种模式
-version: 1.0.0
+version: 1.0.1
 icon: 🏧
 author: GeekHub
 tags: [存款, 利息, 银行]

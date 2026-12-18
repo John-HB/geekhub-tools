@@ -1,7 +1,7 @@
 ---
 name: 信用代码校验
 description: 校验18位统一社会信用代码并解析登记管理部门与机构类别
-version: 1.0.0
+version: 1.0.1
 icon: 🏢
 author: GeekHub
 tags: [信用代码, 校验, 企业, 法人]

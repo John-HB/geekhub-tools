@@ -1,7 +1,7 @@
 ---
 name: Linux命令大全
 description: 搜索常用 Linux 命令，查看语法说明与示例并一键复制。
-version: 1.0.0
+version: 1.0.1
 icon: 🐧
 author: GeekHub
 tags: [Linux, 命令行, 速查]

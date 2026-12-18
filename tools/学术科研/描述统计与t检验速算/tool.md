@@ -1,7 +1,7 @@
 ---
 name: 描述统计与t检验速算
 description: 粘贴两组数据即出描述统计、独立样本 t 检验与 Welch 检验结果
-version: 1.0.0
+version: 1.0.1
 icon: 📈
 author: GeekHub
 tags: [统计,t检验,描述统计,科研]

@@ -1,7 +1,7 @@
 ---
 name: 家电电费估算
 description: 按电器功率与使用时长估算日/月/年电费，清单可保存
-version: 1.0.0
+version: 1.0.1
 icon: 💡
 author: GeekHub
 tags: [电费, 家电, 估算]

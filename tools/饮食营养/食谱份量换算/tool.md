@@ -1,7 +1,7 @@
 ---
 name: 食谱份量换算
 description: 按人数比例换算配方用量并给出取整与调味建议
-version: 1.0.0
+version: 1.0.1
 icon: 🥣
 author: GeekHub
 tags: [食谱,换算,份量,烘焙]

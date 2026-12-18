@@ -1,7 +1,7 @@
 ---
 name: 空调制冷量与房间面积匹配
 description: 按面积、朝向、窗型与保温估算冷负荷并推荐匹数
-version: 1.0.0
+version: 1.0.1
 icon: ❄️
 author: GeekHub
 tags: [空调,匹数,冷负荷,选型]

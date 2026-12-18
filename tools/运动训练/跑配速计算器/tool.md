@@ -1,7 +1,7 @@
 ---
 name: 跑配速计算器
 description: 由距离与用时计算配速、速度，并预估常见距离成绩
-version: 1.0.0
+version: 1.0.1
 icon: ⏱️
 author: GeekHub
 tags: [跑步,配速,计算,训练]

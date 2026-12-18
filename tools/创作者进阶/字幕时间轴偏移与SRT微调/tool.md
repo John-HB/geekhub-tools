@@ -1,7 +1,7 @@
 ---
 name: 字幕时间轴偏移与SRT微调
 description: 整体平移、等比压缩字幕时间轴，清理空块并重新编号
-version: 1.0.0
+version: 1.0.1
 icon: 💬
 author: GeekHub
 tags: [字幕,SRT,时间轴,剪辑]

@@ -1,7 +1,7 @@
 ---
 name: 科研单位换算
 description: 浓度、压强、能量、放射性活度批量换算，并支持 RPM 与 RCF 互算
-version: 1.0.0
+version: 1.0.1
 icon: 🔁
 author: GeekHub
 tags: [科研,单位换算,离心,量纲]

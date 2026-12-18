@@ -75,6 +75,8 @@ namespace StudyTimeStats
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Text = Program.ToolName; Width = 1120; Height = 760; MinimumSize = new Size(960, 650); StartPosition = FormStartPosition.CenterScreen;
             BackColor = Color.FromArgb(247, 249, 253); Program.Style(this); Build(); LoadData(); RefreshGrid(); RefreshStats();

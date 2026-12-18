@@ -1,7 +1,7 @@
 ---
 name: 日均客流与客单价分析
 description: 按日记录客流、营业额与成本，计算客单价与毛利率并看环比
-version: 1.0.0
+version: 1.0.1
 icon: 👣
 author: GeekHub
 tags: [客流,客单价,营业额,毛利率]

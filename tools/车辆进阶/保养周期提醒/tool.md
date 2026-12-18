@@ -1,7 +1,7 @@
 ---
 name: 保养周期提醒
 description: 按里程与时间双条件提醒保养到期
-version: 1.0.0
+version: 1.0.1
 icon: 🧰
 author: GeekHub
 tags: [保养,周期,提醒,里程]

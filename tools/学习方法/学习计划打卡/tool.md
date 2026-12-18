@@ -1,7 +1,7 @@
 ---
 name: 学习计划打卡
 description: 管理每日或每周学习计划，记录打卡并统计连续天数与完成率。
-version: 1.0.0
+version: 1.0.1
 icon: ✅
 author: GeekHub
 tags: [打卡, 计划, 习惯]

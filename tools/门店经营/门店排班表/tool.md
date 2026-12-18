@@ -1,7 +1,7 @@
 ---
 name: 门店排班表
 description: 管理员工并编辑周一至周日早中晚班，自动统计周工时和导出
-version: 1.0.0
+version: 1.0.1
 icon: 📅
 author: GeekHub
 tags: [排班, 员工, 工时, 门店]

@@ -1,7 +1,7 @@
 ---
 name: 正则测试器
 description: 实时高亮正则匹配结果，查看分组捕获，预览替换效果
-version: 1.0.0
+version: 1.0.1
 icon: 🔣
 author: GeekHub
 tags: [正则, Regex, 调试]

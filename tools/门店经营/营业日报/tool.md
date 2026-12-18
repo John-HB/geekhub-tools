@@ -1,7 +1,7 @@
 ---
 name: 营业日报
 description: 录入每日营业额订单退款与成本，自动计算毛利并汇总月报
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [营业日报, 毛利, 客单价, 月报]

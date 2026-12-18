@@ -1,7 +1,7 @@
 ---
 name: 装备重量清单
 description: 登山露营装备重量统计，计算总重占体重比并分类汇总超重提醒
-version: 1.0.0
+version: 1.0.1
 icon: ⚖️
 author: GeekHub
 tags: [装备, 重量, 徒步]

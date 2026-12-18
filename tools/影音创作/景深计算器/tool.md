@@ -1,7 +1,7 @@
 ---
 name: 景深计算器
 description: 按焦距、光圈、对焦距离与画幅计算近/远界限、总景深与超焦距
-version: 1.0.0
+version: 1.0.1
 icon: 🎯
 author: GeekHub
 tags: [摄影, 景深, 镜头]

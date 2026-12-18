@@ -1,7 +1,7 @@
 ---
 name: 合同要素检查清单
 description: 按合同类型检查主体、标的、价款、履行和争议解决等要素
-version: 1.0.0
+version: 1.0.1
 icon: 📑
 author: GeekHub
 tags: [合同, 检查, 风险]

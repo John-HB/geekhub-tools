@@ -1,7 +1,7 @@
 ---
 name: 电线线径与载流量选型
 description: 按功率与敷设方式选线径与断路器，校核电压降
-version: 1.0.0
+version: 1.0.1
 icon: 🔌
 author: GeekHub
 tags: [电线,线径,载流量,断路器]

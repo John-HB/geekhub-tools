@@ -1,7 +1,7 @@
 ---
 name: 屏幕取色器
 description: 全局热键 F8 取色，放大镜精确拾取屏幕任意像素颜色
-version: 1.0.0
+version: 1.0.1
 icon: 🎨
 author: GeekHub
 tags: [取色, 热键, 设计]

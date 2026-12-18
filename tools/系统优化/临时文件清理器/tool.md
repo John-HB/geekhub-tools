@@ -1,7 +1,7 @@
 ---
 name: 临时文件清理器
 description: 扫描并清理 TEMP、浏览器缓存、更新下载缓存等临时文件
-version: 1.0.0
+version: 1.0.1
 icon: 🧹
 author: GeekHub
 tags: [垃圾清理, 磁盘清理, 缓存]

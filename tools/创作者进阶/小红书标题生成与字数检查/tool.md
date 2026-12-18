@@ -1,7 +1,7 @@
 ---
 name: 小红书标题生成与字数检查
 description: 按主题、人群与风格生成标题，并检查是否超过 20 字被折叠
-version: 1.0.0
+version: 1.0.1
 icon: ✍️
 author: GeekHub
 tags: [小红书,标题,文案,字数]

@@ -1,7 +1,7 @@
 ---
 name: 重复文件查找
 description: 按 大小 + 前64KB快速哈希 + 整文件MD5 三级比对找出重复文件，可一键保留每组最早文件并删除其余
-version: 1.0.0
+version: 1.0.1
 icon: 🔍
 author: GeekHub
 tags: [去重, 磁盘清理, 重复文件]

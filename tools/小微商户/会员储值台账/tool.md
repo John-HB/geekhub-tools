@@ -1,7 +1,7 @@
 ---
 name: 会员储值台账
 description: 记录会员充值消费流水，实时汇总各会员余额与账面总额
-version: 1.0.0
+version: 1.0.1
 icon: 💳
 author: GeekHub
 tags: [会员,储值,充值,余额]

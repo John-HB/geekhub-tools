@@ -1,7 +1,7 @@
 ---
 name: 拍摄清单与道具表
 description: 按镜头列出道具与场地，勾选完成状态并统计完成率
-version: 1.0.0
+version: 1.0.1
 icon: 🎥
 author: GeekHub
 tags: [拍摄,道具,清单,现场]

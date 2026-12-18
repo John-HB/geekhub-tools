@@ -1,7 +1,7 @@
 ---
 name: 端口扫描器
 description: 多主机并发 TCP 端口扫描，实时进度、服务名识别与 CSV 导出
-version: 1.0.0
+version: 1.0.1
 icon: 📡
 author: GeekHub
 tags: [端口扫描, TCP, 安全]

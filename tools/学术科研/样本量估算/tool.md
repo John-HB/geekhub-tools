@@ -1,7 +1,7 @@
 ---
 name: 样本量估算
 description: 按研究场景、α、功效与效应量估算所需样本量，并折算失访
-version: 1.0.0
+version: 1.0.1
 icon: 📐
 author: GeekHub
 tags: [科研,样本量,统计,试验设计]

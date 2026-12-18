@@ -1,7 +1,7 @@
 ---
 name: 分镜脚本模板
 description: 表格化编辑视频分镜脚本，支持景别下拉选择、导出 CSV 与复制表格文本
-version: 1.0.0
+version: 1.0.1
 icon: 🎬
 author: GeekHub
 tags: [分镜, 脚本, 短视频]

@@ -1,7 +1,7 @@
 ---
 name: 群Ping扫描
 description: 整段 IP 批量 Ping，热力图直观显示延迟高低与不通，支持 CSV 导出
-version: 1.0.0
+version: 1.0.1
 icon: 📡
 author: GeekHub
 tags: [ping, 网段扫描, 延迟, 网络诊断, 热力图]

@@ -1,7 +1,7 @@
 ---
 name: 标题生成器
 description: 输入关键词一键生成 20 个自媒体风格候选标题，双击即可复制
-version: 1.0.0
+version: 1.0.1
 icon: 📝
 author: GeekHub
 tags: [标题, 文案, 自媒体]

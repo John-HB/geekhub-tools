@@ -1,7 +1,7 @@
 ---
 name: 颜色格式转换
 description: HEX/RGB/HSL/HSV 四种颜色格式实时互转并预览色块
-version: 1.0.0
+version: 1.0.1
 icon: 🎨
 author: GeekHub
 tags: [颜色, HEX, RGB, HSL]

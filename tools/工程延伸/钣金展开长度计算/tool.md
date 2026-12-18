@@ -1,7 +1,7 @@
 ---
 name: 钣金展开长度计算
 description: 按板厚、折弯半径、角度与 K 因子计算折弯扣除与展开长度
-version: 1.0.0
+version: 1.0.1
 icon: 🔩
 author: GeekHub
 tags: [钣金,折弯,展开,K因子]

@@ -1,7 +1,7 @@
 ---
 name: OKR管理
 description: 管理目标与关键结果，自动汇总整体完成度
-version: 1.0.0
+version: 1.0.1
 icon: 🎯
 author: GeekHub
 tags: [OKR, 目标, 进度]

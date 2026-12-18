@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Text;
@@ -26,6 +26,8 @@ public sealed class MainForm : Form
 
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = "棋谱记录";
         Font = Kit.UiFont;

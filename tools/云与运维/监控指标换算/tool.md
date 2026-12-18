@@ -1,7 +1,7 @@
 ---
 name: 监控指标换算
 description: 换算时间、百分比、容量和网络带宽并速查阈值告警表达式
-version: 1.0.0
+version: 1.0.1
 icon: 📈
 author: GeekHub
 tags: [监控, 单位换算, prometheus, 告警]

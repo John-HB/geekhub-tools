@@ -1,7 +1,7 @@
 ---
 name: 3D打印耗材估算
 description: 按 PLA、PETG、ABS 密度和单价，由模型重量或体积估算材料用量与成本
-version: 1.0.0
+version: 1.0.1
 icon: 🖨️
 author: GeekHub
 tags: [3D打印, 耗材, 成本]

@@ -25,6 +25,8 @@ namespace FitnessTimer
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             Text = "健身计时器";
             Font = new Font("Microsoft YaHei UI", 9F);
             Size = new Size(520, 560);

@@ -1,7 +1,7 @@
 ---
 name: 采购比价单
 description: 为采购商品录入三家供应商报价，自动推荐最低总成本方案
-version: 1.0.0
+version: 1.0.1
 icon: ⚖
 author: GeekHub
 tags: [采购, 比价, 供应商, 起订量]

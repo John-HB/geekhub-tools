@@ -1,7 +1,7 @@
 ---
 name: 钓鱼装备与渔获记录
 description: 记录每次出钓的钓点、鱼种、重量、竿组与饵料，统计总重与最大个体
-version: 1.0.0
+version: 1.0.1
 icon: 🐟
 author: GeekHub
 tags: [钓鱼,渔获,记录,统计]

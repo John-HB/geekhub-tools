@@ -1,7 +1,7 @@
 ---
 name: 日语敬语速查
 description: 常用动词的普通形、尊敬语、谦让语三列对照，附使用场景说明
-version: 1.0.0
+version: 1.0.1
 icon: 🙇
 author: GeekHub
 tags: [日语,敬语,商务,礼貌]

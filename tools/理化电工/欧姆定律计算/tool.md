@@ -1,7 +1,7 @@
 ---
 name: 欧姆定律计算
 description: U/I/R/P 输入任意两项求另两项，公式圆环提示
-version: 1.0.0
+version: 1.0.1
 icon: 🔌
 author: GeekHub
 tags: [电工, 欧姆定律, 功率]

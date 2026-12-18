@@ -1,7 +1,7 @@
 ---
 name: 瓷砖用量计算
 description: 按地面尺寸、砖规格（预设或自定义）与损耗率计算所需片数与箱数（向上取整）
-version: 1.0.0
+version: 1.0.1
 icon: 🔲
 author: GeekHub
 tags: [瓷砖, 损耗, 铺贴]

@@ -1,7 +1,7 @@
 ---
 name: 发票抬头夹
 description: 管理常用开票抬头，一键复制完整抬头文本，支持 CSV 导入导出
-version: 1.0.0
+version: 1.0.1
 icon: 📇
 author: GeekHub
 tags: [发票, 抬头, 报销]

@@ -1,7 +1,7 @@
 ---
 name: 歇后语大全
 description: 搜索常用歇后语的前后半句、含义和主题，可筛选、复制与收藏。
-version: 1.0.0
+version: 1.0.1
 icon: 🎭
 author: GeekHub
 tags: [歇后语, 民俗, 语文, 语言]

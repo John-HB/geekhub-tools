@@ -1,7 +1,7 @@
 ---
 name: 体检指标参考
 description: 内置常见血常规、肝肾功能、血脂、血糖等指标参考范围并进行高低提示
-version: 1.0.0
+version: 1.0.1
 icon: 🧪
 author: GeekHub
 tags: [体检, 指标, 健康]

@@ -1,7 +1,7 @@
 ---
 name: 转盘抽奖
 description: 2-24 选项自绘转盘，加速旋转减速缓停，年会活动抽奖利器
-version: 1.0.0
+version: 1.0.1
 icon: 🎡
 author: GeekHub
 tags: [抽奖, 转盘, 年会]

@@ -1,7 +1,7 @@
 ---
 name: 编码转换器
 description: Base64/URL/Unicode/HEX/HTML 实体 十种文本编解码，UTF-8 统一处理
-version: 1.0.0
+version: 1.0.1
 icon: 🔤
 author: GeekHub
 tags: [编码, Base64, URL编码]

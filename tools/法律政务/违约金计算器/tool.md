@@ -1,7 +1,7 @@
 ---
 name: 违约金计算器
 description: 按约定比例或每日万分比两种模式计算合同违约金
-version: 1.0.0
+version: 1.0.1
 icon: 📜
 author: GeekHub
 tags: [合同, 违约金, 法律, 计算]

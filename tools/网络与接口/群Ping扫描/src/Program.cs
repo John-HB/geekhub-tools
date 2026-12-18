@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -216,6 +216,8 @@ public sealed class MainForm : Form
 
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = "群Ping扫描";
         AutoScaleMode = AutoScaleMode.None;   // 关闭自动缩放，避免二次拉伸造成发虚

@@ -1,7 +1,7 @@
 ---
 name: 长图切割
 description: 把聊天记录、教程等超长截图按目标高度切成多张图，支持重叠与末段留白/缩放。
-version: 1.0.0
+version: 1.0.1
 icon: 🖼️
 author: GeekHub
 tags: [长图, 切图, 截图]

@@ -1,7 +1,7 @@
 ---
 name: 内容发布排期表
 description: 按日期与平台管理选题、定稿与发布状态
-version: 1.0.0
+version: 1.0.1
 icon: 📅
 author: GeekHub
 tags: [排期,发布,选题,运营]

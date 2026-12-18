@@ -1,7 +1,7 @@
 ---
 name: 工作日历
 description: 月历管理工作提醒、会议和截止日期，并展示今日事项
-version: 1.0.0
+version: 1.0.1
 icon: 📅
 author: GeekHub
 tags: [日历, 会议, 提醒]

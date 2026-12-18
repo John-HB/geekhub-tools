@@ -1,7 +1,7 @@
 ---
 name: 身份证校验器
 description: 校验18位身份证号合法性并解析出生日期、性别、省份与脱敏号码
-version: 1.0.0
+version: 1.0.1
 icon: 🆔
 author: GeekHub
 tags: [身份证, 校验, GB11643, 隐私]

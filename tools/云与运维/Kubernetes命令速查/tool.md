@@ -1,7 +1,7 @@
 ---
 name: Kubernetes命令速查
 description: 内置 50 余条 kubectl 查询、排错、发布与节点维护命令
-version: 1.0.0
+version: 1.0.2
 icon: ☸
 author: GeekHub
 tags: [kubernetes, kubectl, k8s, 运维]

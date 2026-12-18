@@ -1,7 +1,7 @@
 ---
 name: 奶粉冲调计算
 description: 按月龄体重计算每日总奶量、单次奶量与喂奶次数参考，并按冲调比例换算加水量与勺数
-version: 1.0.0
+version: 1.0.1
 icon: 🍼
 author: GeekHub
 tags: [奶粉, 冲调, 奶量]

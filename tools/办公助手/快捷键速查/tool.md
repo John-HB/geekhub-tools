@@ -1,7 +1,7 @@
 ---
 name: 快捷键速查
 description: Windows / Excel / 浏览器 / VSCode 共 100+ 条常用快捷键，搜索与双击复制。
-version: 1.0.0
+version: 1.0.1
 icon: ⌨️
 author: GeekHub
 tags: [快捷键, 效率, 速查]

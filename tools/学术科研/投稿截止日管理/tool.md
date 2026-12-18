@@ -1,7 +1,7 @@
 ---
 name: 投稿截止日管理
 description: 维护期刊与会议的投稿窗口、状态与官网，按剩余天数提醒
-version: 1.0.0
+version: 1.0.1
 icon: ⏳
 author: GeekHub
 tags: [科研,投稿,截止日,期刊]

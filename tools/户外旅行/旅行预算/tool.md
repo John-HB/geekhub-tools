@@ -1,7 +1,7 @@
 ---
 name: 旅行预算
 description: 按天数人数与每日分项预算快速核算总预算人均与占比
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [预算, 旅行, 规划]

@@ -1,7 +1,7 @@
 ---
 name: 肥料稀释计算
 description: 按目标浓度 ppm、养分含量与水量计算需肥克数，并支持稀释倍数 1:x 与 ppm 双向换算
-version: 1.0.0
+version: 1.0.1
 icon: 🧪
 author: GeekHub
 tags: [肥料, ppm, 稀释]

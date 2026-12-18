@@ -1,7 +1,7 @@
 ---
 name: 屏幕PPI计算
 description: 按分辨率与屏幕尺寸计算像素密度 PPI 并给出密度评级
-version: 1.0.0
+version: 1.0.1
 icon: 📐
 author: GeekHub
 tags: [屏幕, PPI, 分辨率]

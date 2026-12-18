@@ -1,7 +1,7 @@
 ---
 name: 管材重量计算
 description: 按外径壁厚与材质密度计算圆管每米重量与总重
-version: 1.0.0
+version: 1.0.1
 icon: 🔩
 author: GeekHub
 tags: [工程, 管材, 重量]

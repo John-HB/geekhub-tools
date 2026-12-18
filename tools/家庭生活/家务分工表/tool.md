@@ -1,7 +1,7 @@
 ---
 name: 家务分工表
 description: 分配家庭成员家务任务，按周勾选完成情况并统计完成率
-version: 1.0.0
+version: 1.0.1
 icon: 🧹
 author: GeekHub
 tags: [家务, 分工, 家庭]

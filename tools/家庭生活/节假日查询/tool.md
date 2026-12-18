@@ -1,7 +1,7 @@
 ---
 name: 节假日查询
 description: 2024-2026 中国法定节假日与调休日历，2026 年为预测仅供参考
-version: 1.0.0
+version: 1.0.1
 icon: 📅
 author: GeekHub
 tags: [节假日, 调休, 日历]

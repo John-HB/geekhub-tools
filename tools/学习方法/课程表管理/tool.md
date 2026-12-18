@@ -1,7 +1,7 @@
 ---
 name: 课程表管理
 description: 编辑周一至周日课程与教室，高亮今日课表并支持复制。
-version: 1.0.0
+version: 1.0.1
 icon: 🗓️
 author: GeekHub
 tags: [课程表, 校园, 日程]

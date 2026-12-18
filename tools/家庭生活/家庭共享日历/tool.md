@@ -1,7 +1,7 @@
 ---
 name: 家庭共享日历
 description: 管理家庭成员和家庭事项，提供月历、今日事项及 ICS 日历导出
-version: 1.0.0
+version: 1.0.1
 icon: 📅
 author: GeekHub
 tags: [日历, 家庭, 提醒]

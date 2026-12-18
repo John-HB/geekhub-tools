@@ -1,7 +1,7 @@
 ---
 name: 宠物体重记录
 description: 记录宠物体重并显示环比变化与趋势曲线，数据持久化保存
-version: 1.0.0
+version: 1.0.1
 icon: ⚖️
 author: GeekHub
 tags: [体重, 曲线, 宠物健康]

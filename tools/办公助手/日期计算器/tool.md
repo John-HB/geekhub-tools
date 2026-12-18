@@ -1,7 +1,7 @@
 ---
 name: 日期计算器
 description: 日期间隔计算、日期加减推算、倒数日三合一小工具
-version: 1.0.0
+version: 1.0.1
 icon: 📅
 author: GeekHub
 tags: [日期计算, 工作日, 倒数日]

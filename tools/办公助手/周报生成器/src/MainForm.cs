@@ -15,6 +15,8 @@ internal sealed class MainForm : Form
     private readonly string draftPath = Store.PathFor(ToolName, "draft.txt");
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1080; Height = 780; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("填写本周工作内容，自动生成结构完整、可直接发送的周报。"); head.Dock = DockStyle.Top; head.Height = 34;

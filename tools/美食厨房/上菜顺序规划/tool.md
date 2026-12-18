@@ -1,7 +1,7 @@
 ---
 name: 上菜顺序规划
 description: 按灶台数贪心调度多道菜的制作顺序，生成精确到分钟的时间线
-version: 1.0.0
+version: 1.0.1
 icon: 🥘
 author: GeekHub
 tags: [做菜, 调度, 时间线]

@@ -1,7 +1,7 @@
 ---
 name: 文案字数与阅读时长估算
 description: 统计汉字/英文/数字/标点，估算口播时长并对照平台字数限制
-version: 1.0.0
+version: 1.0.1
 icon: 📝
 author: GeekHub
 tags: [文案,字数,口播,时长]

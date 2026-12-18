@@ -1,7 +1,7 @@
 ---
 name: 家庭资产清单
 description: 分类记录家庭资产购入价与现值，统计总资产和分类占比并导出
-version: 1.0.0
+version: 1.0.1
 icon: 🏠
 author: GeekHub
 tags: [资产, 家庭, 统计]

@@ -1,7 +1,7 @@
 ---
 name: 照片按日期重命名
 description: 读取照片 EXIF 拍摄时间，按 yyyyMMdd_HHmmss 等格式批量重命名
-version: 1.0.0
+version: 1.0.1
 icon: 📅
 author: GeekHub
 tags: [照片, 重命名, EXIF]

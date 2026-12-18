@@ -1,7 +1,7 @@
 ---
 name: 汉语拼音表
 description: 查询声母、韵母、整体认读音节、声调及常用完整音节的发音要点。
-version: 1.0.0
+version: 1.0.1
 icon: 🀄
 author: GeekHub
 tags: [汉语, 拼音, 声母, 韵母, 发音]

@@ -1,7 +1,7 @@
 ---
 name: 预产期计算
 description: 按末次月经与月经周期推算预产期、当前孕周与孕早中晚三阶段提示，附关键产检节点日期
-version: 1.0.0
+version: 1.0.1
 icon: 🤰
 author: GeekHub
 tags: [预产期, 孕周, 孕期]

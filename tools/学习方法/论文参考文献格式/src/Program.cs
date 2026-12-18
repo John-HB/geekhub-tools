@@ -136,6 +136,8 @@ namespace ReferenceFormatter
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Text = Program.ToolName; Width = 1200; Height = 800; MinimumSize = new Size(1040, 680); StartPosition = FormStartPosition.CenterScreen;
             BackColor = Color.FromArgb(247, 250, 252); Program.Style(this); Build(); LoadData(); RefreshGrid();

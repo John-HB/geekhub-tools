@@ -1,7 +1,7 @@
 ---
 name: pH浓度换算
 description: pH 与氢离子氢氧根浓度互算，25°C Kw=1e-14
-version: 1.0.0
+version: 1.0.1
 icon: 🧫
 author: GeekHub
 tags: [化学, pH, 浓度]

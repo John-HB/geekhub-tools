@@ -1,7 +1,7 @@
 ---
 name: 封面文字预览
 description: 3:4/16:9/1:1 画布实时预览封面主副标题效果，可导出高清 PNG
-version: 1.0.0
+version: 1.0.1
 icon: 🖼
 author: GeekHub
 tags: [封面, 预览, 图片]

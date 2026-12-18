@@ -1,7 +1,7 @@
 ---
 name: 西班牙语基础词汇
 description: 常用西语词表，按词性分类，名词可直接记冠词
-version: 1.0.0
+version: 1.0.1
 icon: 🇪🇸
 author: GeekHub
 tags: [西班牙语,词汇,入门,词性]

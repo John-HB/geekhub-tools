@@ -1,7 +1,7 @@
 ---
 name: 增值税计算器
 description: 含税/不含税金额与增值税额双向换算，支持 13%/9%/6%/3%/1% 税率
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [财税, 增值税, 价税分离]

@@ -1,7 +1,7 @@
 ---
 name: 垃圾分类查询
 description: 内置常见生活垃圾数据库，支持单物品搜索和多行批量分类查询
-version: 1.0.0
+version: 1.0.1
 icon: 🗑️
 author: GeekHub
 tags: [垃圾分类, 查询, 环保]

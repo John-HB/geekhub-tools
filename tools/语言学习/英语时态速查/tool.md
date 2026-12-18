@@ -1,7 +1,7 @@
 ---
 name: 英语时态速查
 description: 用表格对照 16 种英语时态的结构、时间标志与例句。
-version: 1.0.0
+version: 1.0.1
 icon: ⏱️
 author: GeekHub
 tags: [英语, 时态, 语法, 速查]

@@ -1,7 +1,7 @@
 ---
 name: CSV表格工具
 description: 按标准 RFC4180 打开、编辑、另存 CSV，支持逗号/分号/Tab 与多编码
-version: 1.0.0
+version: 1.0.1
 icon: 📊
 author: GeekHub
 tags: [CSV, 表格编辑, 编码转换]

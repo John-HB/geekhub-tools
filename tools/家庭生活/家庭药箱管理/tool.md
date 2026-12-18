@@ -1,7 +1,7 @@
 ---
 name: 家庭药箱管理
 description: 管理药品规格、数量、有效期和位置，自动提示过期、临期和库存不足
-version: 1.0.0
+version: 1.0.1
 icon: 💊
 author: GeekHub
 tags: [药箱, 药品, 有效期]

@@ -1,7 +1,7 @@
 ---
 name: 贷款计算器
 description: 等额本息/等额本金两种还款方式的月供、利息与完整还款计划表计算
-version: 1.0.0
+version: 1.0.1
 icon: 🏦
 author: GeekHub
 tags: [贷款, 利息, 还款计划]

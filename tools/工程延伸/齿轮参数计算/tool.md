@@ -1,7 +1,7 @@
 ---
 name: 齿轮参数计算
 description: 直齿圆柱齿轮的分度圆、齿顶圆、齿根圆、中心距与传动比
-version: 1.0.0
+version: 1.0.1
 icon: 🔧
 author: GeekHub
 tags: [机械,齿轮,传动比,计算]

@@ -1,7 +1,7 @@
 ---
 name: 托福词汇
 description: 按学术、校园与科技主题检索托福核心词汇，支持生词管理和词库导入。
-version: 1.0.0
+version: 1.0.1
 icon: 🔬
 author: GeekHub
 tags: [托福, TOEFL, 英语, 词汇]

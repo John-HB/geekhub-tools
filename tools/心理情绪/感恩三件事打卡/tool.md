@@ -1,7 +1,7 @@
 ---
 name: 感恩三件事打卡
 description: 每日记录三件值得记下的小事，统计累计与连续打卡天数
-version: 1.0.0
+version: 1.0.1
 icon: 🙏
 author: GeekHub
 tags: [感恩,打卡,习惯,情绪]

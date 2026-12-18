@@ -1,7 +1,7 @@
 ---
 name: 水电费记录
 description: 按月记录水电用量自动算费用，折线图展示月度趋势与环比
-version: 1.0.0
+version: 1.0.1
 icon: 💡
 author: GeekHub
 tags: [水电费, 记账, 折线图]

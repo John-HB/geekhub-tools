@@ -1,7 +1,7 @@
 ---
 name: 剪贴板历史
 description: 自动记录复制的文本与图片，随时搜索并一键复制回剪贴板
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [剪贴板, 历史, 效率]

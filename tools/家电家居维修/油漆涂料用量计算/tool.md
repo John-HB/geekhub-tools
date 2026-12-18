@@ -1,7 +1,7 @@
 ---
 name: 油漆涂料用量计算
 description: 按墙面面积、遍数与涂布率计算涂料用量与桶数
-version: 1.0.0
+version: 1.0.1
 icon: 🎨
 author: GeekHub
 tags: [涂料,油漆,用量,装修]

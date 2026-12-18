@@ -1,7 +1,7 @@
 ---
 name: 轴承型号选型速查
 description: 常用深沟球、圆锥滚子、调心、推力与薄壁轴承的尺寸速查
-version: 1.0.0
+version: 1.0.1
 icon: ⚙️
 author: GeekHub
 tags: [机械,轴承,选型,规格]

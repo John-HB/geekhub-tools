@@ -1,7 +1,7 @@
 ---
 name: 雅思词汇
 description: 按听说读写与话题检索雅思核心词汇，支持生词管理和完整词库导入。
-version: 1.0.0
+version: 1.0.1
 icon: 🎧
 author: GeekHub
 tags: [雅思, IELTS, 英语, 词汇]

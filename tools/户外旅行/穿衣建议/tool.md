@@ -1,7 +1,7 @@
 ---
 name: 穿衣建议
 description: 按温度风力天气给出分级穿衣建议，含风寒体感温度修正
-version: 1.0.0
+version: 1.0.1
 icon: 🧥
 author: GeekHub
 tags: [穿衣, 天气, 体感]

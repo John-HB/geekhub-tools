@@ -124,5 +124,5 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("汉语多音字速查", "汉语多音字速查", "常见多音字的不同读音与组词", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("汉语多音字速查", "汉语多音字速查", "常见多音字的不同读音与组词", Data.Load()) { try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { } UiSkin.Skin(this); }
 }

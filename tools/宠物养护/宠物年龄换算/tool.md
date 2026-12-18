@@ -1,7 +1,7 @@
 ---
 name: 宠物年龄换算
 description: 猫/小型犬/中型犬/大型犬年龄与人类等效年龄双向换算，内置对照表线性内插
-version: 1.0.0
+version: 1.0.1
 icon: 🐶
 author: GeekHub
 tags: [宠物年龄, 猫狗, 对照]

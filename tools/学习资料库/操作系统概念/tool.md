@@ -1,7 +1,7 @@
 ---
 name: 操作系统概念
 description: 按分类检索操作系统概念，理解定义、作用与直观例子
-version: 1.0.0
+version: 1.0.1
 icon: 🖥
 author: GeekHub
 tags: [操作系统, 计算机, 概念]

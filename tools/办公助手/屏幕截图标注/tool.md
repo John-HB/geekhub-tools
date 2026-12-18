@@ -1,7 +1,7 @@
 ---
 name: 屏幕截图标注
 description: 全屏/区域截图后直接标注：画笔、直线、矩形、椭圆、箭头、文字，一键复制或保存
-version: 1.0.0
+version: 1.0.1
 icon: 🖼️
 author: GeekHub
 tags: [截图, 标注, 画笔]

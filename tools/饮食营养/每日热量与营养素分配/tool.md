@@ -1,7 +1,7 @@
 ---
 name: 每日热量与营养素分配
 description: 按 Mifflin 公式算 BMR 与 TDEE，并分配蛋白质脂肪碳水
-version: 1.0.0
+version: 1.0.1
 icon: 🍽️
 author: GeekHub
 tags: [热量,TDEE,蛋白质,减脂]

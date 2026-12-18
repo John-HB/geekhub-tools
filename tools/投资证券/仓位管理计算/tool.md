@@ -1,7 +1,7 @@
 ---
 name: 仓位管理计算
 description: 按总资金与单笔可承受亏损计算建议买入股数（100 股整倍）与仓位占比
-version: 1.0.0
+version: 1.0.1
 icon: 🧮
 author: GeekHub
 tags: [股票, 仓位, 风控]

@@ -1,7 +1,7 @@
 ---
 name: 家庭账本预算表
 description: 按月份与分类登记预算和实际支出，自动算差额与执行率
-version: 1.0.0
+version: 1.0.1
 icon: 💰
 author: GeekHub
 tags: [家庭,预算,记账,支出]

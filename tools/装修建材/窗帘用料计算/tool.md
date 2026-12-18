@@ -1,7 +1,7 @@
 ---
 name: 窗帘用料计算
 description: 按窗宽、褶皱倍数与 2.8m/1.5m 布幅宽计算幅数与用料米数，附轨道长度（窗宽+15cm）
-version: 1.0.0
+version: 1.0.1
 icon: 🪟
 author: GeekHub
 tags: [窗帘, 褶皱, 用料]

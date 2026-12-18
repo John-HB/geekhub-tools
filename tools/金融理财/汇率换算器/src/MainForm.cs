@@ -253,13 +253,13 @@ namespace ExchangeCalc
             lv.Columns.Add("名称", 120);
             lv.Columns.Add("1单位兑人民币", 160);
             lv.Columns.Add("来源", 80);
-            lv.DoubleClick += (s, e) => EditSelected();
+            lv.DoubleClick += (sender2, ev) => EditSelected();
 
             var pnBtn = new FlowLayoutPanel { Dock = DockStyle.Top, Height = 40, Padding = new Padding(8, 6, 0, 0) };
             var btnEdit = new Button { Text = "编辑汇率", AutoSize = true };
-            btnEdit.Click += (s, e) => EditSelected();
+            btnEdit.Click += (sender2, ev) => EditSelected();
             var btnReset = new Button { Text = "恢复默认值", AutoSize = true };
-            btnReset.Click += (s, e) =>
+            btnReset.Click += (sender2, ev) =>
             {
                 if (MessageBox.Show("确定恢复全部为内置默认参考值？", "确认", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {

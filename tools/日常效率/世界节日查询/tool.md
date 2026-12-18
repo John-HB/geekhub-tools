@@ -1,7 +1,7 @@
 ---
 name: 世界节日查询
 description: 内置一百多个世界、国际及国家地区节日，可按月份、地区和关键词筛选复制。
-version: 1.0.0
+version: 1.0.1
 icon: 🌍
 author: GeekHub
 tags: [节日, 世界, 日历]

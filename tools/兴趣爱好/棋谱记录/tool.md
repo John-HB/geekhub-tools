@@ -1,7 +1,7 @@
 ---
 name: 棋谱记录
 description: 录入对局基本信息与着法，支持简易坐标记谱，便于复盘查看全局与胜负
-version: 1.0.0
+version: 1.0.1
 icon: ♟️
 author: GeekHub
 tags: [棋谱,围棋,复盘,记录]

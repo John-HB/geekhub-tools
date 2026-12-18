@@ -1,7 +1,7 @@
 ---
 name: Excel公式速查
 description: 内置 73 条常用 Excel 公式，按分类过滤、搜索，语法说明与可复制示例。
-version: 1.0.0
+version: 1.0.1
 icon: 📊
 author: GeekHub
 tags: [Excel, 公式, 速查]

@@ -1,7 +1,7 @@
 ---
 name: 素材版权与授权登记
 description: 登记素材来源、许可类型与授权到期日，提前预警过期风险
-version: 1.0.0
+version: 1.0.1
 icon: ©️
 author: GeekHub
 tags: [版权,授权,素材,合规]

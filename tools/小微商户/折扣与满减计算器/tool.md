@@ -1,7 +1,7 @@
 ---
 name: 折扣与满减计算器
 description: 计算直接折扣、满减叠加与优惠券后的到手价与商家毛利
-version: 1.0.0
+version: 1.0.1
 icon: 💸
 author: GeekHub
 tags: [折扣,满减,优惠券,到手价]

@@ -1,7 +1,7 @@
 ---
 name: 家庭物品存放位置索引
 description: 登记物品放在哪个房间、哪个箱子或柜格，解决「东西放哪了」
-version: 1.0.0
+version: 1.0.1
 icon: 🗄️
 author: GeekHub
 tags: [收纳,索引,存放,搬家]

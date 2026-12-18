@@ -1,7 +1,7 @@
 ---
 name: 旧文件清理
 description: 扫描指定目录下超过 N 天未修改的旧文件，预览后移入回收站或直接删除。
-version: 1.0.0
+version: 1.0.1
 icon: 🧹
 author: GeekHub
 tags: [清理, 旧文件, 磁盘]

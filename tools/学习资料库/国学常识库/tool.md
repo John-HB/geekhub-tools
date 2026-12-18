@@ -1,7 +1,7 @@
 ---
 name: 国学常识库
 description: 分类学习国学常识、典故出处、古代称谓与传统礼俗
-version: 1.0.0
+version: 1.0.1
 icon: 📚
 author: GeekHub
 tags: [国学, 典故, 传统文化]

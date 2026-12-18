@@ -1,7 +1,7 @@
 ---
 name: 应收应付账期跟踪
 description: 登记应收应付的金额与到期日，自动计算逾期天数与净头寸
-version: 1.0.0
+version: 1.0.1
 icon: ⏰
 author: GeekHub
 tags: [应收,应付,账期,逾期]

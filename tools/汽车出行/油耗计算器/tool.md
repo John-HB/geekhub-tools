@@ -1,7 +1,7 @@
 ---
 name: 油耗计算器
 description: 记录加油流水，自动计算满箱区间的百公里油耗与每公里成本
-version: 1.0.0
+version: 1.0.1
 icon: ⛽
 author: GeekHub
 tags: [汽车, 油耗, 记账]

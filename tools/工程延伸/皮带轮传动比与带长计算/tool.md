@@ -1,7 +1,7 @@
 ---
 name: 皮带轮传动比与带长计算
 description: 计算传动比、从动轮转速、包角与基准带长
-version: 1.0.0
+version: 1.0.1
 icon: 🔄
 author: GeekHub
 tags: [机械,皮带轮,传动比,带长]

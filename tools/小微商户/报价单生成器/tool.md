@@ -1,7 +1,7 @@
 ---
 name: 报价单生成器
 description: 录入明细自动汇总金额、折扣与税额，并生成可粘贴的报价文本
-version: 1.0.0
+version: 1.0.1
 icon: 📄
 author: GeekHub
 tags: [报价,明细,含税,开单]

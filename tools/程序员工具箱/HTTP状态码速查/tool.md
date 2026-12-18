@@ -1,7 +1,7 @@
 ---
 name: HTTP状态码速查
 description: 内置约60条HTTP状态码说明，支持搜索过滤与类别着色
-version: 1.0.0
+version: 1.0.1
 icon: 🌐
 author: GeekHub
 tags: [HTTP, 状态码, 速查, 开发]

@@ -1,7 +1,7 @@
 ---
 name: 文件加密器
 description: AES-256 + PBKDF2 流式加解密任意文件，密码不落盘
-version: 1.0.0
+version: 1.0.1
 icon: 🗂️
 author: GeekHub
 tags: [加密, AES, 文件安全]

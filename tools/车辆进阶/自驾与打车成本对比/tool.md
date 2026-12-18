@@ -1,7 +1,7 @@
 ---
 name: 自驾与打车成本对比
 description: 对比自驾（油费过路停车）与打车的单次及周期成本
-version: 1.0.0
+version: 1.0.1
 icon: 🚗
 author: GeekHub
 tags: [自驾,打车,成本,对比]

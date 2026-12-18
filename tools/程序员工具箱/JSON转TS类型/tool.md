@@ -1,7 +1,7 @@
 ---
 name: JSON转TS类型
 description: 粘贴JSON递归生成TypeScript interface，支持嵌套数组与null联合类型
-version: 1.0.0
+version: 1.0.1
 icon: 🧩
 author: GeekHub
 tags: [JSON, TypeScript, 类型, 生成器]

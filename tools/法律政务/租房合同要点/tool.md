@@ -1,7 +1,7 @@
 ---
 name: 租房合同要点
 description: 核对租房合同租期、租金、押金、维修和退租等 20 项要点
-version: 1.0.0
+version: 1.0.1
 icon: 🏠
 author: GeekHub
 tags: [租房, 合同, 风险]

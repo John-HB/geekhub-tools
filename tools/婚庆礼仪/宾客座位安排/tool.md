@@ -1,7 +1,7 @@
 ---
 name: 宾客座位安排
 description: 登记婚礼宾客和家属，按关系优先随机分配桌位并导出桌位表
-version: 1.0.0
+version: 1.0.1
 icon: 🪑
 author: GeekHub
 tags: [婚礼, 宾客, 座位]

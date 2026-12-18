@@ -1,7 +1,7 @@
 ---
 name: 文本排版清洗
 description: 一键清洗排版：全半角、多余空格空行、盘古之白、段首缩进，规则可勾选
-version: 1.0.0
+version: 1.0.1
 icon: 🧹
 author: GeekHub
 tags: [排版, 清洗, 全角半角, 空格, 编辑]

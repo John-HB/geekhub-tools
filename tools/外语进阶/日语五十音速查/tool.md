@@ -1,7 +1,7 @@
 ---
 name: 日语五十音速查
 description: 按行浏览与搜索平假名、片假名、罗马音，附清音、浊音、半浊音与常用拗音，可查例词
-version: 1.0.0
+version: 1.0.1
 icon: 🇯🇵
 author: GeekHub
 tags: [日语,五十音,假名,入门]

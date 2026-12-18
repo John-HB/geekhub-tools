@@ -1,7 +1,7 @@
 ---
 name: 批量文字水印
 description: 为文件夹中的图片批量添加文字水印，支持九宫格定位与整图平铺
-version: 1.0.0
+version: 1.0.1
 icon: 💧
 author: GeekHub
 tags: [图片, 批量, 水印]

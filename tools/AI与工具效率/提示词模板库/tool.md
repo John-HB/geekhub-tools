@@ -1,7 +1,7 @@
 ---
 name: 提示词模板库
 description: 保存常用提示词模板，用 {变量} 占位并实时填充预览
-version: 1.0.0
+version: 1.0.1
 icon: 🧩
 author: GeekHub
 tags: [提示词,模板,变量,复用]

@@ -18,6 +18,8 @@ internal sealed class MainForm : Form
     private readonly Label overall; private int selected = -1, editKr = -1;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1080; Height = 740; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("目标 Objective 与关键结果 Key Results 管理；整体完成度按全部 KR 进度平均计算。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

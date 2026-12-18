@@ -1,7 +1,7 @@
 ---
 name: 学习目标拆解
 description: 将大目标按截止日和周数拆成基础、进阶、冲刺阶段任务。
-version: 1.0.0
+version: 1.0.1
 icon: 🎯
 author: GeekHub
 tags: [目标, 计划, 进度]

@@ -47,6 +47,8 @@ namespace MiniInventory
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             productFile = Path.Combine(folder, "products.csv"); movementFile = Path.Combine(folder, "movements.csv");
             Text = "商品进销存简版"; Width = 1180; Height = 820; StartPosition = FormStartPosition.CenterScreen; BackColor = Color.WhiteSmoke;

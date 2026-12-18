@@ -1,7 +1,7 @@
 ---
 name: 文件权限查看
 description: 只读查看文件或文件夹的 NTFS ACL，显示账户、权限、允许或拒绝及继承状态。
-version: 1.0.0
+version: 1.0.1
 icon: 🛡️
 author: GeekHub
 tags: [权限, ACL, 安全]

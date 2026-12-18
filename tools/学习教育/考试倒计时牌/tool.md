@@ -1,7 +1,7 @@
 ---
 name: 考试倒计时牌
 description: 置顶/全屏大字考试倒计时，红白双主题，多考试管理
-version: 1.0.0
+version: 1.0.1
 icon: ⏳
 author: GeekHub
 tags: [倒计时, 考试, 学习, 全屏]

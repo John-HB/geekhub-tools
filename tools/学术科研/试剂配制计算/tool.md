@@ -1,7 +1,7 @@
 ---
 name: 试剂配制计算
 description: 由母液浓度与目标体积计算取液量，或由摩尔质量计算固体称样量
-version: 1.0.0
+version: 1.0.1
 icon: ⚗️
 author: GeekHub
 tags: [科研,试剂,浓度,配制]

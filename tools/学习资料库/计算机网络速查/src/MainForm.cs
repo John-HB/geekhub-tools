@@ -101,5 +101,5 @@ internal static class Data
 
 internal sealed class MainForm : ReferenceForm
 {
-    public MainForm() : base("计算机网络速查", "计算机网络速查", "OSI/TCPIP / HTTP / DNS / 子网 / 路由", Data.Load()) { UiSkin.Skin(this); }
+    public MainForm() : base("计算机网络速查", "计算机网络速查", "OSI/TCPIP / HTTP / DNS / 子网 / 路由", Data.Load()) { try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { } UiSkin.Skin(this); }
 }

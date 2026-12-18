@@ -1,7 +1,7 @@
 ---
 name: 气缸推力计算
 description: 由缸径、杆径与工作压力计算推力与拉力，附安全系数折算
-version: 1.0.0
+version: 1.0.1
 icon: 🛠️
 author: GeekHub
 tags: [气动,液压,气缸,推力]

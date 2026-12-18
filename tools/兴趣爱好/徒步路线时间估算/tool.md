@@ -1,7 +1,7 @@
 ---
 name: 徒步路线时间估算
 description: 按距离、爬升、负重与体能等级估算徒步耗时与补水需求
-version: 1.0.0
+version: 1.0.1
 icon: 🥾
 author: GeekHub
 tags: [徒步,登山,行程,时间]

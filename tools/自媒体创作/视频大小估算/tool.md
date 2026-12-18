@@ -1,7 +1,7 @@
 ---
 name: 视频大小估算
 description: 按分辨率帧率编码估算视频文件大小，支持反向推荐码率
-version: 1.0.0
+version: 1.0.1
 icon: 🎞
 author: GeekHub
 tags: [视频, 码率, 估算]

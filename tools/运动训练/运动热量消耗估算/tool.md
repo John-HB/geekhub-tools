@@ -1,7 +1,7 @@
 ---
 name: 运动热量消耗估算
 description: 按 MET 值与体重时长估算热量消耗，并对比常见项目
-version: 1.0.0
+version: 1.0.1
 icon: 🔥
 author: GeekHub
 tags: [热量,MET,减脂,运动]

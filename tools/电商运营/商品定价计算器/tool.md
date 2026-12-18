@@ -1,7 +1,7 @@
 ---
 name: 商品定价计算器
 description: 按成本与目标毛利率/利润额计算建议售价，支持反算毛利与批量定价导出
-version: 1.0.0
+version: 1.0.1
 icon: 💰
 author: GeekHub
 tags: [电商, 定价, 利润]

@@ -1,7 +1,7 @@
 ---
 name: 视频脚本分镜时间轴
 description: 按镜头登记时长、画面与台词，自动累计时间码
-version: 1.0.0
+version: 1.0.1
 icon: 🎬
 author: GeekHub
 tags: [分镜,脚本,时间轴,视频]

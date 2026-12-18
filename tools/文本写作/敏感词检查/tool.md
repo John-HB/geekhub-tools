@@ -1,7 +1,7 @@
 ---
 name: 敏感词检查
 description: Trie 词库扫描正文，命中词红底高亮 + 统计 + 报告导出，词库可维护
-version: 1.0.0
+version: 1.0.1
 icon: 🔍
 author: GeekHub
 tags: [敏感词, 审核, 文案, 检查, trie]

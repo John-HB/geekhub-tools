@@ -1,7 +1,7 @@
 ---
 name: 家电故障代码速查
 description: 空调、洗衣机、冰箱等常见故障代码与处理建议查询
-version: 1.0.0
+version: 1.0.1
 icon: ⚠️
 author: GeekHub
 tags: [家电,故障代码,维修,排查]

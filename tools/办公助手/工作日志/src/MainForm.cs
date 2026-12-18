@@ -20,6 +20,8 @@ internal sealed class MainForm : Form
     private readonly ListView list; private readonly Label error, summary; private int editIndex = -1;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1040; Height = 740; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("记录工作内容、耗时和标签，自动汇总日/周时长并支持搜索与 CSV 导出。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

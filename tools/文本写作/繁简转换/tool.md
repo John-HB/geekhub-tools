@@ -1,7 +1,7 @@
 ---
 name: 繁简转换
 description: 简↔繁单字级互转，内置 400+ 组高频字映射，支持文件转换与结果保存
-version: 1.0.0
+version: 1.0.1
 icon: 🔄
 author: GeekHub
 tags: [繁简, 简繁, 中文, 转换, 校对]

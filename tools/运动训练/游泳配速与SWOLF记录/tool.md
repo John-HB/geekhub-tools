@@ -1,7 +1,7 @@
 ---
 name: 游泳配速与SWOLF记录
 description: 记录配速、趟均划水与 SWOLF 值，形成趋势记录
-version: 1.0.0
+version: 1.0.1
 icon: 🏊
 author: GeekHub
 tags: [游泳,SWOLF,配速,记录]

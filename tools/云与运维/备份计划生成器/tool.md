@@ -1,7 +1,7 @@
 ---
 name: 备份计划生成器
 description: 按目录、频率和保留份数生成 robocopy 或 rsync 备份脚本
-version: 1.0.0
+version: 1.0.1
 icon: 💾
 author: GeekHub
 tags: [备份, robocopy, rsync, 脚本]

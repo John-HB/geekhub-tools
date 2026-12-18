@@ -1,7 +1,7 @@
 ---
 name: 呼吸放松计时
 description: 箱式呼吸、4-7-8 等节律的可视化引导与轮数计数
-version: 1.0.0
+version: 1.0.1
 icon: 🫁
 author: GeekHub
 tags: [呼吸,放松,减压,正念]

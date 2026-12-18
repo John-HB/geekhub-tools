@@ -1,7 +1,7 @@
 ---
 name: 世界时钟换算
 description: 20+ 城市实时时钟与北京时差，会议时间一键换算各地时刻
-version: 1.0.0
+version: 1.0.1
 icon: 🌍
 author: GeekHub
 tags: [时钟, 时差, 会议]

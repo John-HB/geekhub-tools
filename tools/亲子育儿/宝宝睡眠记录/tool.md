@@ -1,7 +1,7 @@
 ---
 name: 宝宝睡眠记录
 description: 记录宝宝入睡和醒来时间，统计睡眠时长、日均睡眠及最近八周柱状图
-version: 1.0.0
+version: 1.0.1
 icon: 😴
 author: GeekHub
 tags: [睡眠, 宝宝, 统计]

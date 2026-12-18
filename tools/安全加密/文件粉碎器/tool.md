@@ -1,7 +1,7 @@
 ---
 name: 文件粉碎器
 description: 多次覆写+随机改名+删除的安全删除工具，让敏感文件无法被恢复
-version: 1.0.0
+version: 1.0.1
 icon: 💣
 author: GeekHub
 tags: [安全, 删除, 粉碎]

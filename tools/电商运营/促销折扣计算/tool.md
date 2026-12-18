@@ -1,7 +1,7 @@
 ---
 name: 促销折扣计算
 description: 直接折扣、满减阶梯、满赠、第二件半价等促销方案折算对比，一键复制
-version: 1.0.0
+version: 1.0.1
 icon: 🏷️
 author: GeekHub
 tags: [电商, 促销, 折扣]

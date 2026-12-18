@@ -1,7 +1,7 @@
 ---
 name: 日志查看器
 description: 针对大日志文件的流式查看器，尾部读取 + 过滤着色 + 自动跟随
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [日志, 大文件, 调试]

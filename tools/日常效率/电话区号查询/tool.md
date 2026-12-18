@@ -1,7 +1,7 @@
 ---
 name: 电话区号查询
 description: 离线查询中国主要城市电话区号和国际主要国家拨号代码，支持搜索与复制。
-version: 1.0.0
+version: 1.0.1
 icon: ☎️
 author: GeekHub
 tags: [电话, 区号, 国际]

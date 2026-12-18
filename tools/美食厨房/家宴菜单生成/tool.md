@@ -1,7 +1,7 @@
 ---
 name: 家宴菜单生成
 description: 按人数与忌口从 60 道内置菜池按荤素汤比例随机生成家宴菜单
-version: 1.0.0
+version: 1.0.1
 icon: 🍜
 author: GeekHub
 tags: [菜单, 家宴, 做菜]

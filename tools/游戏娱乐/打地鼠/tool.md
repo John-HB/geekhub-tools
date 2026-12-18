@@ -1,7 +1,7 @@
 ---
 name: 打地鼠
 description: 3×3 洞口 30 秒限时打地鼠，三档难度，最高分本地保存
-version: 1.0.0
+version: 1.0.1
 icon: 🔨
 author: GeekHub
 tags: [打地鼠, 小游戏, 手速]

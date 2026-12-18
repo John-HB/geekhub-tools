@@ -1,7 +1,7 @@
 ---
 name: Docker命令速查
 description: 内置 60 余条 Docker 与 docker compose 常用命令及示例
-version: 1.0.0
+version: 1.0.1
 icon: 🐳
 author: GeekHub
 tags: [docker, compose, 容器, 运维]

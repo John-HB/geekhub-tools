@@ -1,7 +1,7 @@
 ---
 name: 数据统计计算器
 description: 粘贴一列数字即得均值/中位数/众数/方差/四分位数，自动直方图与异常值检测
-version: 1.0.0
+version: 1.0.1
 icon: 🧮
 author: GeekHub
 tags: [数据, 统计, 分析]

@@ -1,7 +1,7 @@
 ---
 name: 工伤赔偿估算
 description: 按伤残等级1-10估算一次性伤残补助金等工伤赔偿主要项目
-version: 1.0.0
+version: 1.0.1
 icon: 🏥
 author: GeekHub
 tags: [工伤, 赔偿, 伤残等级, 估算]

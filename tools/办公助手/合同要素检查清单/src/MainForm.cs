@@ -13,6 +13,8 @@ internal sealed class MainForm : Form
     private readonly ComboBox contractType; private readonly List<CheckElement> checks = new List<CheckElement>(); private readonly TextBox report; private readonly Label error;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1050; Height = 780; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("按合同类型逐项勾选要素，自动生成缺失项报告。检查不能替代律师审阅。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

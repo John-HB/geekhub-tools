@@ -1,7 +1,7 @@
 ---
 name: 云服务器成本估算
 description: 按厂商、地域和云服务器配置估算月付、包年与全年成本
-version: 1.0.0
+version: 1.0.1
 icon: 💰
 author: GeekHub
 tags: [云服务器, 成本, 预算, aws]

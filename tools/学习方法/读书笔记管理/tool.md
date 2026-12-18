@@ -1,7 +1,7 @@
 ---
 name: 读书笔记管理
 description: 整理书名、页码、摘录、感想与标签，支持搜索、复制和导出。
-version: 1.0.0
+version: 1.0.1
 icon: 📚
 author: GeekHub
 tags: [阅读, 摘录, 笔记]

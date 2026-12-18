@@ -59,6 +59,8 @@ namespace ReadingNotes
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Text = Program.ToolName; Width = 1120; Height = 730; MinimumSize = new Size(940, 600); StartPosition = FormStartPosition.CenterScreen;
             BackColor = Color.FromArgb(247, 250, 248); Program.Style(this);

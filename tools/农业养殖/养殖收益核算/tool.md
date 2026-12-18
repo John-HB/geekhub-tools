@@ -1,7 +1,7 @@
 ---
 name: 养殖收益核算
 description: 按批次核算苗种饲料药费人工等成本、预计利润和保本价
-version: 1.0.0
+version: 1.0.1
 icon: 🐷
 author: GeekHub
 tags: [养殖, 收益, 保本价, 成本核算]

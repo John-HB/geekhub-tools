@@ -1,7 +1,7 @@
 ---
 name: Markdown预览器
 description: 左写右看的 Markdown 编辑器，支持标题/列表/表格/代码块等常用语法，可导出 HTML
-version: 1.0.0
+version: 1.0.1
 icon: 📝
 author: GeekHub
 tags: [markdown, 预览, 写作, html]

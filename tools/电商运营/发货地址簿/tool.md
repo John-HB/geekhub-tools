@@ -1,7 +1,7 @@
 ---
 name: 发货地址簿
 description: 管理常用收发货联系人，一键复制完整地址行，支持 CSV 导入导出
-version: 1.0.0
+version: 1.0.1
 icon: 📍
 author: GeekHub
 tags: [电商, 地址, 发货]

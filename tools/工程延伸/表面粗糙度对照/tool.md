@@ -1,7 +1,7 @@
 ---
 name: 表面粗糙度对照
 description: Ra、Rz、Rmax、RMS 对照及对应加工方法与适用场合
-version: 1.0.0
+version: 1.0.1
 icon: 🔍
 author: GeekHub
 tags: [机械,粗糙度,Ra,加工]

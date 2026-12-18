@@ -1,7 +1,7 @@
 ---
 name: 步频步幅与配速换算
 description: 步频×步幅与配速双向换算，辅助改善跑姿
-version: 1.0.0
+version: 1.0.1
 icon: 👟
 author: GeekHub
 tags: [跑步,步频,步幅,配速]

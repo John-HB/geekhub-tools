@@ -1,7 +1,7 @@
 ---
 name: 公差配合速查
 description: 查 IT5-IT11 标准公差，计算 H7/h6 等常用配合的间隙与过盈
-version: 1.0.0
+version: 1.0.1
 icon: 📏
 author: GeekHub
 tags: [机械,公差,配合,IT等级]

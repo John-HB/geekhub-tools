@@ -1,7 +1,7 @@
 ---
 name: 世界地理速查
 description: 按国家、首都或地理常识关键词检索，掌握国家位置与自然地理要点
-version: 1.0.0
+version: 1.0.1
 icon: 🌍
 author: GeekHub
 tags: [地理, 国家, 首都]

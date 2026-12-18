@@ -1,7 +1,7 @@
 ---
 name: 车牌归属地查询
 description: 根据车牌省份简称查询省级归属与省会，并说明新能源、使馆、粤Z等特殊号牌。
-version: 1.0.0
+version: 1.0.1
 icon: 🚗
 author: GeekHub
 tags: [车牌, 归属地, 汽车]

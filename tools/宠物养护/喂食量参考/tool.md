@@ -1,7 +1,7 @@
 ---
 name: 喂食量参考
 description: 按 RER=70×体重^0.75 与 WSAVA 系数（猫狗/绝育/阶段/活动量）计算每日热量与干粮克数粗估
-version: 1.0.0
+version: 1.0.1
 icon: 🥩
 author: GeekHub
 tags: [喂食, 热量, RER]

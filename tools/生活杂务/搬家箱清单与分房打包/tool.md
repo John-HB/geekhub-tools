@@ -1,7 +1,7 @@
 ---
 name: 搬家箱清单与分房打包
 description: 按箱号登记内容物与所属房间，跟踪易碎品与装车状态
-version: 1.0.0
+version: 1.0.1
 icon: 🚚
 author: GeekHub
 tags: [搬家,打包,清单,装箱]

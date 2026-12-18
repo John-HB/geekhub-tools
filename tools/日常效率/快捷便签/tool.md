@@ -1,7 +1,7 @@
 ---
 name: 快捷便签
 description: 桌面便签小窗，自动保存、多色循环、随手记录不丢失
-version: 1.0.0
+version: 1.0.1
 icon: 📝
 author: GeekHub
 tags: [便签, 备忘, 桌面]

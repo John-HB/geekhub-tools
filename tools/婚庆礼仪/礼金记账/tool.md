@@ -1,7 +1,7 @@
 ---
 name: 礼金记账
 description: 记录婚礼礼金、关系和备注，统计总额与分关系金额并导出
-version: 1.0.0
+version: 1.0.1
 icon: 🧧
 author: GeekHub
 tags: [婚礼, 礼金, 记账]

@@ -1,7 +1,7 @@
 ---
 name: UUID 生成器
 description: 批量生成 GUID v4，支持大写、花括号、去连字符格式，一键复制
-version: 1.0.0
+version: 1.0.1
 icon: 🆔
 author: GeekHub
 tags: [UUID, GUID, 生成器]

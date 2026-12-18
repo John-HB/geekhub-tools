@@ -12,6 +12,8 @@ internal sealed class MainForm : Form
     private readonly List<RentalCheck> checks = new List<RentalCheck>(); private readonly TextBox report; private readonly Label error;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = "租房合同要点"; Width = 1080; Height = 800; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("逐项核对租房合同，未勾选项将进入风险提示清单。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

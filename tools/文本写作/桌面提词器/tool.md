@@ -1,6 +1,6 @@
 ---
 name: 桌面提词器
-version: 1.0.0
+version: 1.0.1
 description: 置顶悬浮字幕条，文稿匀速滚动提词，录视频、直播、演讲利器
 icon: 📣
 author: GeekHub

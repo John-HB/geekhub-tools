@@ -1,7 +1,7 @@
 ---
 name: 计算机网络速查
 description: 检索网络协议与概念，快速理解定义、作用与关键要点
-version: 1.0.0
+version: 1.0.1
 icon: 🌐
 author: GeekHub
 tags: [网络, 协议, 计算机]

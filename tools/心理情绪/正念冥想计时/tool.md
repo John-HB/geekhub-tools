@@ -1,7 +1,7 @@
 ---
 name: 正念冥想计时
 description: 冥想倒计时与视觉提示，按次记录时长并累计打卡
-version: 1.0.0
+version: 1.0.1
 icon: 🧘
 author: GeekHub
 tags: [正念,冥想,计时,习惯]

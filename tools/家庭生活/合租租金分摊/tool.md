@@ -1,7 +1,7 @@
 ---
 name: 合租租金分摊
 description: 按房间面积与朝向系数加权分摊合租总租金，支持公共面积均摊。
-version: 1.0.0
+version: 1.0.1
 icon: 🏘️
 author: GeekHub
 tags: [合租, 租金, 分摊]

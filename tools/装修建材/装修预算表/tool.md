@@ -1,7 +1,7 @@
 ---
 name: 装修预算表
 description: 装修分项金额录入（行可增删），自动算总计与占比条形图，支持导出 CSV
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [预算, 占比, CSV]

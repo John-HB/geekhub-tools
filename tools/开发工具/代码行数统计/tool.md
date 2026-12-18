@@ -1,7 +1,7 @@
 ---
 name: 代码行数统计
 description: 递归统计目录下多语言代码行数，文件数/代码/空行/注释分类汇总，可导出 CSV
-version: 1.0.0
+version: 1.0.1
 icon: 📊
 author: GeekHub
 tags: [代码统计, 行数, CLOC]

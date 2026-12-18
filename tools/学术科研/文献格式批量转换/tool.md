@@ -1,7 +1,7 @@
 ---
 name: 文献格式批量转换
 description: 把「作者|题名|期刊|年|卷(期)|页码」批量转成 GB/T 7714、APA 或 MLA
-version: 1.0.0
+version: 1.0.1
 icon: 📚
 author: GeekHub
 tags: [文献,参考文献,格式转换,论文]

@@ -1,7 +1,7 @@
 ---
 name: 文档版本记录
 description: 记录文档版本和修改说明，生成可搜索导出的版本时间线
-version: 1.0.0
+version: 1.0.1
 icon: 📚
 author: GeekHub
 tags: [文档, 版本, 时间线]

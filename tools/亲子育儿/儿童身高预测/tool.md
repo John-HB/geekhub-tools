@@ -1,7 +1,7 @@
 ---
 name: 儿童身高预测
 description: 根据父母身高计算儿童遗传靶身高及 ±5cm 参考范围，支持可选骨龄修正
-version: 1.0.0
+version: 1.0.1
 icon: 📏
 author: GeekHub
 tags: [身高, 儿童, 预测]

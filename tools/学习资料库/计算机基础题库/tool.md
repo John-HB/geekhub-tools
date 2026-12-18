@@ -1,7 +1,7 @@
 ---
 name: 计算机基础题库
 description: 80 道计算机组成、操作系统、网络与数据库选择题
-version: 1.0.0
+version: 1.0.1
 icon: 💻
 author: GeekHub
 tags: [计算机, 题库, 练习]

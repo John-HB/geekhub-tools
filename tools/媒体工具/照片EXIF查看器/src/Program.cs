@@ -37,6 +37,8 @@ namespace ExifViewer
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Font = uiFont; Text = "照片EXIF查看器"; ClientSize = new Size(800, 560);
             StartPosition = FormStartPosition.CenterScreen; MinimumSize = new Size(640, 430);

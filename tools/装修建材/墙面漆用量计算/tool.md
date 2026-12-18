@@ -1,7 +1,7 @@
 ---
 name: 墙面漆用量计算
 description: 按房间尺寸与门窗扣减计算刷漆墙面面积，底漆1遍面漆2遍换算需要桶数与升数
-version: 1.0.0
+version: 1.0.1
 icon: 🎨
 author: GeekHub
 tags: [乳胶漆, 用量, 装修]

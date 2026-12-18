@@ -1,7 +1,7 @@
 ---
 name: 数字格式化
 description: 批量把数字格式化为千分位/固定小数位/百分比/科学计数法/金额格式
-version: 1.0.0
+version: 1.0.1
 icon: 🔢
 author: GeekHub
 tags: [数据, 格式化, 数字]

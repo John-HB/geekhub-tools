@@ -1,7 +1,7 @@
 ---
 name: 思维导图简版
 description: 用树形节点梳理想路，支持备注和缩进文本或 Markdown 导出。
-version: 1.0.0
+version: 1.0.1
 icon: 🌳
 author: GeekHub
 tags: [思维导图, 整理, 大纲]

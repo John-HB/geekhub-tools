@@ -1,7 +1,7 @@
 ---
 name: 无人机飞行前检查单
 description: 起飞前一键过检：空域、天气、电量、桨叶、返航点等十余项
-version: 1.0.0
+version: 1.0.1
 icon: 🚁
 author: GeekHub
 tags: [无人机,飞行,检查单,安全]

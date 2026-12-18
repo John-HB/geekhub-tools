@@ -1,7 +1,7 @@
 ---
 name: 排列组合计算
 description: 排列 A(n,m)、组合 C(n,m)、阶乘、重复排列与重复组合，BigInteger 精确计算。
-version: 1.0.0
+version: 1.0.1
 icon: 🎲
 author: GeekHub
 tags: [排列组合, 数学, 阶乘]

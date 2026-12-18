@@ -1,7 +1,7 @@
 ---
 name: 网络诊断工具
 description: 网卡信息、Ping 测试与常用网络命令一站式诊断
-version: 1.0.0
+version: 1.0.1
 icon: 🌐
 author: GeekHub
 tags: [网络诊断, Ping, ipconfig]

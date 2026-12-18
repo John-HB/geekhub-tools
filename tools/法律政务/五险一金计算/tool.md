@@ -1,7 +1,7 @@
 ---
 name: 五险一金计算
 description: 按可调比例计算五险一金单位与个人缴纳明细及合计
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [社保, 公积金, 工资, 明细]

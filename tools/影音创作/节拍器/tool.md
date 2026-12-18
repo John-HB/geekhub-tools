@@ -1,7 +1,7 @@
 ---
 name: 节拍器
 description: 可调 BPM 与拍号的节拍器，支持点击测速与每小节重音闪烁
-version: 1.0.0
+version: 1.0.1
 icon: 🥁
 author: GeekHub
 tags: [音乐, 节拍, 节奏]

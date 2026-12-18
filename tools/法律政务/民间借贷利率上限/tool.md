@@ -1,7 +1,7 @@
 ---
 name: 民间借贷利率上限
 description: 输入一年期LPR计算民间借贷利率司法保护上限并对比判断
-version: 1.0.0
+version: 1.0.1
 icon: 💰
 author: GeekHub
 tags: [民间借贷, 利率, LPR, 法律]

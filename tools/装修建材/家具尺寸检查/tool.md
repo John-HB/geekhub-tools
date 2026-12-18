@@ -1,7 +1,7 @@
 ---
 name: 家具尺寸检查
 description: 输入房间尺寸与家具清单，检查总占地、剩余活动面积、逐件能否放入与最小过道余量
-version: 1.0.0
+version: 1.0.1
 icon: 🛏
 author: GeekHub
 tags: [家具, 尺寸, 布局]

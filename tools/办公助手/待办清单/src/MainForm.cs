@@ -20,6 +20,8 @@ internal sealed class MainForm : Form
     private readonly DataGridView grid; private readonly Label error; private int editIndex = -1;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1080; Height = 760; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("管理任务、优先级和截止日，支持完成勾选、排序、搜索与持久化。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

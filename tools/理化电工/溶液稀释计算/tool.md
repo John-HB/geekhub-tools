@@ -1,7 +1,7 @@
 ---
 name: 溶液稀释计算
 description: C1V1=C2V2 稀释公式四项任知三项求第四项
-version: 1.0.0
+version: 1.0.1
 icon: 🧪
 author: GeekHub
 tags: [化学, 稀释, 溶液]

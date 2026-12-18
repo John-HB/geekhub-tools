@@ -1,7 +1,7 @@
 ---
 name: 背单词卡片
 description: 翻卡式背单词：认识/不认识自评，生词循环复习，支持导入自定义词库
-version: 1.0.0
+version: 1.0.1
 icon: 🃏
 author: GeekHub
 tags: [背单词, 英语, 学习, 记忆]

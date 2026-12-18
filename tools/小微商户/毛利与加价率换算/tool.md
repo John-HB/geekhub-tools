@@ -1,7 +1,7 @@
 ---
 name: 毛利与加价率换算
 description: 成本售价互算毛利率与加价率，并按目标毛利率反推售价
-version: 1.0.0
+version: 1.0.1
 icon: 💹
 author: GeekHub
 tags: [毛利,加价率,定价,毛利率]

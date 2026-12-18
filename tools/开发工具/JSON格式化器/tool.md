@@ -1,7 +1,7 @@
 ---
 name: JSON 格式化器
 description: 校验、格式化与压缩 JSON，语法错误精确到行列，中文原样输出不转义
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [JSON, 格式化, 校验]

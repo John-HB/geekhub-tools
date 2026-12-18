@@ -1,7 +1,7 @@
 ---
 name: MIME类型查询
 description: 内置约120条扩展名与MIME类型对照，支持双向反查搜索
-version: 1.0.0
+version: 1.0.1
 icon: 📎
 author: GeekHub
 tags: [MIME, 扩展名, Content-Type, 速查]

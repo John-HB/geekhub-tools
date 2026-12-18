@@ -114,6 +114,8 @@ namespace PostalCodes
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Font = uiFont; Text = "邮编查询"; ClientSize = new Size(900, 650);
             StartPosition = FormStartPosition.CenterScreen; MinimumSize = new Size(760, 520);

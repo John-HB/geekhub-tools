@@ -1,7 +1,7 @@
 ---
 name: 电机功率与转矩换算
 description: 功率、转速、转矩互算，并估算额定电流与启动保护
-version: 1.0.0
+version: 1.0.1
 icon: ⚡
 author: GeekHub
 tags: [电气,电机,转矩,电流]

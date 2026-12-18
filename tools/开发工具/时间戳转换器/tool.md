@@ -1,7 +1,7 @@
 ---
 name: 时间戳转换器
 description: 秒/毫秒时间戳与本地/UTC 时间互转，自动识别单位，一键复制
-version: 1.0.0
+version: 1.0.1
 icon: ⏰
 author: GeekHub
 tags: [时间戳, Unix, 日期]

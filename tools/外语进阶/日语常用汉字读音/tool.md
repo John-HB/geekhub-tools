@@ -1,7 +1,7 @@
 ---
 name: 日语常用汉字读音
 description: 查常用汉字的音读、训读与例词，支持按汉字、假名或中文释义检索
-version: 1.0.0
+version: 1.0.1
 icon: 🈶
 author: GeekHub
 tags: [日语,汉字,音读,训读]

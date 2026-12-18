@@ -1,7 +1,7 @@
 ---
 name: 艾宾浩斯复习计划
 description: 按艾宾浩斯遗忘曲线自动生成可自定义间隔的复习计划。
-version: 1.0.0
+version: 1.0.1
 icon: 🧠
 author: GeekHub
 tags: [复习, 记忆, 学习计划]

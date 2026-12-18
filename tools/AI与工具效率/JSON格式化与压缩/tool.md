@@ -1,7 +1,7 @@
 ---
 name: JSON格式化与压缩
 description: JSON 排版美化、压缩成一行，并校验括号配对与字符串闭合
-version: 1.0.0
+version: 1.0.1
 icon: 🧱
 author: GeekHub
 tags: [JSON,格式化,压缩,校验]

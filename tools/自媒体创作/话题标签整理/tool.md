@@ -1,7 +1,7 @@
 ---
 name: 话题标签整理
 description: 粘贴话题标签自动去重计数排序，支持大中小流量槽位混排输出
-version: 1.0.0
+version: 1.0.1
 icon: #️⃣
 author: GeekHub
 tags: [标签, 话题, 流量]

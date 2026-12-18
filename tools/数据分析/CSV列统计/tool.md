@@ -1,7 +1,7 @@
 ---
 name: CSV列统计
 description: 打开 CSV 选一列，数值列输出全套统计指标，文本列输出去重与频次TOP20
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [数据, CSV, 统计]

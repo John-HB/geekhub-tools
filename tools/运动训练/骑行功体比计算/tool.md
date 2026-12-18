@@ -1,7 +1,7 @@
 ---
 name: 骑行功体比计算
 description: 按 FTP 与体重计算功体比、水平分档与训练区间
-version: 1.0.0
+version: 1.0.1
 icon: 🚴
 author: GeekHub
 tags: [骑行,FTP,功体比,训练]

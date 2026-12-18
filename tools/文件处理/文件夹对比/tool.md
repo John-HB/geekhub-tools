@@ -1,7 +1,7 @@
 ---
 name: 文件夹对比
 description: 对比两个目录的差异：仅 A/B 有、内容不同三个视图，支持 MD5 精确模式与缺失文件复制
-version: 1.0.0
+version: 1.0.1
 icon: 📂
 author: GeekHub
 tags: [文件夹对比, 差异, 同步]

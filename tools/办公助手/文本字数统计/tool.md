@@ -1,7 +1,7 @@
 ---
 name: 文本字数统计
 description: 实时统计文本的字符数、汉字数、英文单词数、行数及 UTF-8/GBK 字节数
-version: 1.0.0
+version: 1.0.1
 icon: 🔢
 author: GeekHub
 tags: [字数统计, 文本分析, 编码]

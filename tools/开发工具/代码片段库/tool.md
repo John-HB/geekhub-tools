@@ -1,7 +1,7 @@
 ---
 name: 代码片段库
 description: 本地代码片段管理器，支持分类、搜索、一键复制与 txt 导入导出。
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [代码, 片段, 收藏]

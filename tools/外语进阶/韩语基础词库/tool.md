@@ -1,7 +1,7 @@
 ---
 name: 韩语基础词库
 description: 按主题分组的韩语常用词表，含中文释义与词性，支持主题筛选与关键词搜索
-version: 1.0.0
+version: 1.0.1
 icon: 📒
 author: GeekHub
 tags: [韩语,词汇,入门,词库]

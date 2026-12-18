@@ -1,7 +1,7 @@
 ---
 name: 英语音标速查
 description: 速查 48 个英语国际音标，按元音和辅音分类，含发音要点与例词。
-version: 1.0.0
+version: 1.0.1
 icon: 🔊
 author: GeekHub
 tags: [英语, 音标, IPA, 发音]

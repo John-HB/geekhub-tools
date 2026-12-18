@@ -1,7 +1,7 @@
 ---
 name: 经纬度工具
 description: 度分秒与十进制经纬度互转，Haversine 计算两点球面距离
-version: 1.0.0
+version: 1.0.1
 icon: 🧭
 author: GeekHub
 tags: [经纬度, 坐标, 距离]

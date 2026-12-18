@@ -1,7 +1,7 @@
 ---
 name: Token与费用估算
 description: 按文本量估算输入输出 token 与调用费用，支持主流模型比价
-version: 1.0.0
+version: 1.0.2
 icon: 🪙
 author: GeekHub
 tags: [Token,费用,API,估算]

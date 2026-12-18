@@ -1,7 +1,7 @@
 ---
 name: 成语大全
 description: 搜索常用成语的拼音、释义和例句，支持按字数筛选、复制与收藏。
-version: 1.0.0
+version: 1.0.1
 icon: 📜
 author: GeekHub
 tags: [成语, 语文, 国学, 写作]

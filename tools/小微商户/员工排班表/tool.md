@@ -1,7 +1,7 @@
 ---
 name: 员工排班表
 description: 按员工与日期登记班次，统计工时并支持整日复制到次日
-version: 1.0.0
+version: 1.0.1
 icon: 👥
 author: GeekHub
 tags: [排班,班次,工时,门店]

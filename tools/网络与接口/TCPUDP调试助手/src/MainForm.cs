@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.IO;
@@ -49,6 +49,8 @@ namespace TcpUdpDebugger
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             Text = "TCP/UDP 调试助手";
             Font = new Font("Microsoft YaHei UI", 9F);
             Size = new Size(920, 680);
@@ -299,8 +301,8 @@ namespace TcpUdpDebugger
                     {
                         try
                         {
-                            var data = _udp.EndReceive(ar, ref remoteEp);
-                            tcs.TrySetResult(data);
+                            var rxData = _udp.EndReceive(ar, ref remoteEp);
+                            tcs.TrySetResult(rxData);
                         }
                         catch (Exception ex) { tcs.TrySetException(ex); }
                     }, null);

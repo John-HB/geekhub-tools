@@ -1,7 +1,7 @@
 ---
 name: 劳动补偿计算
 description: 计算 N、N+1、2N 三档劳动经济补偿金额，支持社平工资三倍封顶
-version: 1.0.0
+version: 1.0.1
 icon: 💼
 author: GeekHub
 tags: [劳动法, 经济补偿, N+1, 赔偿金]

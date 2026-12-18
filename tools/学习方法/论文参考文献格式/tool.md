@@ -1,7 +1,7 @@
 ---
 name: 论文参考文献格式
 description: 将文献字段转换为 GB/T 7714、APA、MLA 三种格式并批量管理。
-version: 1.0.0
+version: 1.0.1
 icon: 📖
 author: GeekHub
 tags: [论文, 参考文献, 格式]

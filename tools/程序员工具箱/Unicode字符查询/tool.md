@@ -1,7 +1,7 @@
 ---
 name: Unicode字符查询
 description: 字符与Unicode码点互查，输出UTF-8字节/HTML实体/URL编码
-version: 1.0.0
+version: 1.0.1
 icon: 🔤
 author: GeekHub
 tags: [Unicode, 编码, HTML实体, 字符]

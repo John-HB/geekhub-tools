@@ -1,7 +1,7 @@
 ---
 name: 焦距等效换算
 description: 在不同画幅之间换算等效焦距，并查看水平与垂直视场角。
-version: 1.0.0
+version: 1.0.1
 icon: 📷
 author: GeekHub
 tags: [摄影, 焦距, 画幅]

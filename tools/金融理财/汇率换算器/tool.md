@@ -1,7 +1,7 @@
 ---
 name: 汇率换算器
 description: 内置常见货币手动汇率，快速换算并支持编辑维护汇率表，不做在线请求
-version: 1.0.0
+version: 1.0.1
 icon: 💱
 author: GeekHub
 tags: [汇率, 货币, 换算]

@@ -1,7 +1,7 @@
 ---
 name: 构图网格叠加
 description: 为照片叠加三分法、黄金分割、中心或对角线网格，并导出原尺寸 PNG。
-version: 1.0.0
+version: 1.0.1
 icon: 🖼️
 author: GeekHub
 tags: [摄影, 构图, 网格]

@@ -1,7 +1,7 @@
 ---
 name: 疫苗驱虫日历
 description: 登记宠物疫苗与体内外驱虫记录，自动计算下次应做日期，临期红标、逾期橙标并持久化
-version: 1.0.0
+version: 1.0.1
 icon: 🗓️
 author: GeekHub
 tags: [宠物, 疫苗, 驱虫]

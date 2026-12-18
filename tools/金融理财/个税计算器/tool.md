@@ -1,7 +1,7 @@
 ---
 name: 个税计算器
 description: 按中国现行综合所得税率表（年度7级速算）估算个税与税后收入
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [个税, 税率, 工资]

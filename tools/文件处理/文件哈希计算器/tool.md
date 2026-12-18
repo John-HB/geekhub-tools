@@ -1,7 +1,7 @@
 ---
 name: 文件哈希计算器
 description: 批量计算文件 MD5 / SHA1 / SHA256，支持拖放、多线程并行、进度显示与两文件一致性对比
-version: 1.0.0
+version: 1.0.1
 icon: 🔐
 author: GeekHub
 tags: [哈希, MD5, 校验]

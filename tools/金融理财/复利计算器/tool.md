@@ -1,7 +1,7 @@
 ---
 name: 复利计算器
 description: 本金+定投的复利增长计算，支持月/年复利与月/年定投频率，含逐年明细
-version: 1.0.0
+version: 1.0.1
 icon: 📈
 author: GeekHub
 tags: [复利, 定投, 理财]

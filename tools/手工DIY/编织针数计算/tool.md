@@ -1,7 +1,7 @@
 ---
 name: 编织针数计算
 description: 根据样片密度比例换算成品针数和行数，并提示花样循环对齐
-version: 1.0.0
+version: 1.0.1
 icon: 🧶
 author: GeekHub
 tags: [编织, 针数, DIY]

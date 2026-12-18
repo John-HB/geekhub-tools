@@ -1,7 +1,7 @@
 ---
 name: 开关插座回路与漏保选型
 description: 按房间与电器清单生成回路划分、线径、断路器与漏保方案
-version: 1.0.0
+version: 1.0.1
 icon: 🧯
 author: GeekHub
 tags: [配电,回路,漏保,断路器]

@@ -15,6 +15,8 @@ internal sealed class MainForm : Form
     private readonly TextBox document, version, author, note, search; private readonly DateTimePicker date; private readonly ListView list; private readonly Label error, stats; private int editIndex = -1;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1060; Height = 740; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("记录文档版本、修改人及说明，按文档和时间形成版本时间线并支持导出。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

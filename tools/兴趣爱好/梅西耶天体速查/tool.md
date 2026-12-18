@@ -1,7 +1,7 @@
 ---
 name: 梅西耶天体速查
 description: 常用梅西耶天体的编号、类型、视星等、最佳季节与观测提示
-version: 1.0.0
+version: 1.0.1
 icon: 🌌
 author: GeekHub
 tags: [天文,梅西耶,深空,星表]

@@ -1,7 +1,7 @@
 ---
 name: 英语短语大全
 description: 搜索常用英语短语，查看中文含义、例句与使用场景，并可收藏复制。
-version: 1.0.0
+version: 1.0.1
 icon: 🗣️
 author: GeekHub
 tags: [英语, 短语, 词汇, 搜索]

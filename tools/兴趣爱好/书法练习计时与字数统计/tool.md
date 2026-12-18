@@ -1,7 +1,7 @@
 ---
 name: 书法练习计时与字数统计
 description: 记录每次临帖时长、字数与字帖，统计累计练习量与书写速度
-version: 1.0.0
+version: 1.0.1
 icon: 🖌️
 author: GeekHub
 tags: [书法,临帖,打卡,统计]

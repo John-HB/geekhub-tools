@@ -1,7 +1,7 @@
 ---
 name: 行李清单
 description: 出行行李清单模板，勾选打包进度可存档为多套清单并复制文本
-version: 1.0.0
+version: 1.0.1
 icon: 🧳
 author: GeekHub
 tags: [清单, 出行, 打包]

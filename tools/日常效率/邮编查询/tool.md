@@ -1,7 +1,7 @@
 ---
 name: 邮编查询
 description: 搜索中国主要城市邮编示例，并可导入完整 CSV 数据后离线查询与复制。
-version: 1.0.0
+version: 1.0.1
 icon: 📮
 author: GeekHub
 tags: [邮编, 地址, 查询]

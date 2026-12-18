@@ -1,7 +1,7 @@
 ---
 name: 色环电阻识别
 description: 色环读阻值与阻值配色环双向换算，支持4环5环
-version: 1.0.0
+version: 1.0.1
 icon: 🎨
 author: GeekHub
 tags: [电工, 电阻, 色环]

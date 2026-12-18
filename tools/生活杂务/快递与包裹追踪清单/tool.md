@@ -1,7 +1,7 @@
 ---
 name: 快递与包裹追踪清单
 description: 记录运单号、承运商、商品与状态，集中管理在途包裹
-version: 1.0.0
+version: 1.0.1
 icon: 📦
 author: GeekHub
 tags: [快递,包裹,运单,清单]

@@ -1,7 +1,7 @@
 ---
 name: 批量重命名
 description: 按规则批量重命名文件：前后缀、查找替换、序号命名、大小写与扩展名修改，支持预览与冲突标红
-version: 1.0.0
+version: 1.0.1
 icon: ✏️
 author: GeekHub
 tags: [文件, 批量, 重命名]

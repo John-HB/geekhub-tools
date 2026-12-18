@@ -1,7 +1,7 @@
 ---
 name: 力量训练计划生成
 description: 按目标、器械与周频次生成分化与渐进超负荷计划
-version: 1.0.0
+version: 1.0.1
 icon: 🏋️
 author: GeekHub
 tags: [力量训练,计划,增肌,健身]

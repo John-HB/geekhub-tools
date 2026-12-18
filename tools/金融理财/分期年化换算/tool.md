@@ -1,7 +1,7 @@
 ---
 name: 分期年化换算
 description: 输入商品金额、月费率与期数，用二分法求 IRR 揭示分期的真实年化利率。
-version: 1.0.0
+version: 1.0.1
 icon: 💳
 author: GeekHub
 tags: [分期, IRR, 利率]

@@ -1,7 +1,7 @@
 ---
 name: 钓鱼潮汐与月相查询
 description: 按日期与经度估算高低潮时刻、潮差与月相，辅助安排出钓窗口
-version: 1.0.0
+version: 1.0.1
 icon: 🎣
 author: GeekHub
 tags: [钓鱼,潮汐,月相,海钓]

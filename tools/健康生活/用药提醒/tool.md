@@ -1,7 +1,7 @@
 ---
 name: 用药提醒
 description: 制定用药计划，展示今日待服事项并在运行期间到点气泡提醒
-version: 1.0.0
+version: 1.0.1
 icon: ⏰
 author: GeekHub
 tags: [用药, 提醒, 健康]

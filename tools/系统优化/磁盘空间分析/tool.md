@@ -1,7 +1,7 @@
 ---
 name: 磁盘空间分析
 description: 找出目录里最占空间的一级子项，逐层钻取定位大文件
-version: 1.0.0
+version: 1.0.1
 icon: 📊
 author: GeekHub
 tags: [磁盘分析, 空间占用, 大文件]

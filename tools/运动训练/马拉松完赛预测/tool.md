@@ -1,7 +1,7 @@
 ---
 name: 马拉松完赛预测
 description: 用 Riegel 公式按已有成绩预测各距离完赛时间
-version: 1.0.0
+version: 1.0.1
 icon: 🏅
 author: GeekHub
 tags: [马拉松,预测,Riegel,训练]

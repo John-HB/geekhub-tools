@@ -1,7 +1,7 @@
 ---
 name: 情绪日记
 description: 记录情绪、强度与触发事件，统计高频情绪与平均强度
-version: 1.0.0
+version: 1.0.1
 icon: 📓
 author: GeekHub
 tags: [情绪,日记,记录,自我观察]

@@ -1,7 +1,7 @@
 ---
 name: 疫苗接种计划
 description: 按出生日期生成国家免疫规划 0-6 岁 22 剂次应种日期表，勾选已种并自动保存，逾期红标
-version: 1.0.0
+version: 1.0.1
 icon: 💉
 author: GeekHub
 tags: [疫苗, 免疫规划, 宝宝]

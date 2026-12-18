@@ -1,7 +1,7 @@
 ---
 name: 车辆折旧与残值估算
 description: 按品牌类别、年限与里程估算二手车残值与年折旧
-version: 1.0.0
+version: 1.0.1
 icon: 💵
 author: GeekHub
 tags: [折旧,残值,二手车,保值率]

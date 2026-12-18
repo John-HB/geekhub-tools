@@ -1,7 +1,7 @@
 ---
 name: 照片EXIF查看器
 description: 只读查看照片的拍摄时间、相机、曝光参数和 GPS 信息，支持一键复制。
-version: 1.0.0
+version: 1.0.1
 icon: 🔍
 author: GeekHub
 tags: [照片, EXIF, 摄影]

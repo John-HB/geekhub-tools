@@ -1,7 +1,7 @@
 ---
 name: 合同条款检查
 description: 检查合同正文中的关键条款关键词，输出缺失清单和原文定位
-version: 1.0.0
+version: 1.0.1
 icon: 🔍
 author: GeekHub
 tags: [合同, 条款, 检查]

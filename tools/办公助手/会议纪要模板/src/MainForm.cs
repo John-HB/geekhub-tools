@@ -12,6 +12,8 @@ internal sealed class MainForm : Form
     private readonly DateTimePicker time; private readonly DataGridView actionGrid; private readonly Label error;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1120; Height = 780; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("填写会议要素和行动项，生成主题明确、结论可追踪的规范会议纪要。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

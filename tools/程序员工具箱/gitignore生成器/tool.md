@@ -1,7 +1,7 @@
 ---
 name: gitignore生成器
 description: 勾选语言与工具模板，合并去重生成 .gitignore 文件
-version: 1.0.0
+version: 1.0.1
 icon: 🙈
 author: GeekHub
 tags: [git, gitignore, 生成器, 开发]

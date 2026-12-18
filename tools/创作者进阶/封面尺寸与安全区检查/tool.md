@@ -1,7 +1,7 @@
 ---
 name: 封面尺寸与安全区检查
 description: 按平台计算封面尺寸、安全区、文字容量并给出检查清单
-version: 1.0.0
+version: 1.0.1
 icon: 🖼️
 author: GeekHub
 tags: [封面,尺寸,安全区,排版]

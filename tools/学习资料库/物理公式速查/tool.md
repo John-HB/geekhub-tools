@@ -1,7 +1,7 @@
 ---
 name: 物理公式速查
 description: 按知识分类检索物理公式，同时查看符号说明和适用条件
-version: 1.0.0
+version: 1.0.1
 icon: ⚛
 author: GeekHub
 tags: [物理, 公式, 速查]

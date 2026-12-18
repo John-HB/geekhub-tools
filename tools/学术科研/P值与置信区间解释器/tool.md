@@ -1,7 +1,7 @@
 ---
 name: P值与置信区间解释器
 description: 用白话解释 P 值与 95% 置信区间的含义并提示常见误读
-version: 1.0.0
+version: 1.0.1
 icon: 📊
 author: GeekHub
 tags: [统计,P值,置信区间,科研写作]

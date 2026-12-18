@@ -16,6 +16,8 @@ internal sealed class MainForm : Form
     private readonly TextBox title, note; private readonly ComboBox type; private readonly DateTimePicker time; private readonly Label error;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = ToolName; Width = 1040; Height = 760; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("在月历中选择日期，添加提醒、会议或截止事项；上方固定显示今日事项。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

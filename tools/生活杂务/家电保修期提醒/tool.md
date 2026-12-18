@@ -1,7 +1,7 @@
 ---
 name: 家电保修期提醒
 description: 登记家电购买日期与保修月数，按剩余天数提示即将到期或过保
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [家电,保修,到期,提醒]

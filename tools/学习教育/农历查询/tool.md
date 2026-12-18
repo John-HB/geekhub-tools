@@ -1,7 +1,7 @@
 ---
 name: 农历查询
 description: 公历农历互查、干支生肖、传统节日，带月历视图（1900-2100）
-version: 1.0.0
+version: 1.0.1
 icon: 🗓
 author: GeekHub
 tags: [农历, 万年历, 节日, 生肖, 干支]

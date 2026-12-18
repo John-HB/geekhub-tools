@@ -1,7 +1,7 @@
 ---
 name: 待办清单
 description: 增删改待办任务，按优先级或截止日排序并支持完成勾选
-version: 1.0.0
+version: 1.0.1
 icon: ✅
 author: GeekHub
 tags: [待办, 任务, 效率]

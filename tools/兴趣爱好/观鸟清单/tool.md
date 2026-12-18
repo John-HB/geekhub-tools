@@ -1,7 +1,7 @@
 ---
 name: 观鸟清单
 description: 记录观鸟目击（日期、地点、鸟种、数量、生境），统计鸟种数与地点分布
-version: 1.0.0
+version: 1.0.1
 icon: 🐦
 author: GeekHub
 tags: [观鸟,鸟种,清单,记录]

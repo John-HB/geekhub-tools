@@ -1,7 +1,7 @@
 ---
 name: 到期提醒管家
 description: 食品/药品/证件等到期日管理，按剩余天数红橙着色，托盘每日提醒
-version: 1.0.0
+version: 1.0.1
 icon: ⏰
 author: GeekHub
 tags: [到期提醒, 保质期, 托盘]

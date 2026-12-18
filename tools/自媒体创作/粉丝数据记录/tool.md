@@ -1,7 +1,7 @@
 ---
 name: 粉丝数据记录
 description: 记录每日粉丝数阅读量，折线图展示涨粉趋势与环比增长率
-version: 1.0.0
+version: 1.0.1
 icon: 📈
 author: GeekHub
 tags: [数据, 涨粉, 折线图]

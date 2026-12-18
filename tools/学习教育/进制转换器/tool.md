@@ -1,7 +1,7 @@
 ---
 name: 进制转换器
 description: 2/8/10/16 进制互转，支持小数，附与或异或移位运算小工具
-version: 1.0.0
+version: 1.0.1
 icon: 🔢
 author: GeekHub
 tags: [进制, 二进制, 十六进制, 程序员, 位运算]

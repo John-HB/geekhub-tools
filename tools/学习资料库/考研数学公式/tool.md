@@ -1,7 +1,7 @@
 ---
 name: 考研数学公式
 description: 按分类检索高数、线代与概率论常用公式，附带适用条件和易错提醒
-version: 1.0.0
+version: 1.0.1
 icon: 🧮
 author: GeekHub
 tags: [考研, 数学, 公式]

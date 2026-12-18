@@ -1,7 +1,7 @@
 ---
 name: 情绪趋势月报
 description: 读取情绪日记数据，按月汇总情绪分布、强度波动与近期记录
-version: 1.0.0
+version: 1.0.1
 icon: 📉
 author: GeekHub
 tags: [情绪,月报,趋势,统计]

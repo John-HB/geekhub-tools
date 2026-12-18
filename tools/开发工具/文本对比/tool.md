@@ -1,7 +1,7 @@
 ---
 name: 文本对比
 description: 左右双栏逐行 diff 对比，红绿高亮差异行，支持从文件载入
-version: 1.0.0
+version: 1.0.1
 icon: 🔍
 author: GeekHub
 tags: [对比, diff, 文本]

@@ -1,7 +1,7 @@
 ---
 name: 工资到手计算
 description: 按五险一金比例与累计预扣法简化估算每月个税和税后到手工资
-version: 1.0.0
+version: 1.0.1
 icon: 💰
 author: GeekHub
 tags: [工资, 个税, 五险一金]

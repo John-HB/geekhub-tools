@@ -1,7 +1,7 @@
 ---
 name: 特殊字体转换
 description: 把文字转换成粗体、花体、圆圈字等 10 种 Unicode 特殊风格，逐行复制
-version: 1.0.0
+version: 1.0.1
 icon: 🔤
 author: GeekHub
 tags: [字体, Unicode, 文案]

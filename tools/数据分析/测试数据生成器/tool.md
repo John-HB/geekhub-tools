@@ -1,7 +1,7 @@
 ---
 name: 测试数据生成器
 description: 批量生成随机整数/小数/序号/日期/姓名/手机号等测试数据，导出 CSV
-version: 1.0.0
+version: 1.0.1
 icon: 🎲
 author: GeekHub
 tags: [数据, 测试, 生成]

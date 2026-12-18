@@ -1,7 +1,7 @@
 ---
 name: 会议纪要模板
 description: 根据会议主题、讨论结论和行动项生成规范会议纪要
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [会议, 纪要, 行动项]

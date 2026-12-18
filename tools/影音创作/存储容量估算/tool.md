@@ -1,7 +1,7 @@
 ---
 name: 存储容量估算
 description: 按照片张数或视频码率估算拍摄占用空间，并对比存储卡剩余可拍量
-version: 1.0.0
+version: 1.0.1
 icon: 💾
 author: GeekHub
 tags: [摄影, 存储, SD卡]

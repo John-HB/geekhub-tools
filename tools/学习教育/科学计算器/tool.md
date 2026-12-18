@@ -1,7 +1,7 @@
 ---
 name: 科学计算器
 description: 表达式输入式计算器：四则、幂、括号、三角函数、对数，历史记录回填
-version: 1.0.0
+version: 1.0.1
 icon: 🧮
 author: GeekHub
 tags: [计算器, 科学计算, 表达式, 数学]

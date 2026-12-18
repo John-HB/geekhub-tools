@@ -1,7 +1,7 @@
 ---
 name: 食物热量速查
 description: 常见食物每 100 g 热量与三大营养素查询及按克数换算
-version: 1.0.0
+version: 1.0.1
 icon: 🍎
 author: GeekHub
 tags: [热量,食物,营养,查询]

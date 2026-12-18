@@ -1,7 +1,7 @@
 ---
 name: 木工下料清单
 description: 管理木工部件尺寸、数量和木料，汇总净用料面积与体积并导出下料单
-version: 1.0.0
+version: 1.0.1
 icon: 🪚
 author: GeekHub
 tags: [木工, 下料, DIY]

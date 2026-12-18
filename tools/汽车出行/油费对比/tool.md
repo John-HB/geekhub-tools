@@ -1,7 +1,7 @@
 ---
 name: 油费对比
 description: 按车型油耗、油价和年行驶里程计算并排序年油费，自动保存车型数据。
-version: 1.0.0
+version: 1.0.1
 icon: ⛽
 author: GeekHub
 tags: [汽车, 油费, 油耗]

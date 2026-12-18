@@ -1,7 +1,7 @@
 ---
 name: 时间码换算
 description: 时码 hh:mm:ss:ff、总帧数与秒三向互转，支持多种帧率
-version: 1.0.0
+version: 1.0.1
 icon: 🎞
 author: GeekHub
 tags: [视频, 时码, 帧率]

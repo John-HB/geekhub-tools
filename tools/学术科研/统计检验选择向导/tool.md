@@ -1,7 +1,7 @@
 ---
 name: 统计检验选择向导
 description: 按数据类型、组数、配对与否、正态性逐步问答，推荐检验方法
-version: 1.0.0
+version: 1.0.1
 icon: 🧭
 author: GeekHub
 tags: [统计,检验方法,科研,决策]

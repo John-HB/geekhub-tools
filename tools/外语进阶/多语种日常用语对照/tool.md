@@ -1,7 +1,7 @@
 ---
 name: 多语种日常用语对照
 description: 中英日韩法西德七语并排的旅行应急用语对照表，双击单元格复制
-version: 1.0.0
+version: 1.0.1
 icon: 🌐
 author: GeekHub
 tags: [多语种,旅行,口语,对照]

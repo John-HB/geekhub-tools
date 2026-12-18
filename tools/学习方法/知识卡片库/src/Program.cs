@@ -79,6 +79,8 @@ namespace Flashcards
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Text = Program.ToolName; Width = 1100; Height = 730; MinimumSize = new Size(940, 620); StartPosition = FormStartPosition.CenterScreen;
             BackColor = Color.FromArgb(250, 248, 252); Program.Style(this); Build(); LoadData(); RefreshFilters(); Filter();

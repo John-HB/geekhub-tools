@@ -1,7 +1,7 @@
 ---
 name: 违章申诉材料清单
 description: 按超速、违停、信号灯等类型生成申诉材料清单，勾选状态自动保存并可导出。
-version: 1.0.0
+version: 1.0.1
 icon: 📋
 author: GeekHub
 tags: [交通, 违章, 申诉]

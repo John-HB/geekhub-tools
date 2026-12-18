@@ -1,7 +1,7 @@
 ---
 name: 数据结构算法速查
 description: 按数据结构或算法检索时间复杂度、适用场景和伪代码
-version: 1.0.0
+version: 1.0.1
 icon: 🧠
 author: GeekHub
 tags: [算法, 数据结构, 复杂度]

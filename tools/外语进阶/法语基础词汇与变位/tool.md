@@ -1,7 +1,7 @@
 ---
 name: 法语基础词汇与变位
 description: 常用法语词表加三组动词变位表，名词标注阴阳性
-version: 1.0.0
+version: 1.0.1
 icon: 🇫🇷
 author: GeekHub
 tags: [法语,词汇,动词变位,入门]

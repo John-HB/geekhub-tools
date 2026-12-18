@@ -1,7 +1,7 @@
 ---
 name: 方程求解器
 description: 一元二次方程判别式与实根/复根精确求解，二元一次方程组克莱姆法则求解。
-version: 1.0.0
+version: 1.0.1
 icon: ➗
 author: GeekHub
 tags: [方程, 数学, 求解]

@@ -1,7 +1,7 @@
 ---
 name: 1RM估算
 description: 由已完成的重量与次数估算最大力量，并换算各强度训练重量
-version: 1.0.0
+version: 1.0.1
 icon: 💪
 author: GeekHub
 tags: [力量,1RM,训练,估算]

@@ -1,7 +1,7 @@
 ---
 name: 英语语法速查
 description: 按分类搜索常见英语语法规则，查看中文说明与英文例句并复制。
-version: 1.0.0
+version: 1.0.1
 icon: 📝
 author: GeekHub
 tags: [英语, 语法, 时态, 从句]

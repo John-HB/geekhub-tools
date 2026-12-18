@@ -1,7 +1,7 @@
 ---
 name: 饮水提醒
 description: 定时气泡提醒喝水，记录每日饮水量与目标进度，支持托盘常驻
-version: 1.0.0
+version: 1.0.1
 icon: 💧
 author: GeekHub
 tags: [喝水, 提醒, 托盘]

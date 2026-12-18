@@ -41,6 +41,8 @@ public sealed class MainForm : Form
 
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = "家庭共享日历";
         Font = Kit.UiFont;
@@ -180,7 +182,7 @@ public sealed class MainForm : Form
         int i = grid.SelectedRows[0].Index;
         FamilyEvent target = null;
         string id = grid.Rows[i].Cells[0].Value == null ? "" : grid.Rows[i].Cells[0].Value.ToString();
-        target = events.Find(delegate(FamilyEvent e) { return e.Id == id; });
+        target = events.Find(delegate(FamilyEvent ev) { return ev.Id == id; });
         if (target == null) { Kit.SetError(error, "未找到对应事项，请刷新后重试。"); return; }
         if (!Kit.DeleteConfirm(target.Title)) return;
         events.Remove(target); SaveEvents(); RefreshSelectedDate(); RefreshToday(); ClearInput(null, EventArgs.Empty);
@@ -191,7 +193,7 @@ public sealed class MainForm : Form
         if (grid.SelectedRows.Count == 0) return;
         int i = grid.SelectedRows[0].Index;
         string id = grid.Rows[i].Cells[0].Value == null ? "" : grid.Rows[i].Cells[0].Value.ToString();
-        FamilyEvent target = events.Find(delegate(FamilyEvent e) { return e.Id == id; });
+        FamilyEvent target = events.Find(delegate(FamilyEvent ev) { return ev.Id == id; });
         if (target == null) return;
         editIndex = events.IndexOf(target);
         DateTime d; if (DateTime.TryParse(target.Date, out d)) eventDate.Value = d;

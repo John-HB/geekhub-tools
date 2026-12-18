@@ -1,7 +1,7 @@
 ---
 name: 浇水养护日历
 description: 植物浇水台账：按周期与上次浇水日推算下次应浇日期，剩余天数排序、临期红标，一键记录浇水
-version: 1.0.0
+version: 1.0.1
 icon: 💧
 author: GeekHub
 tags: [浇水, 植物, 提醒]

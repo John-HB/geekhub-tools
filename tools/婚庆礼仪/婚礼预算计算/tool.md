@@ -1,7 +1,7 @@
 ---
 name: 婚礼预算计算
 description: 分项管理婚礼计划与实际支出，统计总额、分类占比和超预算情况
-version: 1.0.0
+version: 1.0.1
 icon: 💒
 author: GeekHub
 tags: [婚礼, 预算, 记账]

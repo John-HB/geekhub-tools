@@ -1,7 +1,7 @@
 ---
 name: 农药稀释计算
 description: 按有效成分、稀释倍数或 ppm 计算药剂量并换算亩用量
-version: 1.0.0
+version: 1.0.1
 icon: 🧪
 author: GeekHub
 tags: [农药, 稀释, ppm, 亩用量]

@@ -1,7 +1,7 @@
 ---
 name: 常见英文缩写
 description: 速查 IT、商务、网络与生活中常见英文缩写的全称、中文解释和使用提示。
-version: 1.0.0
+version: 1.0.1
 icon: 🔤
 author: GeekHub
 tags: [英语, 缩写, IT, 商务]

@@ -1,7 +1,7 @@
 ---
 name: 番茄钟计时器
 description: 番茄工作法计时器，倒计时提醒、自动休息、记录今日完成数
-version: 1.0.0
+version: 1.0.1
 icon: 🍅
 author: GeekHub
 tags: [番茄钟, 计时, 专注]

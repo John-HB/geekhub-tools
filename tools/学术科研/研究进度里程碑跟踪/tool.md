@@ -1,7 +1,7 @@
 ---
 name: 研究进度里程碑跟踪
 description: 管理课题里程碑与截止日，自动计算剩余天数并标出逾期
-version: 1.0.0
+version: 1.0.1
 icon: 🗓️
 author: GeekHub
 tags: [科研,进度,里程碑,项目管理]

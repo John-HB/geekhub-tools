@@ -1,7 +1,7 @@
 ---
 name: 快递收发记录
 description: 登记家庭快递单号、收件人和状态，支持待收列表、搜索、脱敏与导出
-version: 1.0.0
+version: 1.0.1
 icon: 📦
 author: GeekHub
 tags: [快递, 收发, 家庭]

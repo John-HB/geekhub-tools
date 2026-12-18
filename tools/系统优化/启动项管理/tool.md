@@ -1,7 +1,7 @@
 ---
 name: 启动项管理
 description: 查看、禁用、启用、删除注册表与启动文件夹中的开机自启项
-version: 1.0.0
+version: 1.0.1
 icon: 🚀
 author: GeekHub
 tags: [启动项, 自启管理, 注册表]

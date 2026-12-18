@@ -1,7 +1,7 @@
 ---
 name: 考研词汇
 description: 按主题与词根检索考研核心词汇，支持生词标记和完整词库导入。
-version: 1.0.0
+version: 1.0.1
 icon: 📕
 author: GeekHub
 tags: [考研, 英语, 词汇, 词根]

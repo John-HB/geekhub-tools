@@ -1,7 +1,7 @@
 ---
 name: 加班费计算
 description: 按月工资和 21.75 天、8 小时口径计算工作日、休息日与法定节假日加班费
-version: 1.0.0
+version: 1.0.1
 icon: ⏱
 author: GeekHub
 tags: [劳动法, 加班费, 工资]

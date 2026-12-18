@@ -1,7 +1,7 @@
 ---
 name: 花卉养护速查
 description: 内置 30 余种常见花卉的光照/浇水/温度/一句话要点速查表，支持关键词搜索过滤
-version: 1.0.0
+version: 1.0.1
 icon: 🌸
 author: GeekHub
 tags: [花卉, 养护, 速查]

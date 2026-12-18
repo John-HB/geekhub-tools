@@ -1,7 +1,7 @@
 ---
 name: 汉语多音字速查
 description: 检索多音字，对照不同读音、常用组词和易混提示
-version: 1.0.0
+version: 1.0.1
 icon: 🔤
 author: GeekHub
 tags: [语文, 多音字, 读音]

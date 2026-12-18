@@ -1,7 +1,7 @@
 ---
 name: 睡眠质量自评
 description: 按 PSQI 七个成分简化计分，评估近一月睡眠质量
-version: 1.0.0
+version: 1.0.1
 icon: 😴
 author: GeekHub
 tags: [睡眠,自评,PSQI,健康]

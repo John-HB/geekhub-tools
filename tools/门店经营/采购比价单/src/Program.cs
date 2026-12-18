@@ -52,6 +52,8 @@ namespace PurchaseCompare
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             itemFile = Path.Combine(folder, "items.csv"); quoteFile = Path.Combine(folder, "quotes.csv");
             Text = "采购比价单"; Width = 1120; Height = 770; StartPosition = FormStartPosition.CenterScreen; BackColor = Color.WhiteSmoke;

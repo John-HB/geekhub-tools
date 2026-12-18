@@ -46,6 +46,8 @@ namespace FileAclViewer
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Font = uiFont; Text = "文件权限查看"; ClientSize = new Size(980, 650);
             StartPosition = FormStartPosition.CenterScreen; MinimumSize = new Size(800, 520);
@@ -105,7 +107,7 @@ namespace FileAclViewer
             {
                 bool isDir = Directory.Exists(target);
                 if (!isDir && !File.Exists(target)) { error.Text = "路径不存在，或不是可访问的本地文件/文件夹。"; return; }
-                FileSystemSecurity security = isDir ? Directory.GetAccessControl(target, AccessControlSections.Access | AccessControlSections.Owner | AccessControlSections.Group) : File.GetAccessControl(target, AccessControlSections.Access | AccessControlSections.Owner | AccessControlSections.Group);
+                FileSystemSecurity security = isDir ? (FileSystemSecurity)Directory.GetAccessControl(target, AccessControlSections.Access | AccessControlSections.Owner | AccessControlSections.Group) : (FileSystemSecurity)File.GetAccessControl(target, AccessControlSections.Access | AccessControlSections.Owner | AccessControlSections.Group);
                 var rules = security.GetAccessRules(true, true, typeof(NTAccount)).Cast<FileSystemAccessRule>().ToList();
                 var rows = rules.Select(rule => new AclRow {
                     Account = SafeAccount(rule.IdentityReference),

@@ -1,7 +1,7 @@
 ---
 name: 实验记录本
 description: 按日期记录实验条件、步骤、结果与附件路径，支持检索与 CSV 导出
-version: 1.0.0
+version: 1.0.1
 icon: 🧪
 author: GeekHub
 tags: [科研,实验记录,数据管理]

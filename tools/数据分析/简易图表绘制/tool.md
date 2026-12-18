@@ -1,7 +1,7 @@
 ---
 name: 简易图表绘制
 description: 两列数据快速绘制柱状图/折线图/饼图，三套配色，可导出 PNG
-version: 1.0.0
+version: 1.0.1
 icon: 📈
 author: GeekHub
 tags: [数据, 图表, 可视化]

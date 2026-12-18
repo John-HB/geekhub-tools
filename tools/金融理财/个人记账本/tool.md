@@ -1,7 +1,7 @@
 ---
 name: 个人记账本
 description: 记录每日收支、按月汇总结余与分类支出占比，数据存本地 CSV
-version: 1.0.0
+version: 1.0.1
 icon: 📒
 author: GeekHub
 tags: [记账, 收支, 汇总]

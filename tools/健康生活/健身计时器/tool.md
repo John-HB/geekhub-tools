@@ -1,7 +1,7 @@
 ---
 name: 健身计时器
 description: 训练/休息交替倒计时的组间计时器，蜂鸣提示、进度色条与完成统计
-version: 1.0.0
+version: 1.0.1
 icon: ⏱️
 author: GeekHub
 tags: [健身, 计时, 训练]

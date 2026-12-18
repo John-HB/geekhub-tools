@@ -1,7 +1,7 @@
 ---
 name: Emoji速查
 description: 内置约120个常用emoji，按九大分类浏览并双击复制
-version: 1.0.0
+version: 1.0.1
 icon: 😀
 author: GeekHub
 tags: [emoji, 表情, 速查, 复制]

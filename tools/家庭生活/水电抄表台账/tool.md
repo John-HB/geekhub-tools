@@ -1,7 +1,7 @@
 ---
 name: 水电抄表台账
 description: 每月记录水电燃气表读数，自动算用量与金额，附月度费用柱状图与 CSV 导出。
-version: 1.0.0
+version: 1.0.1
 icon: 💡
 author: GeekHub
 tags: [水电费, 抄表, 记账]

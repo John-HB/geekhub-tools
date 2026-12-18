@@ -1,7 +1,7 @@
 ---
 name: AA分摊计算
 description: 团队支出记录自动算每人应付实付差额，生成最少转账方案
-version: 1.0.0
+version: 1.0.1
 icon: 💰
 author: GeekHub
 tags: [AA, 分摊, 结算]

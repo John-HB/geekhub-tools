@@ -1,7 +1,7 @@
 ---
 name: 矩阵计算器
 description: 2×2 与 3×3 矩阵的行列式、转置、逆矩阵与乘法，分数精确显示。
-version: 1.0.0
+version: 1.0.1
 icon: 🔢
 author: GeekHub
 tags: [矩阵, 线性代数, 计算]

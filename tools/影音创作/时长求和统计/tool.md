@@ -1,7 +1,7 @@
 ---
 name: 时长求和统计
 description: 批量解析粘贴的多行时长并求和、求平均，支持勾选排除某行
-version: 1.0.0
+version: 1.0.1
 icon: 🕒
 author: GeekHub
 tags: [效率, 时间, 统计]

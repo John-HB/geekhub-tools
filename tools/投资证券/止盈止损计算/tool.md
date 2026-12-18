@@ -1,7 +1,7 @@
 ---
 name: 止盈止损计算
 description: 按成本价与止盈止损百分比计算目标价和每股盈亏额，结果一键复制
-version: 1.0.0
+version: 1.0.1
 icon: 🚦
 author: GeekHub
 tags: [股票, 风控, 交易]

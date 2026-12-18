@@ -1,7 +1,7 @@
 ---
 name: 焦虑想法记录与重构
 description: 用「情境-想法-证据-替代想法」五栏表做认知重构
-version: 1.0.0
+version: 1.0.1
 icon: 🧠
 author: GeekHub
 tags: [焦虑,认知重构,CBT,情绪]

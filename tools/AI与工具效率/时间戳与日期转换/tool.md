@@ -1,7 +1,7 @@
 ---
 name: 时间戳与日期转换
 description: Unix 时间戳与日期时间互转，自动识别秒/毫秒并给出多时区结果
-version: 1.0.0
+version: 1.0.1
 icon: 🕒
 author: GeekHub
 tags: [时间戳,Unix,日期,时区]

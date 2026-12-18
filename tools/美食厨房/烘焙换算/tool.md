@@ -1,7 +1,7 @@
 ---
 name: 烘焙换算
 description: 圆模尺寸按面积比换算用量，摄氏华氏互转，克杯盎司三向换算
-version: 1.0.0
+version: 1.0.1
 icon: 🍰
 author: GeekHub
 tags: [烘焙, 换算, 模具]

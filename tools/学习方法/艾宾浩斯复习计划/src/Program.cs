@@ -114,6 +114,8 @@ namespace EbbinghausReview
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             Text = Program.ToolName;
             Width = 1080; Height = 720; MinimumSize = new Size(900, 600);

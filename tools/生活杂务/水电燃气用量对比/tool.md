@@ -1,7 +1,7 @@
 ---
 name: 水电燃气用量对比
 description: 按月记录水电气热用量与金额，自动算单价与环比
-version: 1.0.0
+version: 1.0.1
 icon: 💡
 author: GeekHub
 tags: [水电,燃气,用量,账单]

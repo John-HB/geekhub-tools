@@ -1,7 +1,7 @@
 ---
 name: 打字练习
 description: 中英文短文逐字比对打字练习，实时统计速度、正确率与进度，支持限时模式
-version: 1.0.0
+version: 1.0.1
 icon: ⌨️
 author: GeekHub
 tags: [打字, 练习, WPM]

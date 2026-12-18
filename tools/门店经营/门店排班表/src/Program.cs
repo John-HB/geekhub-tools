@@ -58,6 +58,8 @@ namespace StoreSchedule
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             UiSkin.Skin(this);
             employeeFile = Path.Combine(folder, "employees.csv"); scheduleFile = Path.Combine(folder, "schedules.csv");
             Text = "门店排班表"; Width = 1120; Height = 760; StartPosition = FormStartPosition.CenterScreen; BackColor = Color.WhiteSmoke;

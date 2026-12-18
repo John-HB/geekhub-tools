@@ -1,7 +1,7 @@
 ---
 name: 图片裁剪器
 description: 拖框精确裁剪单张图片，或按固定宽高比批量裁剪整个目录
-version: 1.0.0
+version: 1.0.1
 icon: ✂
 author: GeekHub
 tags: [图片, 裁剪, 批量]

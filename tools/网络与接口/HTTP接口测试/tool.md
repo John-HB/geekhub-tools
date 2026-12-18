@@ -1,7 +1,7 @@
 ---
 name: HTTP 接口测试
 description: 发送 GET/POST/PUT 等请求调试 HTTP 接口，自动格式化 JSON 响应
-version: 1.0.0
+version: 1.0.1
 icon: 🚀
 author: GeekHub
 tags: [HTTP, 接口调试, JSON]

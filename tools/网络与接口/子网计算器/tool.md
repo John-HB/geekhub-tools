@@ -1,7 +1,7 @@
 ---
 name: 子网计算器
 description: IPv4 子网即时计算：网络/广播地址、可用范围、类别与二进制表示
-version: 1.0.0
+version: 1.0.1
 icon: 🧮
 author: GeekHub
 tags: [子网, IPv4, CIDR]

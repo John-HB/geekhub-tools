@@ -1,7 +1,7 @@
 ---
 name: 数据质量检查
 description: 检查 CSV 的行列数、空值率、重复行及邮箱、手机号、日期和数值格式，并导出问题报告。
-version: 1.0.0
+version: 1.0.1
 icon: ✅
 author: GeekHub
 tags: [CSV, 数据质量, 检查]

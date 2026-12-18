@@ -1,7 +1,7 @@
 ---
 name: 诉讼时效计算器
 description: 计算普通/短期/最长诉讼时效的届满日期与剩余天数
-version: 1.0.0
+version: 1.0.1
 icon: ⏳
 author: GeekHub
 tags: [法律, 诉讼, 时效, 计算器]

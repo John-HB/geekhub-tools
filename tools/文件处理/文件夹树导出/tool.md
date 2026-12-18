@@ -1,7 +1,7 @@
 ---
 name: 文件夹树导出
 description: 把目录结构导出为树形文本，支持深度限制、忽略目录名与文件大小显示，可复制或保存为 txt
-version: 1.0.0
+version: 1.0.1
 icon: 🌳
 author: GeekHub
 tags: [目录, 结构, 导出]

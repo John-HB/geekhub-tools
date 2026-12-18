@@ -1,7 +1,7 @@
 ---
 name: 螺纹规格速查
 description: M3-M30 粗牙普通螺纹螺距、底孔直径与推荐钻头速查表
-version: 1.0.0
+version: 1.0.1
 icon: 🛠️
 author: GeekHub
 tags: [螺纹, 攻丝, 机械加工]

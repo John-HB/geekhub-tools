@@ -1,7 +1,7 @@
 ---
 name: 批量图片缩放
 description: 按百分比、指定宽高或长边上限批量缩放文件夹中的图片
-version: 1.0.0
+version: 1.0.1
 icon: 📐
 author: GeekHub
 tags: [图片, 批量, 缩放]

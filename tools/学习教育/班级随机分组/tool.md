@@ -1,7 +1,7 @@
 ---
 name: 班级随机分组
 description: 一键随机分组：按组数或每组人数，人数自动均衡，结果可复制
-version: 1.0.0
+version: 1.0.1
 icon: 🎲
 author: GeekHub
 tags: [随机, 分组, 班级, 教师, 抽签]

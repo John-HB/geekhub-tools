@@ -1,7 +1,7 @@
 ---
 name: 曝光三角计算
 description: 光圈/快门/ISO 换算曝光值 EV，并按互易律推荐另两项的等效档位组合
-version: 1.0.0
+version: 1.0.1
 icon: 📷
 author: GeekHub
 tags: [摄影, 曝光, 互易律]

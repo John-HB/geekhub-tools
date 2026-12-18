@@ -1,7 +1,7 @@
 ---
 name: 房贷提前还款计算
 description: 等额本息房贷提前还款测算，对比「减月供」与「缩期」两种方案的新月供与节省利息。
-version: 1.0.0
+version: 1.0.1
 icon: 🏠
 author: GeekHub
 tags: [房贷, 提前还款, 利息计算]

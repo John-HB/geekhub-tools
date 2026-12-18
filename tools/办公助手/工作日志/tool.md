@@ -1,7 +1,7 @@
 ---
 name: 工作日志
 description: 按日期记录工作内容和耗时，汇总日周时长并导出 CSV
-version: 1.0.0
+version: 1.0.1
 icon: 🗓
 author: GeekHub
 tags: [日志, 汇总, 导出]

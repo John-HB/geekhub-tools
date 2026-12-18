@@ -1,7 +1,7 @@
 ---
 name: 商品进销存简版
 description: 管理商品、进货价和库存，通过出入库流水自动更新并预警
-version: 1.0.0
+version: 1.0.1
 icon: 📦
 author: GeekHub
 tags: [进销存, 库存, 出入库, 商品]

@@ -1,7 +1,7 @@
 ---
 name: 睡眠计算器
 description: 按 90 分钟睡眠周期计算起床或入睡时间建议（4/5/6 周期）
-version: 1.0.0
+version: 1.0.1
 icon: 😴
 author: GeekHub
 tags: [睡眠, 作息, 周期]

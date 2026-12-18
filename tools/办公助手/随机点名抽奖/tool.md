@@ -1,7 +1,7 @@
 ---
 name: 随机点名抽奖
 description: 导入名单高速滚动随机抽人，抽中不重复，适合课堂点名、活动抽奖
-version: 1.0.0
+version: 1.0.1
 icon: 🎲
 author: GeekHub
 tags: [随机抽取, 点名, 抽奖]

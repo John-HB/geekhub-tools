@@ -1,7 +1,7 @@
 ---
 name: 试用期权益计算
 description: 按合同期限计算试用期法定上限并提示超期风险
-version: 1.0.0
+version: 1.0.1
 icon: ⚖
 author: GeekHub
 tags: [劳动法, 试用期, 权益]

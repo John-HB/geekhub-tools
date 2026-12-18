@@ -1,7 +1,7 @@
 ---
 name: 日出日落计算
 description: 输入经纬度日期计算日出日落时刻与昼长，NOAA 简化算法
-version: 1.0.0
+version: 1.0.1
 icon: 🌅
 author: GeekHub
 tags: [日出日落, 昼长, 天文]

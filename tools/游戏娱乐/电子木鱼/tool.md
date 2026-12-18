@@ -1,7 +1,7 @@
 ---
 name: 电子木鱼
 description: 点一下功德 +1，飘字动画配敲击音，连击够快触发手速彩蛋
-version: 1.0.0
+version: 1.0.1
 icon: 🪷
 author: GeekHub
 tags: [木鱼, 解压, 整活]

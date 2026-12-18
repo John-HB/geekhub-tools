@@ -1,7 +1,7 @@
 ---
 name: 心率区间计算
 description: 按最大心率与静息心率计算 Karvonen 五区间与训练目的
-version: 1.0.0
+version: 1.0.1
 icon: ❤️
 author: GeekHub
 tags: [心率,区间,Karvonen,训练]

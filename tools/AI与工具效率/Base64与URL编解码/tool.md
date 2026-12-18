@@ -1,7 +1,7 @@
 ---
 name: Base64与URL编解码
 description: Base64 编解码（含 URL 安全变体）与 URL 百分号编解码
-version: 1.0.0
+version: 1.0.1
 icon: 🔐
 author: GeekHub
 tags: [Base64,URL,编码,解码]

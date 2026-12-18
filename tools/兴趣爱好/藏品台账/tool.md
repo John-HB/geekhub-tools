@@ -1,7 +1,7 @@
 ---
 name: 藏品台账
 description: 管理邮票、钱币、卡牌、模型等藏品的品相、购入价与估值
-version: 1.0.0
+version: 1.0.1
 icon: 🏺
 author: GeekHub
 tags: [收藏,台账,估值,品相]

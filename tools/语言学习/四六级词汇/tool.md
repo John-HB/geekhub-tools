@@ -1,7 +1,7 @@
 ---
 name: 四六级词汇
 description: 搜索四六级核心高频词，标记生词与掌握状态，并支持导入完整词库。
-version: 1.0.0
+version: 1.0.1
 icon: 📘
 author: GeekHub
 tags: [英语, 四级, 六级, 词汇]

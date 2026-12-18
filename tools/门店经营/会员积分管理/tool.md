@@ -1,7 +1,7 @@
 ---
 name: 会员积分管理
 description: 管理会员积分余额，记录充值消费赠送并脱敏导出
-version: 1.0.0
+version: 1.0.1
 icon: 👥
 author: GeekHub
 tags: [会员, 积分, 充值, 消费]

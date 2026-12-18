@@ -1,7 +1,7 @@
 ---
 name: 轮胎规格解读与升级换算
 description: 解读轮胎规格并对比升级方案的外径、车速与适配性
-version: 1.0.0
+version: 1.0.1
 icon: 🛞
 author: GeekHub
 tags: [轮胎,规格,升级,外径]

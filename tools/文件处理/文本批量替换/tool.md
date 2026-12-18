@@ -1,7 +1,7 @@
 ---
 name: 文本批量替换
 description: 批量替换多个文本文件内容，支持字面/正则替换、UTF-8 自动识别与 .bak 备份
-version: 1.0.0
+version: 1.0.1
 icon: 🔁
 author: GeekHub
 tags: [文本, 替换, 批量]

@@ -1,7 +1,7 @@
 ---
 name: CSV转SQL
 description: CSV粘贴转INSERT批量语句，类型猜测加引号并支持事务包裹
-version: 1.0.0
+version: 1.0.1
 icon: 🧮
 author: GeekHub
 tags: [CSV, SQL, INSERT, 转换]

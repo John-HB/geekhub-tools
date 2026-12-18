@@ -1,7 +1,7 @@
 ---
 name: 标点符号用法
 description: 通过正确与错误示例的对照掌握常用中文标点
-version: 1.0.0
+version: 1.0.1
 icon: ✒
 author: GeekHub
 tags: [语文, 标点, 写作]

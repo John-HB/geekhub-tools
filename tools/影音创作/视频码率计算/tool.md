@@ -1,7 +1,7 @@
 ---
 name: 视频码率计算
 description: 按目标文件大小反推所需码率，或按分辨率帧率查 H.264 推荐码率
-version: 1.0.0
+version: 1.0.1
 icon: 🎥
 author: GeekHub
 tags: [视频, 码率, 压缩]

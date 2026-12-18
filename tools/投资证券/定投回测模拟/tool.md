@@ -1,7 +1,7 @@
 ---
 name: 定投回测模拟
 description: 按假设年化收益率模拟每月定投的逐年复利增长表与最终收益
-version: 1.0.0
+version: 1.0.1
 icon: 📆
 author: GeekHub
 tags: [基金, 定投, 模拟]

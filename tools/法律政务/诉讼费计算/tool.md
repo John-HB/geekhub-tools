@@ -1,7 +1,7 @@
 ---
 name: 诉讼费计算
 description: 按财产案件分段标准计算诉讼受理费并显示减半金额
-version: 1.0.0
+version: 1.0.1
 icon: 🏛
 author: GeekHub
 tags: [诉讼费, 受理费, 法院, 计算]

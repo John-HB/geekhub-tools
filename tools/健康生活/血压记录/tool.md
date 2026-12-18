@@ -1,7 +1,7 @@
 ---
 name: 血压记录
 description: 记录收缩压、舒张压和心率，查看趋势曲线、参考分级并导出
-version: 1.0.0
+version: 1.0.1
 icon: 🩺
 author: GeekHub
 tags: [血压, 健康, 趋势]

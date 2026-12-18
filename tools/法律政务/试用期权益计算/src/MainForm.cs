@@ -9,6 +9,8 @@ internal sealed class MainForm : Form
     private readonly ComboBox duration; private readonly NumericUpDown actual; private readonly TextBox result; private readonly Label error, limitLabel;
     public MainForm()
     {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
         UiSkin.Skin(this);
         Text = "试用期权益计算"; Width = 820; Height = 570; StartPosition = FormStartPosition.CenterScreen; Font = Theme.UiFont;
         Label head = Theme.Label("依据常见固定期限劳动合同规则，对比合同期限对应的试用期上限。"); head.Dock = DockStyle.Top; head.Height = 34; head.Padding = new Padding(10, 8, 10, 0); Controls.Add(head);

@@ -1,7 +1,7 @@
 ---
 name: URL 可用性监控
 description: 周期检测 URL 状态码与延迟，异常声音告警、闪烁提醒并最小化到托盘
-version: 1.0.0
+version: 1.0.1
 icon: 🩺
 author: GeekHub
 tags: [可用性监控, HTTP, 告警]

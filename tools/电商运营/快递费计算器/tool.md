@@ -1,7 +1,7 @@
 ---
 name: 快递费计算器
 description: 按首重/续重/固定费模板批量计算快递运费，多模板保存切换
-version: 1.0.0
+version: 1.0.1
 icon: 🚚
 author: GeekHub
 tags: [电商, 快递, 运费]

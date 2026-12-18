@@ -1,7 +1,7 @@
 ---
 name: 份数换算
 description: 粘贴菜谱按原份数到新份数逐行倍数换算用量，保留原单位
-version: 1.0.0
+version: 1.0.1
 icon: 🧮
 author: GeekHub
 tags: [菜谱, 换算, 份数]

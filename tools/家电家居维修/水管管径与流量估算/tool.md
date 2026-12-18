@@ -1,7 +1,7 @@
 ---
 name: 水管管径与流量估算
 description: 按器具数量估算设计流量与管径，校核供水压力
-version: 1.0.0
+version: 1.0.1
 icon: 🚰
 author: GeekHub
 tags: [水管,管径,流量,水压]

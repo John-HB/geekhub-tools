@@ -1,7 +1,7 @@
 ---
 name: 韩语字母与发音速查
 description: 元音、辅音、收音分类速查，配罗马音、例词与五类常见音变规则说明
-version: 1.0.0
+version: 1.0.1
 icon: 🇰🇷
 author: GeekHub
 tags: [韩语,字母,发音,音变]

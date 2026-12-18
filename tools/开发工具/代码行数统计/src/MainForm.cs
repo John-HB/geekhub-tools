@@ -32,6 +32,8 @@ namespace LineCounter
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             Text = "代码行数统计";
             Font = new System.Drawing.Font("Microsoft YaHei UI", 9F);
             MinimumSize = new System.Drawing.Size(860, 660);

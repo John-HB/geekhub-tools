@@ -1,7 +1,7 @@
 ---
 name: 辅食日志
 description: 按 6-24 月龄给出建议食材表，记录已吃食材与反应，过敏反应红点标记并持久化
-version: 1.0.0
+version: 1.0.1
 icon: 🥣
 author: GeekHub
 tags: [辅食, 喂养, 过敏记录]

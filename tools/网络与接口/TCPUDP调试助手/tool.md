@@ -1,7 +1,7 @@
 ---
 name: TCP/UDP 调试助手
 description: TCP 服务端/客户端与 UDP 收发调试，支持 HEX、循环发送与彩色日志
-version: 1.0.0
+version: 1.0.1
 icon: 🔌
 author: GeekHub
 tags: [TCP, UDP, 调试]

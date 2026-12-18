@@ -1,7 +1,7 @@
 ---
 name: 密码体检
 description: 离线密码强度体检：评分、弱口令表比对、键盘连击检测与中文改进建议。
-version: 1.0.0
+version: 1.0.1
 icon: 🔐
 author: GeekHub
 tags: [密码, 安全, 强度检测]

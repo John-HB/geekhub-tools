@@ -37,6 +37,8 @@ namespace FolderComparer
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             Font = new Font("Microsoft YaHei UI", 9F);
             Text = "文件夹对比";
             MinimumSize = new Size(980, 660);

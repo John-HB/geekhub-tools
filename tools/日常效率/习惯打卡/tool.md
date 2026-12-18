@@ -1,7 +1,7 @@
 ---
 name: 习惯打卡
 description: 管理习惯列表并一键打卡，跟踪连续天数、本周完成率与近7天日历方块。
-version: 1.0.0
+version: 1.0.1
 icon: ✅
 author: GeekHub
 tags: [习惯, 打卡, 自律]

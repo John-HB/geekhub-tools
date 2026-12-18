@@ -1,7 +1,7 @@
 ---
 name: 饲料成本估算
 description: 校验饲料配方比例并计算每吨混合饲料成本
-version: 1.0.0
+version: 1.0.1
 icon: 🌾
 author: GeekHub
 tags: [饲料, 配方, 成本, 养殖]

@@ -1,7 +1,7 @@
 ---
 name: 充电时间估算
 description: 按电池容量、充电器功率与效率估算 0-100% 与 0-80% 快充充电时间
-version: 1.0.0
+version: 1.0.1
 icon: 🔌
 author: GeekHub
 tags: [手机, 充电, 快充]

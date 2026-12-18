@@ -1,7 +1,7 @@
 ---
 name: Windows命令大全
 description: 搜索 Windows CMD 与 PowerShell 常用命令，查看说明并复制语法示例。
-version: 1.0.0
+version: 1.0.1
 icon: 🪟
 author: GeekHub
 tags: [Windows, CMD, PowerShell]

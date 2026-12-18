@@ -1,7 +1,7 @@
 ---
 name: 出差报销计算
 description: 行程条目分类汇总，自动算行程天数与餐补/城际补贴，导出报销单
-version: 1.0.0
+version: 1.0.1
 icon: 🧾
 author: GeekHub
 tags: [报销, 出差, 补贴]

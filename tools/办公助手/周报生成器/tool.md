@@ -1,7 +1,7 @@
 ---
 name: 周报生成器
 description: 将本周完成事项、成果、风险和下周计划整理为规范周报
-version: 1.0.0
+version: 1.0.1
 icon: 📝
 author: GeekHub
 tags: [周报, 办公, 模板]

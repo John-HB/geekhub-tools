@@ -1,7 +1,7 @@
 ---
 name: 分子量计算
 description: 输入化学式计算分子量，支持括号嵌套与点号水合物
-version: 1.0.0
+version: 1.0.1
 icon: ⚗️
 author: GeekHub
 tags: [化学, 分子量, 计算]

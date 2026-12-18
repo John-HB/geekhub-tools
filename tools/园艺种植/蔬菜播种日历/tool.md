@@ -1,7 +1,7 @@
 ---
 name: 蔬菜播种日历
 description: 内置 30 余种常见蔬菜春播/秋播月份表，按当前月份高亮本月可播，支持只看本月过滤
-version: 1.0.0
+version: 1.0.1
 icon: 🥬
 author: GeekHub
 tags: [播种, 蔬菜, 阳台种菜]

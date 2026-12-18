@@ -1,7 +1,7 @@
 ---
 name: 基金费率计算
 description: 计算申购费（外扣法，支持折扣）与按持有天数档位的赎回费及到手净额
-version: 1.0.0
+version: 1.0.1
 icon: 🏦
 author: GeekHub
 tags: [基金, 费率, 申赎]

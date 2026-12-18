@@ -32,6 +32,8 @@ namespace MortgagePrepayCalc
 
         public MainForm()
         {
+            // 从exe资源提取图标设到窗口(任务栏/标题栏)
+            try { this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch (Exception) { }
             Text = "房贷提前还款计算（等额本息）";
             Font = new Font("Microsoft YaHei UI", 9F);
             ClientSize = new Size(870, 610);

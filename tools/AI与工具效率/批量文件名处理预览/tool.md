@@ -1,7 +1,7 @@
 ---
 name: 批量文件名处理预览
 description: 按前缀、后缀、替换与序号规则预览批量重命名结果
-version: 1.0.0
+version: 1.0.1
 icon: 🗃️
 author: GeekHub
 tags: [重命名,批量,文件名,预览]

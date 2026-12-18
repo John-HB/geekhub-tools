@@ -1,7 +1,7 @@
 ---
 name: Nginx配置速查
 description: 搜索常用 Nginx 虚拟主机、反向代理、限流和 HTTPS 配置片段
-version: 1.0.0
+version: 1.0.1
 icon: 🌐
 author: GeekHub
 tags: [nginx, 配置, 反向代理, https]

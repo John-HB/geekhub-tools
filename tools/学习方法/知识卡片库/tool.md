@@ -1,7 +1,7 @@
 ---
 name: 知识卡片库
 description: 用正反面卡片整理知识，支持分类筛选、随机抽卡和掌握标记。
-version: 1.0.0
+version: 1.0.1
 icon: 🃏
 author: GeekHub
 tags: [卡片, 记忆, 复习]

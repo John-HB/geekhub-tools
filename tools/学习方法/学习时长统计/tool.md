@@ -1,7 +1,7 @@
 ---
 name: 学习时长统计
 description: 按科目计时并保存会话，查看日周统计与自绘柱状图。
-version: 1.0.0
+version: 1.0.1
 icon: ⏱️
 author: GeekHub
 tags: [计时, 专注, 统计]

@@ -1,7 +1,7 @@
 ---
 name: 错题本
 description: 记录题目、答案与错误原因，支持筛选搜索和随机重做。
-version: 1.0.0
+version: 1.0.1
 icon: 📝
 author: GeekHub
 tags: [错题, 题库, 复习]
